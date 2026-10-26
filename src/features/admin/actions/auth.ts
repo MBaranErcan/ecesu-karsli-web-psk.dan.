@@ -25,14 +25,24 @@ export async function signIn(_prev: AuthFormState, formData: FormData): Promise<
     return { error: "E-posta veya parola hatalı." };
   }
 
-  const { data: admin } = await supabase
-    .from("admins")
-    .select("id")
-    .eq("id", data.user.id)
-    .maybeSingle();
+  const { data: admin, error: adminError } = await supabase
+  .from("admins")
+  .select("id")
+  .eq("id", data.user.id)
+  .maybeSingle();
+
+  if (adminError) {
+    console.error("Admin lookup failed:", {
+      code: adminError.code,
+      message: adminError.message,
+      details: adminError.details,
+      hint: adminError.hint,
+    });
+
+    return { error: "Admin access could not be checked. Please try again." };
+  }
 
   if (!admin) {
-    await supabase.auth.signOut();
     return { error: "Bu hesabın yönetim paneline erişim yetkisi yok." };
   }
 
