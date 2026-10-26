@@ -17,11 +17,13 @@ export async function getAdminSession(): Promise<AdminSession | null> {
   } = await supabase.auth.getUser();
   if (!user) return null;
 
-  const { data: admin } = await supabase
+const { data: admin, error: adminError } = await supabase
     .from("admins")
     .select("id")
     .eq("id", user.id)
     .maybeSingle();
+
+    console.log("=== SUPABASE DEBUG ===", { userId: user.id, adminRow: admin, adminError });
 
   if (!admin) return null;
   return { user, supabase };
