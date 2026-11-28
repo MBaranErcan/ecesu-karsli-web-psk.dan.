@@ -129,11 +129,11 @@ export const de: Dictionary = {
     formTitle: "Anfrage für ein Erstgespräch",
     formLead:
       "Es genügt, die folgenden Felder auszufüllen. Erfragt werden nur die Angaben, die für die Kontaktaufnahme nötig sind.",
-    fullName: "Name / Vor- und Nachname",
+    fullName: "Vor- und Nachname",
     age: "Alter",
     phone: "Telefon",
     phonePlaceholder: "+49 170 123 45 67",
-    phoneHint: "z. B. +49 170 123 45 67 oder +90 555 123 45 67",
+    phoneHint: "z. B. +49 170 123 45 67",
     email: "E-Mail",
     preference: "Bevorzugtes Gesprächsformat",
     preferenceOptions: {

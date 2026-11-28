@@ -129,11 +129,11 @@ export const en: Dictionary = {
     formTitle: "Introductory session request",
     formLead:
       "Filling in the fields below is enough. Only the details needed to contact you are requested.",
-    fullName: "Name / Full name",
+    fullName: "Full name",
     age: "Age",
     phone: "Phone",
     phonePlaceholder: "+90 555 123 45 67",
-    phoneHint: "Example: +90 555 123 45 67 or 0555 123 45 67",
+    phoneHint: "Example: +90 555 123 45 67",
     email: "Email",
     preference: "Preferred session format",
     preferenceOptions: {

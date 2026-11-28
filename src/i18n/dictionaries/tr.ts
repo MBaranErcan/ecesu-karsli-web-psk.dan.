@@ -127,11 +127,11 @@ export const tr = {
     formTitle: "Ön görüşme talebi",
     formLead:
       "Aşağıdaki alanları doldurmanız yeterli. Yalnızca iletişim kurabilmek için gereken bilgileri istiyoruz.",
-    fullName: "Ad / Ad Soyad",
+    fullName: "Ad Soyad",
     age: "Yaş",
     phone: "Telefon",
     phonePlaceholder: "0555 123 45 67",
-    phoneHint: "Örn: 0555 123 45 67 veya +90 555 123 45 67",
+    phoneHint: "Örn: 0555 123 45 67",
     email: "E-posta",
     preference: "Tercih ettiğiniz görüşme şekli",
     preferenceOptions: {
