@@ -16,9 +16,103 @@ import {
 import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
 import { submitAppointment } from "./actions";
-import { initialAppointmentState } from "./state";
+import { initialAppointmentState, type AppointmentFormValues } from "./state";
 import { ANALYTICS_EVENTS, trackEvent } from "@/lib/analytics";
 import { APPOINTMENT_REASONS, MEETING_PREFERENCES } from "./schema";
+
+const DRAFT_STORAGE_KEY = "appointment-form-draft-v1";
+
+function isDraftEmpty(draft: AppointmentFormValues): boolean {
+  return (
+    !draft.fullName &&
+    !draft.age &&
+    !draft.phone &&
+    !draft.email &&
+    !draft.meetingPreference &&
+    !draft.reason &&
+    !draft.message &&
+    !draft.consent
+  );
+}
+
+function readDraft(): AppointmentFormValues | null {
+  try {
+    const raw = window.sessionStorage.getItem(DRAFT_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<Record<keyof AppointmentFormValues, unknown>>;
+    if (!parsed || typeof parsed !== "object") return null;
+
+    const draft: AppointmentFormValues = {
+      fullName: typeof parsed.fullName === "string" ? parsed.fullName : "",
+      age: typeof parsed.age === "string" ? parsed.age : "",
+      phone: typeof parsed.phone === "string" ? parsed.phone : "",
+      email: typeof parsed.email === "string" ? parsed.email : "",
+      meetingPreference: typeof parsed.meetingPreference === "string" ? parsed.meetingPreference : "",
+      reason: typeof parsed.reason === "string" ? parsed.reason : "",
+      message: typeof parsed.message === "string" ? parsed.message : "",
+      consent: parsed.consent === true,
+    };
+    return isDraftEmpty(draft) ? null : draft;
+  } catch {
+    return null;
+  }
+}
+
+function writeDraft(draft: AppointmentFormValues): void {
+  try {
+    if (isDraftEmpty(draft)) {
+      window.sessionStorage.removeItem(DRAFT_STORAGE_KEY);
+      return;
+    }
+    window.sessionStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(draft));
+  } catch {
+    // Depolama erişimi kısıtlı ortamlarda sessizce devam et.
+  }
+}
+
+function clearDraft(): void {
+  try {
+    window.sessionStorage.removeItem(DRAFT_STORAGE_KEY);
+  } catch {
+    // Depolama erişimi kısıtlı ortamlarda sessizce devam et.
+  }
+}
+
+function applyDraftToForm(form: HTMLFormElement, draft: AppointmentFormValues): void {
+  const setControlValue = (name: string, value: string) => {
+    const control = form.elements.namedItem(name);
+    if (
+      control instanceof HTMLInputElement ||
+      control instanceof HTMLTextAreaElement ||
+      control instanceof HTMLSelectElement
+    ) {
+      control.value = value;
+    }
+  };
+
+  setControlValue("fullName", draft.fullName);
+  setControlValue("age", draft.age);
+  setControlValue("phone", draft.phone ? formatPhoneInput(draft.phone) : "");
+  setControlValue("email", draft.email);
+  setControlValue("message", draft.message);
+
+  if (
+    !draft.reason ||
+    (APPOINTMENT_REASONS as readonly string[]).includes(draft.reason)
+  ) {
+    setControlValue("reason", draft.reason);
+  }
+
+  const radios = form.querySelectorAll<HTMLInputElement>('input[name="meetingPreference"]');
+  radios.forEach((radio) => {
+    radio.checked = radio.value === draft.meetingPreference;
+  });
+
+  const consent = form.querySelector<HTMLInputElement>('input[name="consent"]');
+  if (consent) {
+    consent.checked = draft.consent;
+  }
+}
 
 interface AppointmentFormProps {
   locale: Locale;
@@ -91,6 +185,7 @@ function SubmitButton({ label, pendingLabel }: { label: string; pendingLabel: st
 export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: AppointmentFormProps) {
   const [state, formAction] = useActionState(submitAppointment, initialAppointmentState);
   const [started, setStarted] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
   const startedAtRef = useRef<HTMLInputElement>(null);
   const initialTimestampRef = useRef<string>("0");
   const successRef = useRef<HTMLDivElement>(null);
@@ -109,18 +204,56 @@ export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: Appointmen
     }
   });
 
+  // Kullanıcı aydınlatma metnine veya başka sayfalara geçip döndüğünde taslağı geri yükler.
+  useEffect(() => {
+    const form = formRef.current;
+    if (!form) return;
+    const draft = readDraft();
+    if (draft) {
+      applyDraftToForm(form, draft);
+    }
+  }, []);
+
   useEffect(() => {
     if (state.status === "success") {
+      clearDraft();
       successRef.current?.focus();
       trackEvent(ANALYTICS_EVENTS.formSubmitted);
+    } else if (state.status === "error" && state.values) {
+      writeDraft(state.values);
     }
-  }, [state.status]);
+  }, [state.status, state.values]);
 
   // Yalnızca "form doldurulmaya başlandı" bilgisi gönderilir; alan içerikleri asla.
   const handleFirstInput = () => {
     if (started) return;
     setStarted(true);
     trackEvent(ANALYTICS_EVENTS.formStart);
+  };
+
+  const syncDraftFromForm = () => {
+    const form = formRef.current;
+    if (!form) return;
+    const data = new FormData(form);
+    const readStr = (key: string) => {
+      const value = data.get(key);
+      return typeof value === "string" ? value : "";
+    };
+    writeDraft({
+      fullName: readStr("fullName"),
+      age: readStr("age"),
+      phone: readStr("phone"),
+      email: readStr("email"),
+      meetingPreference: readStr("meetingPreference"),
+      reason: readStr("reason"),
+      message: readStr("message"),
+      consent: data.get("consent") === "on",
+    });
+  };
+
+  const handleFormActivity = () => {
+    handleFirstInput();
+    syncDraftFromForm();
   };
 
   const handlePhoneChange = (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -178,7 +311,14 @@ export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: Appointmen
   const values = state.values;
 
   return (
-    <form action={formAction} noValidate onInput={handleFirstInput} className="space-y-7">
+    <form
+      ref={formRef}
+      action={formAction}
+      noValidate
+      onInput={handleFormActivity}
+      onChange={handleFormActivity}
+      className="space-y-7"
+    >
       <input type="hidden" name="locale" value={locale} />
       <input ref={startedAtRef} type="hidden" name="startedAt" defaultValue="0" />
 

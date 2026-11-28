@@ -9,19 +9,6 @@ function detectLocale(request: NextRequest): Locale {
   const cookieLocale = request.cookies.get("NEXT_LOCALE")?.value;
   if (isLocale(cookieLocale)) return cookieLocale;
 
-  const header = request.headers.get("accept-language");
-  if (header) {
-    const preferred = header
-      .split(",")
-      .map((part) => {
-        const [tag, q] = part.trim().split(";q=");
-        return { tag: tag.split("-")[0].toLowerCase(), q: q ? Number(q) : 1 };
-      })
-      .sort((a, b) => b.q - a.q);
-    for (const { tag } of preferred) {
-      if (isLocale(tag)) return tag;
-    }
-  }
   return defaultLocale;
 }
 
