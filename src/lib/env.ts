@@ -13,6 +13,17 @@ export const env = {
   analyticsEnabled: process.env.NEXT_PUBLIC_ANALYTICS_ENABLED === "true",
   analyticsDomain: process.env.NEXT_PUBLIC_ANALYTICS_DOMAIN ?? "",
   analyticsScriptSrc: process.env.NEXT_PUBLIC_ANALYTICS_SRC ?? "",
+  resendApiKey: process.env.RESEND_API_KEY ?? "",
+  notificationEmailTo: process.env.NOTIFICATION_EMAIL_TO ?? "",
+  notificationEmailFrom:
+    process.env.NOTIFICATION_EMAIL_FROM ?? "Randevu Bildirimi <onboarding@resend.dev>",
+  callMeBotPhone: process.env.CALLMEBOT_PHONE ?? "",
+  callMeBotApiKey: process.env.CALLMEBOT_API_KEY ?? "",
+  whatsappCloudAccessToken: process.env.WHATSAPP_CLOUD_ACCESS_TOKEN ?? "",
+  whatsappCloudPhoneNumberId: process.env.WHATSAPP_CLOUD_PHONE_NUMBER_ID ?? "",
+  whatsappCloudTo: process.env.WHATSAPP_CLOUD_TO ?? "",
+  whatsappCloudTemplateName: process.env.WHATSAPP_CLOUD_TEMPLATE_NAME ?? "",
+  whatsappCloudTemplateLang: process.env.WHATSAPP_CLOUD_TEMPLATE_LANG ?? "tr",
 };
 
 /** Public (anon) Supabase istemcisi kurulabilir mi? */

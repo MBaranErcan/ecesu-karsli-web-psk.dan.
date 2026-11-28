@@ -1,10 +1,12 @@
 "use server";
 
 import { headers } from "next/headers";
+import { after } from "next/server";
 import { getDictionary } from "@/i18n";
 import { defaultLocale, isLocale } from "@/i18n/config";
 import { rateLimit } from "@/lib/rate-limit";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
+import { notifyNewAppointment } from "./notifications";
 import { appointmentSchema } from "./schema";
 import type { AppointmentFormState, AppointmentFormValues } from "./state";
 
@@ -143,6 +145,20 @@ export async function submitAppointment(
       });
       return fail({ message: copy.genericError });
     }
+
+    after(async () => {
+      await notifyNewAppointment({
+        fullName: value.fullName,
+        age: value.age,
+        phone: value.phone,
+        email: value.email,
+        meetingPreference: value.meetingPreference,
+        reason: value.reason,
+        message: value.message ? value.message : null,
+        locale,
+        createdAt: new Date().toISOString(),
+      });
+    });
 
     return { status: "success" };
   } catch (err) {
