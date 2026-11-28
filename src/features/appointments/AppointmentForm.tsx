@@ -263,7 +263,7 @@ export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: Appointmen
           </div>
 
           <div>
-            <Label htmlFor="email" required>
+            <Label htmlFor="email" hint={dict.common.optional}>
               {copy.email}
             </Label>
             <Input
@@ -272,7 +272,6 @@ export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: Appointmen
               type="email"
               defaultValue={values?.email ?? ""}
               autoComplete="email"
-              required
               aria-invalid={Boolean(errors.email)}
               aria-describedby={errors.email ? "email-error" : undefined}
               className="mt-2"

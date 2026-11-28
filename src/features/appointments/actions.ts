@@ -102,13 +102,15 @@ export async function submitAppointment(
 
     const value = parsed.data;
 
-    // Aynı e-posta ile kısa aralıkla tekrar gönderimi engelle.
+    // Aynı e-posta (veya e-posta girilmediyse aynı telefon) ile kısa aralıkla tekrar gönderimi engelle.
     const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
-    const { count, error: countError } = await supabase
+    const duplicateQuery = supabase
       .from("appointment_requests")
       .select("id", { count: "exact", head: true })
-      .eq("email", value.email)
       .gte("created_at", since);
+    const { count, error: countError } = value.email
+      ? await duplicateQuery.eq("email", value.email)
+      : await duplicateQuery.eq("phone", value.phone);
 
     if (countError) {
       console.error("Appointment duplicate check failed:", {
@@ -127,7 +129,7 @@ export async function submitAppointment(
       full_name: value.fullName,
       age: value.age,
       phone: value.phone,
-      email: value.email,
+      email: value.email || "",
       meeting_preference: value.meetingPreference,
       reason: value.reason,
       message: value.message ? value.message : null,
@@ -151,7 +153,7 @@ export async function submitAppointment(
         fullName: value.fullName,
         age: value.age,
         phone: value.phone,
-        email: value.email,
+        email: value.email || null,
         meetingPreference: value.meetingPreference,
         reason: value.reason,
         message: value.message ? value.message : null,

@@ -9,7 +9,8 @@ export const dynamic = "force-dynamic";
 interface RequestRow {
   id: string;
   full_name: string;
-  email: string;
+  email: string | null;
+  phone: string;
   status: keyof typeof adminCopy.statuses;
   created_at: string;
 }
@@ -32,7 +33,7 @@ export default async function AdminDashboardPage() {
       supabase.from("appointment_requests").select("id", { count: "exact", head: true }),
       supabase
         .from("appointment_requests")
-        .select("id, full_name, email, status, created_at")
+        .select("id, full_name, email, phone, status, created_at")
         .order("created_at", { ascending: false })
         .limit(6),
       supabase.from("services").select("id", { count: "exact", head: true }),
@@ -93,7 +94,7 @@ export default async function AdminDashboardPage() {
                 <li key={row.id} className="flex flex-wrap items-center justify-between gap-3 px-6 py-4">
                   <div>
                     <p className="font-medium text-ink-900">{row.full_name}</p>
-                    <p className="text-sm text-ink-500">{row.email}</p>
+                    <p className="text-sm text-ink-500">{row.email?.trim() || row.phone}</p>
                   </div>
                   <div className="flex items-center gap-3">
                     <Badge tone={row.status === "yeni" ? "info" : "neutral"}>

@@ -8,7 +8,7 @@ export interface AppointmentNotificationPayload {
   fullName: string;
   age: number;
   phone: string;
-  email: string;
+  email: string | null;
   meetingPreference: MeetingPreference;
   reason: AppointmentReason;
   message: string | null;
@@ -86,6 +86,7 @@ export function buildAppointmentNotificationContent(
   const reasonLabel = adminCopy.reasons[payload.reason] ?? payload.reason;
   const createdAtLabel = formatIstanbulDateTime(payload.createdAt);
   const adminUrl = `${siteUrl.replace(/\/$/, "")}/admin/talepler`;
+  const emailValue = payload.email?.trim() || "";
   const messageText = payload.message?.trim() || "—";
   const waDigits = normalizePhoneDigits(payload.phone);
   const waQuickLink = waDigits.length >= 10 ? `https://wa.me/${waDigits}` : "";
@@ -98,7 +99,7 @@ export function buildAppointmentNotificationContent(
     `Ad Soyad: ${payload.fullName}`,
     `Yaş: ${payload.age}`,
     `Telefon: ${payload.phone}`,
-    `E-posta: ${payload.email}`,
+    `E-posta: ${emailValue || "—"}`,
     `Görüşme tercihi: ${preferenceLabel}`,
     `Başvuru nedeni: ${reasonLabel}`,
     `Form dili: ${payload.locale.toUpperCase()}`,
@@ -124,7 +125,9 @@ export function buildAppointmentNotificationContent(
     ],
     [
       "E-posta",
-      `<a href="mailto:${escapeHtml(payload.email)}" style="color:#2f483d;text-decoration:none;">${escapeHtml(payload.email)}</a>`,
+      emailValue
+        ? `<a href="mailto:${escapeHtml(emailValue)}" style="color:#2f483d;text-decoration:none;">${escapeHtml(emailValue)}</a>`
+        : "—",
     ],
     ["Görüşme tercihi", escapeHtml(preferenceLabel)],
     ["Başvuru nedeni", escapeHtml(reasonLabel)],
@@ -175,7 +178,7 @@ export function buildAppointmentNotificationContent(
     `Ad Soyad: ${payload.fullName}`,
     `Yaş: ${payload.age}`,
     `Tel: ${payload.phone}`,
-    `E-posta: ${payload.email}`,
+    ...(emailValue ? [`E-posta: ${emailValue}`] : []),
     `Tercih: ${preferenceLabel}`,
     `Neden: ${reasonLabel}`,
     ...(payload.message?.trim() ? [`Not: ${truncateText(payload.message, 400)}`] : []),
@@ -194,7 +197,7 @@ export async function sendEmailNotification(params: {
   apiKey: string;
   from: string;
   to: string[];
-  replyTo: string;
+  replyTo?: string | null;
   content: NotificationContent;
   fetchImpl?: typeof fetch;
 }): Promise<NotificationChannelResult> {
@@ -203,6 +206,7 @@ export async function sendEmailNotification(params: {
   }
 
   const doFetch = params.fetchImpl ?? fetch;
+  const replyTo = params.replyTo?.trim();
   try {
     const response = await doFetch("https://api.resend.com/emails", {
       method: "POST",
@@ -213,7 +217,7 @@ export async function sendEmailNotification(params: {
       body: JSON.stringify({
         from: params.from,
         to: params.to,
-        reply_to: params.replyTo,
+        ...(replyTo ? { reply_to: replyTo } : {}),
         subject: params.content.subject,
         html: params.content.html,
         text: params.content.text,

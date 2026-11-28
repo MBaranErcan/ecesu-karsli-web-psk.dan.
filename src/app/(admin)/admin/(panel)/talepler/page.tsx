@@ -17,7 +17,7 @@ interface RequestRow {
   full_name: string;
   age: number | null;
   phone: string;
-  email: string;
+  email: string | null;
   meeting_preference: keyof typeof adminCopy.preferences;
   reason: keyof typeof adminCopy.reasons;
   message: string | null;
@@ -114,10 +114,14 @@ export default async function AdminRequestsPage({
                 </div>
                 <div>
                   <dt className="text-ink-500">E-posta</dt>
-                  <dd className="mt-0.5">
-                    <a href={`mailto:${row.email}`} className="text-ice-700 hover:underline">
-                      {row.email}
-                    </a>
+                  <dd className="mt-0.5 text-ink-800">
+                    {row.email?.trim() ? (
+                      <a href={`mailto:${row.email}`} className="text-ice-700 hover:underline">
+                        {row.email}
+                      </a>
+                    ) : (
+                      "—"
+                    )}
                   </dd>
                 </div>
                 <div>

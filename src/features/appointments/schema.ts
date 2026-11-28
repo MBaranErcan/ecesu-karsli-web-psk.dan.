@@ -54,7 +54,14 @@ export function appointmentSchema(messages: ValidationMessages) {
       .trim()
       .regex(phonePattern, messages.phone)
       .refine((value) => value.replace(/\D/g, "").length >= 7, messages.phone),
-    email: z.string().trim().toLowerCase().email(messages.email).max(160, messages.email),
+    email: z
+      .string()
+      .trim()
+      .toLowerCase()
+      .refine(
+        (value) => value === "" || (value.length <= 160 && z.string().email().safeParse(value).success),
+        messages.email,
+      ),
     meetingPreference: z.enum(MEETING_PREFERENCES, { message: messages.preference }),
     reason: z.enum(APPOINTMENT_REASONS, { message: messages.reason }),
     message: z
