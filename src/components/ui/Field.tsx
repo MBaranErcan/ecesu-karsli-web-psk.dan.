@@ -7,16 +7,23 @@ export function Label({
   htmlFor,
   children,
   hint,
+  required,
   className,
 }: {
   htmlFor: string;
   children: React.ReactNode;
   hint?: string;
+  required?: boolean;
   className?: string;
 }) {
   return (
     <label htmlFor={htmlFor} className={cn("block text-sm font-medium text-ink-800", className)}>
       {children}
+      {required ? (
+        <span aria-hidden="true" className="ml-0.5 text-red-600">
+          *
+        </span>
+      ) : null}
       {hint ? <span className="ml-1.5 font-normal text-ink-400">({hint})</span> : null}
     </label>
   );

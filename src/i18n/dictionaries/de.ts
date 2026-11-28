@@ -129,9 +129,11 @@ export const de: Dictionary = {
     formTitle: "Anfrage für ein Erstgespräch",
     formLead:
       "Es genügt, die folgenden Felder auszufüllen. Erfragt werden nur die Angaben, die für die Kontaktaufnahme nötig sind.",
-    fullName: "Vor- und Nachname",
+    fullName: "Name / Vor- und Nachname",
     age: "Alter",
     phone: "Telefon",
+    phonePlaceholder: "+49 170 123 45 67",
+    phoneHint: "z. B. +49 170 123 45 67 oder +90 555 123 45 67",
     email: "E-Mail",
     preference: "Bevorzugtes Gesprächsformat",
     preferenceOptions: {
@@ -147,8 +149,7 @@ export const de: Dictionary = {
       ozsaygi: "Selbstwert",
       "anlam-arayisi": "Sinnsuche",
       "ebeveyn-danismanligi": "Elternberatung",
-      diger: "Sonstiges",
-      "belirtmek-istemiyorum": "Möchte ich nicht angeben",
+      diger: "Sonstiges / Möchte ich nicht angeben",
     },
     message: "Was Sie kurz zu Ihrer Situation mitteilen möchten",
     messageHint:
@@ -156,6 +157,7 @@ export const de: Dictionary = {
     consent:
       "Ich willige ausdrücklich ein, dass meine personenbezogenen Daten zur Bearbeitung meiner Terminanfrage verarbeitet werden.",
     consentLinkText: "Datenschutzhinweis",
+    requiredNote: "Kennzeichnet Pflichtfelder.",
     submit: "Anfrage senden",
     submitting: "Wird gesendet…",
     successTitle: "Ihre Anfrage ist eingegangen",
@@ -171,7 +173,7 @@ export const de: Dictionary = {
     privacyNote:
       "Ihre Angaben werden über eine verschlüsselte Verbindung übertragen und ausschließlich zur Bearbeitung Ihrer Terminanfrage verwendet.",
     validation: {
-      fullName: "Bitte geben Sie Ihren Vor- und Nachnamen an.",
+      fullName: "Bitte geben Sie Ihren Namen an.",
       age: "Bitte geben Sie ein gültiges Alter an.",
       phone: "Bitte geben Sie eine gültige Telefonnummer an.",
       email: "Bitte geben Sie eine gültige E-Mail-Adresse an.",

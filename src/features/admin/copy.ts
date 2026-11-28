@@ -45,7 +45,7 @@ export const adminCopy = {
     ozsaygi: "Özsaygı",
     "anlam-arayisi": "Anlam arayışı",
     "ebeveyn-danismanligi": "Ebeveyn danışmanlığı",
-    diger: "Diğer",
+    diger: "Diğer / Belirtmek istemiyor",
     "belirtmek-istemiyorum": "Belirtmek istemiyor",
   },
 } as const;

@@ -129,9 +129,11 @@ export const en: Dictionary = {
     formTitle: "Introductory session request",
     formLead:
       "Filling in the fields below is enough. Only the details needed to contact you are requested.",
-    fullName: "Full name",
+    fullName: "Name / Full name",
     age: "Age",
     phone: "Phone",
+    phonePlaceholder: "+90 555 123 45 67",
+    phoneHint: "Example: +90 555 123 45 67 or 0555 123 45 67",
     email: "Email",
     preference: "Preferred session format",
     preferenceOptions: {
@@ -147,8 +149,7 @@ export const en: Dictionary = {
       ozsaygi: "Self-esteem",
       "anlam-arayisi": "Search for meaning",
       "ebeveyn-danismanligi": "Parent counselling",
-      diger: "Other",
-      "belirtmek-istemiyorum": "Prefer not to say",
+      diger: "Other / Prefer not to say",
     },
     message: "Anything you would like to share about your situation",
     messageHint:
@@ -156,6 +157,7 @@ export const en: Dictionary = {
     consent:
       "I give my explicit consent for my personal data to be processed in order to assess my appointment request.",
     consentLinkText: "Data Protection Notice",
+    requiredNote: "Indicates required fields.",
     submit: "Send request",
     submitting: "Sending…",
     successTitle: "Your request has been received",
@@ -170,7 +172,7 @@ export const en: Dictionary = {
     privacyNote:
       "The information you share is transmitted over an encrypted connection and used only to assess your appointment request.",
     validation: {
-      fullName: "Please enter your first and last name.",
+      fullName: "Please enter your name.",
       age: "Please enter a valid age.",
       phone: "Please enter a valid phone number.",
       email: "Please enter a valid email address.",
