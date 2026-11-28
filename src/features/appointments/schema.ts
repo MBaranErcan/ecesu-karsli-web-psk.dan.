@@ -34,8 +34,42 @@ export interface ValidationMessages {
   consent: string;
 }
 
-/** En az 7 rakam içeren, uluslararası biçime ve parantezli alan kodlarına izin veren telefon kontrolü. */
+/** İzin verilen karakter biçimi (rakam, boşluk, +, parantez, tire, nokta). */
 const phonePattern = /^[+(\d][\d\s().-]{6,24}$/;
+
+/** Geçerli 10 haneli Türkiye ulusal numarası (5xx mobil, 2xx/3xx/4xx sabit, 850 VoIP). */
+const TR_NATIONAL_PHONE = /^(?:5\d{9}|[234]\d{9}|850\d{7})$/;
+
+/**
+ * +90 dışındaki uluslararası numaraları genel E.164 uzunluğunda (7–15 rakam) kabul eder;
+ * +90 ile başlayan veya ülke kodu olmadan girilen Türkiye numaralarında 10 hane ve geçerli ön ek kontrolü yapar.
+ */
+export function isValidPhoneNumber(raw: string): boolean {
+  const trimmed = raw.trim();
+  if (!phonePattern.test(trimmed)) return false;
+
+  const digits = trimmed.replace(/\D/g, "");
+  if (digits.length < 7 || digits.length > 15) return false;
+
+  // Uluslararası biçim (+... veya 00...)
+  if (trimmed.startsWith("+") || digits.startsWith("00")) {
+    const intlDigits = trimmed.startsWith("+") ? digits : digits.slice(2);
+    if (intlDigits.startsWith("90")) {
+      return TR_NATIONAL_PHONE.test(intlDigits.slice(2));
+    }
+    return intlDigits.length >= 7 && intlDigits.length <= 15 && !intlDigits.startsWith("0");
+  }
+
+  // Ülke kodsuz girilen Türkiye numarası: 05xx..., 5xx..., 905xx..., 0312...
+  let local = digits;
+  if (local.startsWith("90") && local.length === 12) {
+    local = local.slice(2);
+  } else if (local.startsWith("0")) {
+    local = local.slice(1);
+  }
+
+  return TR_NATIONAL_PHONE.test(local);
+}
 
 export function appointmentSchema(messages: ValidationMessages) {
   return z.object({
@@ -49,11 +83,7 @@ export function appointmentSchema(messages: ValidationMessages) {
         return Number.isInteger(parsed) && parsed >= 0 && parsed <= 120;
       }, messages.age)
       .transform((value) => Number(value)),
-    phone: z
-      .string()
-      .trim()
-      .regex(phonePattern, messages.phone)
-      .refine((value) => value.replace(/\D/g, "").length >= 7, messages.phone),
+    phone: z.string().trim().refine(isValidPhoneNumber, messages.phone),
     email: z
       .string()
       .trim()
