@@ -130,6 +130,8 @@ export const tr = {
     fullName: "Ad Soyad",
     age: "Yaş",
     phone: "Telefon",
+    phonePlaceholder: "0555 123 45 67",
+    phoneHint: "Örn: 0555 123 45 67",
     email: "E-posta",
     preference: "Tercih ettiğiniz görüşme şekli",
     preferenceOptions: {
@@ -145,8 +147,7 @@ export const tr = {
       ozsaygi: "Özsaygı",
       "anlam-arayisi": "Anlam arayışı",
       "ebeveyn-danismanligi": "Ebeveyn danışmanlığı",
-      diger: "Diğer",
-      "belirtmek-istemiyorum": "Belirtmek istemiyorum",
+      diger: "Diğer / Belirtmek istemiyorum",
     },
     message: "Sürecinizle ilgili kısaca paylaşmak istedikleriniz",
     messageHint:
@@ -154,6 +155,7 @@ export const tr = {
     consent:
       "Kişisel verilerimin randevu talebimin değerlendirilmesi amacıyla işlenmesine açık rıza veriyorum.",
     consentLinkText: "KVKK Aydınlatma Metni",
+    requiredNote: "Zorunlu alanları gösterir.",
     submit: "Talebi gönder",
     submitting: "Gönderiliyor…",
     successTitle: "Talebiniz alındı",
@@ -169,7 +171,7 @@ export const tr = {
     privacyNote:
       "Formda paylaştığınız bilgiler şifreli bağlantı üzerinden iletilir ve yalnızca randevu talebinizi değerlendirmek için kullanılır.",
     validation: {
-      fullName: "Lütfen ad ve soyadınızı yazın.",
+      fullName: "Lütfen adınızı yazın.",
       age: "Lütfen geçerli bir yaş girin.",
       phone: "Lütfen geçerli bir telefon numarası girin.",
       email: "Lütfen geçerli bir e-posta adresi girin.",

@@ -228,7 +228,7 @@ create trigger blog_posts_set_updated_at
 create table if not exists public.appointment_requests (
   id uuid primary key default gen_random_uuid(),
   full_name text not null,
-  age integer check (age is null or (age between 12 and 110)),
+  age integer check (age is null or (age between 0 and 120)),
   phone text not null,
   email text not null,
   meeting_preference public.meeting_preference not null,

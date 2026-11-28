@@ -10,7 +10,6 @@ export const APPOINTMENT_REASONS = [
   "anlam-arayisi",
   "ebeveyn-danismanligi",
   "diger",
-  "belirtmek-istemiyorum",
 ] as const;
 
 export const APPOINTMENT_STATUSES = [
@@ -35,23 +34,19 @@ export interface ValidationMessages {
   consent: string;
 }
 
-/** En az 7 rakam içeren, uluslararası biçime de izin veren telefon kontrolü. */
-const phonePattern = /^[+\d][\d\s().-]{6,24}$/;
+/** En az 7 rakam içeren, uluslararası biçime ve parantezli alan kodlarına izin veren telefon kontrolü. */
+const phonePattern = /^[+(\d][\d\s().-]{6,24}$/;
 
 export function appointmentSchema(messages: ValidationMessages) {
   return z.object({
-    fullName: z
-      .string()
-      .trim()
-      .min(3, messages.fullName)
-      .max(120, messages.fullName)
-      .refine((value) => value.split(/\s+/).filter(Boolean).length >= 2, messages.fullName),
+    fullName: z.string().trim().min(2, messages.fullName).max(120, messages.fullName),
     age: z
       .string()
       .trim()
       .refine((value) => {
+        if (!/^\d+$/.test(value)) return false;
         const parsed = Number(value);
-        return Number.isInteger(parsed) && parsed >= 12 && parsed <= 110;
+        return Number.isInteger(parsed) && parsed >= 0 && parsed <= 120;
       }, messages.age)
       .transform((value) => Number(value)),
     phone: z
@@ -62,7 +57,12 @@ export function appointmentSchema(messages: ValidationMessages) {
     email: z.string().trim().toLowerCase().email(messages.email).max(160, messages.email),
     meetingPreference: z.enum(MEETING_PREFERENCES, { message: messages.preference }),
     reason: z.enum(APPOINTMENT_REASONS, { message: messages.reason }),
-    message: z.string().trim().max(1500, messages.message).optional().or(z.literal("")),
+    message: z
+      .string()
+      .transform((value) => value.replace(/\r\n/g, "\n").trim())
+      .refine((value) => value.length <= 1500, messages.message)
+      .optional()
+      .or(z.literal("")),
     consent: z.literal("on", { message: messages.consent }),
   });
 }
