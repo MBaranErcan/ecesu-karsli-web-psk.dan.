@@ -64,7 +64,8 @@ export function ContentPage({
                     src={sideImage.src}
                     alt={sideImage.alt}
                     fill
-                    sizes="(min-width: 1024px) 256px, 320px"
+                    quality={95}
+                    sizes="(min-width: 1024px) 640px, 100vw"
                     className="object-cover"
                   />
                 </div>
