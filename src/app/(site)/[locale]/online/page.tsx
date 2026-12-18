@@ -80,7 +80,7 @@ export default async function Page({ params }: Params) {
           label: dict.common.breadcrumbLabel,
         }}
         tocTitle={dict.blog.tocTitle}
-        sideImage={{
+        headerImage={{
           src: ONLINE_COVER_IMAGE,
           alt: dict.online.coverImageAlt,
         }}
