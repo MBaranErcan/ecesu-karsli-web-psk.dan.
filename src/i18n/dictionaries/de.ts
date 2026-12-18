@@ -6,6 +6,7 @@ export const de: Dictionary = {
     about: "Über mich",
     services: "Arbeitsbereiche",
     online: "Online-Beratung",
+    coaching: "Schülercoaching",
     ankara: "Ankara",
     blog: "Blog",
     faq: "Häufige Fragen",
@@ -41,6 +42,21 @@ export const de: Dictionary = {
     servicesLead:
       "Das sind die Themen, die in den Gesprächen am häufigsten vorkommen. Jedes hat eine eigene Seite, damit Sie sehen können, was Ihrer Situation am nächsten kommt.",
     servicesCta: "Alle Arbeitsbereiche",
+    coachingEyebrow: "Online-Schülercoaching · YKS & LGS",
+    coachingTitle: "Online-Motivations- und Lerncoaching für YKS & LGS",
+    coachingLead:
+      "Individuelles Online-Coaching zur gezielten Förderung von schulischem Erfolg, Konzentration und nachhaltiger Motivation in der Prüfungsvorbereitung.",
+    coachingCard1Title: "Lernplanung und Struktur im Alltag",
+    coachingCard1Body:
+      "Wir entwickeln realistische Wochenpläne passend zum eigenen Tempo, stärken das Zeitmanagement und werten Probeprüfungen strukturiert aus.",
+    coachingCard2Title: "Motivation, Fokus und Aufschieben",
+    coachingCard2Body:
+      "Wir schauen gemeinsam auf Konzentrationsprobleme, Motivationsschwankungen und Aufschiebeverhalten und bauen tragfähige Lerngewohnheiten auf.",
+    coachingCard3Title: "Innere Balance in der Prüfungsphase",
+    coachingCard3Body:
+      "In regelmäßigen Online-Gesprächen arbeiten wir an einem gesunden Umgang mit Leistungsdruck und stärken Selbstvertrauen sowie Zielorientierung.",
+    coachingPrimaryCta: "Mehr zum Schülercoaching",
+    coachingSecondaryCta: "Erstgespräch anfragen",
     processTitle: "Wie ich arbeite",
     processLead:
       "Der Prozess verläuft nicht bei allen gleich, folgt aber meist diesen vier Schritten.",

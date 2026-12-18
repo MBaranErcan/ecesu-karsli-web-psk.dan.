@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { CtaSection } from "@/components/shared/CtaSection";
@@ -98,6 +99,25 @@ export default async function ServicesPage({ params }: Params) {
               cta={dict.common.learnMore}
             />
           ))}
+        </div>
+        <div className="mt-12 rounded-2xl border border-ink-200/70 bg-sand-50 p-7 sm:p-9">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ice-700">
+            {dict.home.coachingEyebrow}
+          </p>
+          <h2 className="mt-2 font-serif text-2xl text-ink-900 sm:text-[1.75rem]">
+            {dict.home.coachingTitle}
+          </h2>
+          <p className="mt-3 max-w-2xl text-[1rem] leading-relaxed text-ink-600">
+            {dict.home.coachingLead}
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <ButtonLink href={href(locale, "coaching")}>
+              {dict.home.coachingPrimaryCta}
+            </ButtonLink>
+            <ButtonLink href={href(locale, "appointment")} variant="secondary">
+              {dict.home.coachingSecondaryCta}
+            </ButtonLink>
+          </div>
         </div>
       </Container>
       <CtaSection

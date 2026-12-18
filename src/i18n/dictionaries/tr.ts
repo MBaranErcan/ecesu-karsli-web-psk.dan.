@@ -4,6 +4,7 @@ export const tr = {
     about: "Hakkımda",
     services: "Çalışma Alanları",
     online: "Online Danışmanlık",
+    coaching: "Öğrenci Koçluğu",
     ankara: "Ankara",
     blog: "Blog",
     faq: "Sık Sorulan Sorular",
@@ -39,6 +40,21 @@ export const tr = {
     servicesLead:
       "Görüşmelerde en sık ele aldığım başlıklar. Her birinin ayrı bir sayfası var; hangisinin size yakın geldiğini incelemek için göz atabilirsiniz.",
     servicesCta: "Tüm çalışma alanları",
+    coachingEyebrow: "Online Öğrenci Koçluğu · YKS & LGS",
+    coachingTitle: "Online YKS ve LGS motivasyonel öğrenci koçluğu",
+    coachingLead:
+      "Sınav hazırlık sürecinde öğrencilerin akademik başarısını ve içsel motivasyonunu artırmaya yönelik, birebir ve sürdürülebilir online koçluk çalışmaları yürütüyorum.",
+    coachingCard1Title: "Akademik planlama ve çalışma düzeni",
+    coachingCard1Body:
+      "Öğrencinin temposuna uygun, gerçekçi haftalık çalışma planları, zaman yönetimi ve deneme sonrası gelişim takibi üzerine birlikte çalışıyoruz.",
+    coachingCard2Title: "Motivasyon, odaklanma ve erteleme",
+    coachingCard2Body:
+      "Ders başına oturmakta zorlanma, dikkat dağınıklığı ve motivasyon dalgalanmalarının nedenlerini ele alıp sürdürülebilir çalışma alışkanlıkları geliştiriyoruz.",
+    coachingCard3Title: "Sınav sürecinde psikolojik denge",
+    coachingCard3Body:
+      "YKS ve LGS temposunda performans baskısını ve kaygıyı dengeleyerek öğrencinin özgüvenini ve hedef bağlılığını güçlendiriyoruz.",
+    coachingPrimaryCta: "Koçluk sürecini incele",
+    coachingSecondaryCta: "Ön görüşme talebi oluştur",
     processTitle: "Nasıl çalışıyorum?",
     processLead:
       "Süreç herkes için aynı ilerlemez, ancak genellikle şu dört adımdan geçer.",

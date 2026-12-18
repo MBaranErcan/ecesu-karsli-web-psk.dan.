@@ -133,6 +133,51 @@ Situations involving acute risk, intense crisis or a need for close monitoring a
       "How online counselling works, how long sessions last and how confidentiality is maintained. Video sessions from Türkiye and abroad.",
   },
   {
+    translation_key: "coaching",
+    slug: "coaching",
+    title: "Online YKS & LGS Motivational Student Coaching",
+    subtitle:
+      "One-to-one online coaching to strengthen students' academic performance, study habits, focus and intrinsic motivation during YKS and LGS exam preparation.",
+    eyebrow: "Online Student Coaching",
+    body: `## What is online motivational student coaching?
+
+Preparing for long-term exams such as YKS and LGS involves more than covering topics and solving practice questions. Keeping a steady routine, recovering when motivation dips, managing attention and handling exam pressure are just as central to academic progress.
+
+Online motivational student coaching is a structured, goal-oriented process grounded in a psychological counselling perspective. Rather than imposing rigid schedules, we work together to help the student understand their learning rhythm, build realistic study habits and strengthen sustainable motivation.
+
+## Who is it for?
+
+- Students preparing for YKS (TYT / AYT / YDT) or LGS
+- Students who struggle to build or stick to a weekly study routine
+- Those experiencing frequent motivation drops, fatigue or procrastination
+- Students who lose confidence after mock-exam results
+- Anyone looking to improve time management, focus and study efficiency
+- Students and families seeking both structured academic follow-up and emotional balance during exam preparation
+
+## What do we work on?
+
+Each process is tailored to the student's current habits, grade level and goals. Key focus areas include:
+
+- **Realistic goal-setting and weekly planning:** Practical schedules balanced with school, courses and rest
+- **Intrinsic motivation and consistency:** Moving from short-lived bursts of effort to steady study routines
+- **Procrastination and focus:** Identifying what interrupts study sessions and building repeatable focus habits
+- **Mock-exam review and progress tracking:** Using results as constructive feedback rather than a source of discouragement
+- **Exam stress and balance:** Keeping performance pressure manageable and protecting recovery time
+
+## How do online sessions work?
+
+Sessions are held online via video call so students can join consistently from anywhere without losing time commuting.
+
+The process usually runs as weekly one-to-one sessions. In the first meeting we review current study patterns, goals and sticking points, and agree on a clear roadmap. When helpful, check-in sessions with parents can also be arranged to support healthy communication at home.
+
+## How to get started
+
+You can fill in the introductory session form, select "Exam period" as the reason and mention YKS or LGS student coaching in your note. You will hear back shortly with available times.`,
+    seo_title: "Online YKS & LGS Motivational Student Coaching | Ecesu Karslı",
+    seo_description:
+      "One-to-one online motivational student coaching for YKS and LGS preparation focusing on academic success, study routines, focus and motivation.",
+  },
+  {
     translation_key: "ankara",
     slug: "ankara",
     title: "In-Person Counselling in Ankara",

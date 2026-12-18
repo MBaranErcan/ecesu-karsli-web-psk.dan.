@@ -6,6 +6,7 @@ export const en: Dictionary = {
     about: "About",
     services: "Areas of Work",
     online: "Online Counselling",
+    coaching: "Student Coaching",
     ankara: "Ankara",
     blog: "Blog",
     faq: "Frequently Asked Questions",
@@ -41,6 +42,21 @@ export const en: Dictionary = {
     servicesLead:
       "These are the topics that come up most often in sessions. Each has its own page, so you can see which one feels closest to your situation.",
     servicesCta: "All areas of work",
+    coachingEyebrow: "Online Student Coaching · YKS & LGS",
+    coachingTitle: "Online YKS & LGS motivational student coaching",
+    coachingLead:
+      "One-to-one online coaching designed to support students' academic performance, focus and sustainable motivation throughout exam preparation.",
+    coachingCard1Title: "Academic planning and study routine",
+    coachingCard1Body:
+      "We build realistic weekly study plans tailored to the student's pace, alongside time management and structured mock-exam reviews.",
+    coachingCard2Title: "Motivation, focus and procrastination",
+    coachingCard2Body:
+      "We address what makes it hard to get started, stay focused or keep momentum, helping students form steady and sustainable study habits.",
+    coachingCard3Title: "Balance during exam preparation",
+    coachingCard3Body:
+      "Through regular online sessions, we work on balancing exam pressure and anxiety while strengthening self-confidence and goal commitment.",
+    coachingPrimaryCta: "About student coaching",
+    coachingSecondaryCta: "Request an introductory session",
     processTitle: "How I work",
     processLead:
       "The process is not identical for everyone, but it usually moves through these four steps.",

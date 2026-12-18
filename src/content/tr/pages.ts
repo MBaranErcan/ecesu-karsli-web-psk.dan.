@@ -133,6 +133,51 @@ Acil risk içeren durumlar, yoğun kriz halleri ve yakın takip gerektiren tablo
       "Online psikolojik danışmanlık nasıl yapılır, ne kadar sürer, gizlilik nasıl sağlanır? Türkiye ve yurt dışından görüntülü görüşme ile danışmanlık.",
   },
   {
+    translation_key: "coaching",
+    slug: "coaching",
+    title: "Online YKS ve LGS Motivasyonel Öğrenci Koçluğu",
+    subtitle:
+      "YKS ve LGS hazırlık sürecinde öğrencilerin akademik başarısını, odaklanma becerisini ve içsel motivasyonunu artırmaya yönelik birebir online koçluk çalışmaları.",
+    eyebrow: "Online Öğrenci Koçluğu",
+    body: `## Online motivasyonel öğrenci koçluğu nedir?
+
+YKS ve LGS gibi uzun soluklu sınavlara hazırlık yalnızca konu çalışmak ve soru çözmekten ibaret değildir. Çalışma düzenini koruyabilmek, motivasyon düştüğünde yeniden toparlanabilmek, dikkati yönetebilmek ve sınav baskısını sağlıklı bir çerçevede tutabilmek de akademik başarının temel parçalarıdır.
+
+Online öğrenci motivasyonel koçluğu; öğrencinin kendi öğrenme ritmini, güçlü yönlerini ve zorlandığı noktaları tanımasına yardımcı olan, hedef odaklı ve sürdürülebilir bir eşlik sürecidir. Psikolojik danışmanlık bakış açısıyla yürütülen bu çalışmalarda amaç; öğrenciye katı listeler dayatmak değil, uygulanabilir bir çalışma sistemi ve güçlü bir içsel motivasyon kazandırmaktır.
+
+## Kimler için uygundur?
+
+- YKS (TYT / AYT / YDT) veya LGS hazırlık sürecinde olan öğrenciler
+- Çalışma düzeni kurmakta ya da kurduğu planı sürdürmekte zorlananlar
+- Çabuk yorulan, motivasyonu sık dalgalanan veya ders başına oturmayı erteleyenler
+- Deneme sonuçları sonrası umutsuzluk ve özgüven kaybı yaşayanlar
+- Zaman yönetimi, verimli çalışma ve odaklanma becerilerini geliştirmek isteyenler
+- Sınav sürecinde hem akademik takip hem de duygusal destek arayan öğrenciler ve aileleri
+
+## Süreçte neler çalışıyoruz?
+
+Görüşmeler öğrencinin mevcut durumuna, sınıf düzeyine ve hedeflerine göre şekillenir. Süreçte en sık ele aldığımız başlıklar şunlardır:
+
+- **Gerçekçi hedef ve haftalık planlama:** Öğrencinin okul, kurs ve dinlenme dengesini gözeten uygulanabilir çalışma programları
+- **Motivasyon ve içsel disiplin:** Kısa süreli heves yerine istikrarlı çalışma alışkanlığı geliştirme
+- **Erteleme ve dikkat dağınıklığıyla baş etme:** Ders çalışmayı bölen unsurları fark etme ve odaklanma rutinleri oluşturma
+- **Deneme analizi ve gelişim takibi:** Hataları özgüveni zedeleyen bir etiket olarak değil, ilerleme verisi olarak okuyabilme
+- **Sınav stresi ve performans baskısı:** Yoğun hazırlık temposunda kaygıyı yönetme ve dinlenme alanlarını koruma
+
+## Online görüşmeler nasıl ilerliyor?
+
+Görüşmeler tamamen online olarak görüntülü görüşme üzerinden gerçekleştirilir. Böylece Türkiye'nin her ilinden öğrenciler yol süresi kaybetmeden, kendi çalışma ortamlarından düzenli olarak katılabilir.
+
+Süreç genellikle haftalık birebir görüşmelerle ilerler. İlk görüşmede öğrencinin mevcut çalışma alışkanlıkları, hedefleri ve zorlandığı alanlar değerlendirilir; ardından birlikte net bir yol haritası oluşturulur. İhtiyaç duyulduğunda ebeveynlerle de sürece destek olacak iletişim ve yaklaşım üzerine bilgilendirme görüşmeleri planlanabilir.
+
+## Nasıl başlayabilirsiniz?
+
+Ön görüşme formunu doldurarak başvuru yapabilirsiniz. Başvuru nedeninde "Sınav süreci" seçeneğini işaretleyip kısa notunuzda YKS veya LGS koçluğu talebinizi belirtmeniz yeterlidir; en kısa sürede uygun görüşme saatleriyle dönüş yapılır.`,
+    seo_title: "Online YKS ve LGS Motivasyonel Öğrenci Koçluğu | Ecesu Karslı",
+    seo_description:
+      "YKS ve LGS hazırlık sürecinde akademik başarı, çalışma planı, odaklanma ve motivasyonu artırmaya yönelik birebir online öğrenci koçluğu.",
+  },
+  {
     translation_key: "ankara",
     slug: "ankara",
     title: "Ankara'da Yüz Yüze Psikolojik Danışmanlık",

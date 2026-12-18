@@ -20,6 +20,12 @@ export const routeMap = {
     en: "online-counselling",
     de: "online-beratung",
   },
+  coaching: {
+    canonical: "coaching",
+    tr: "online-ogrenci-koclugu",
+    en: "online-student-coaching",
+    de: "online-schuelercoaching",
+  },
   ankara: {
     canonical: "ankara",
     tr: "ankara-psikolojik-danismanlik",

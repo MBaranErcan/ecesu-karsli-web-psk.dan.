@@ -133,6 +133,51 @@ Situationen mit akuter Gefährdung, ausgeprägte Krisen und Lagen, die eine engm
       "Wie Online-Beratung abläuft, wie lange Gespräche dauern und wie Vertraulichkeit gewahrt wird. Videogespräche aus der Türkei und dem Ausland.",
   },
   {
+    translation_key: "coaching",
+    slug: "coaching",
+    title: "Online-Motivations- und Lerncoaching für YKS & LGS",
+    subtitle:
+      "Individuelles Online-Coaching zur Förderung von schulischem Erfolg, Lernstruktur, Konzentration und innerer Motivation in der YKS- und LGS-Vorbereitung.",
+    eyebrow: "Online-Schülercoaching",
+    body: `## Was ist Online-Motivationscoaching für Schülerinnen und Schüler?
+
+Die Vorbereitung auf langfristige Prüfungen wie YKS und LGS besteht nicht nur aus Lernstoff und Übungsaufgaben. Genauso wichtig für den Lernerfolg sind eine tragfähige Tagesstruktur, der Umgang mit Motivationsschwankungen, Konzentrationsfähigkeit und ein gesunder Umgang mit Leistungsdruck.
+
+Das Online-Schülercoaching verbindet zielorientierte Lernbegleitung mit einer psychologischen Beratungsperspektive. Statt starrer Vorgaben entwickeln wir gemeinsam einen realistischen Arbeitsrhythmus, der zu den Stärken und dem Alltag der Schülerin oder des Schülers passt.
+
+## Für wen ist das Coaching geeignet?
+
+- Schülerinnen und Schüler in der Vorbereitung auf YKS (TYT / AYT / YDT) oder LGS
+- Jugendliche, denen es schwerfällt, einen Wochenplan aufzustellen oder dranzubleiben
+- Schülerinnen und Schüler mit Motivationsabfall, schneller Erschöpfung oder Aufschiebeverhalten
+- Jugendliche, die nach Probeprüfungen an Selbstvertrauen verlieren
+- Alle, die Zeitmanagement, Fokus und effizientes Lernen gezielt verbessern möchten
+- Familien, die neben fachlicher Begleitung auch emotionale Stabilität im Prüfungsjahr suchen
+
+## Woran arbeiten wir im Prozess?
+
+Der Ablauf richtet sich nach dem individuellen Stand, der Klassenstufe und den persönlichen Zielen:
+
+- **Realistische Ziele und Wochenplanung:** Machbare Lernpläne im Gleichgewicht mit Schule und Erholung
+- **Motivation und Beständigkeit:** Stabile Lerngewohnheiten statt kurzfristiger Anstrengungsschübe
+- **Konzentration und Aufschieben:** Ablenkungen erkennen und klare Start- und Fokusroutinen aufbauen
+- **Auswertung von Probeprüfungen:** Ergebnisse konstruktiv für den nächsten Lernschritt nutzen
+- **Umgang mit Prüfungsdruck:** Leistungsdruck regulieren und Pausen bewusst einplanen
+
+## Wie laufen die Online-Termine ab?
+
+Die Sitzungen finden per Videogespräch statt, sodass keine Wegzeit anfällt und eine regelmäßige Begleitung ortsunabhängig möglich ist.
+
+Meist beginnen wir mit wöchentlichen Einzelterminen. Im ersten Gespräch schauen wir gemeinsam auf bisherige Lerngewohnheiten, Ziele und Hürden und legen einen klaren Fahrplan fest. Bei Bedarf können auch begleitende Gespräche mit den Eltern geplant werden.
+
+## Wie starten Sie?
+
+Füllen Sie einfach das Formular für ein Erstgespräch aus, wählen Sie „Prüfungsphase“ als Anliegen und vermerken Sie kurz, dass es um YKS- oder LGS-Schülercoaching geht.`,
+    seo_title: "Online-Schülercoaching für YKS & LGS | Ecesu Karslı",
+    seo_description:
+      "Individuelles Online-Motivationscoaching für YKS und LGS zur Stärkung von Lernerfolg, Planung, Konzentration und Motivation.",
+  },
+  {
     translation_key: "ankara",
     slug: "ankara",
     title: "Präsenzberatung in Ankara",
