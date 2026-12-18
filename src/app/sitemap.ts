@@ -12,7 +12,6 @@ const STATIC_ROUTES: { key: RouteKey; priority: number; changeFrequency: "daily"
   { key: "about", priority: 0.8, changeFrequency: "monthly" },
   { key: "services", priority: 0.9, changeFrequency: "monthly" },
   { key: "online", priority: 0.9, changeFrequency: "monthly" },
-  { key: "coaching", priority: 0.9, changeFrequency: "monthly" },
   { key: "ankara", priority: 0.9, changeFrequency: "monthly" },
   { key: "blog", priority: 0.8, changeFrequency: "weekly" },
   { key: "faq", priority: 0.7, changeFrequency: "monthly" },

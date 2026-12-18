@@ -4,55 +4,55 @@ export const enServices: ServiceSeed[] = [
   {
     translation_key: "sinav-kaygisi",
     slug: "exam-anxiety",
-    title: "Exam-Related Anxiety",
+    title: "Exam Anxiety & Online YKS / LGS Coaching",
     short_description:
-      "Working with rising anxiety, performance pressure and shifting motivation during exam periods.",
+      "Working on exam anxiety, performance pressure, study planning, mock-exam analysis and motivational student coaching.",
     summary:
-      "Exam periods bring together workload, expectations and uncertainty at the same time. A degree of anxiety is natural and helps us act. It becomes exhausting when it reaches a level that makes studying hard to sustain.",
+      "Exam periods bring workload, expectations and uncertainty together. Alongside easing exam anxiety, online YKS and LGS motivational student coaching helps strengthen academic performance, steady study routines and intrinsic motivation.",
     who_for: [
-      "Students who feel intense tension while preparing for an exam",
-      "Anyone who struggles to focus once they sit down to study",
-      "Those whose motivation drops sharply after mock exam results",
-      "People whose sleep and appetite change before exams",
-      "Parents wondering how to support a child through an exam period",
+      "Students preparing for YKS or LGS who feel intense tension or pressure",
+      "Students who struggle to build a study routine, focus or stay consistent",
+      "Those whose motivation drops after mock exams and who want structured exam analysis",
+      "People whose sleep, appetite or procrastination habits shift before exams",
+      "Parents wondering how to support their child effectively through an exam year",
     ],
     process_items: [
-      "Looking together at when and how the anxiety appears",
-      "Noticing and loosening recurring thought loops about the exam",
-      "Building a study routine that matches your actual capacity",
-      "Addressing the cycle of procrastination and perfectionism",
-      "Practical calming skills for the day of the exam",
+      "Looking together at when and how exam anxiety and pressure appear",
+      "Building realistic weekly study plans and sustainable motivation routines",
+      "Detailed mock-exam analysis and structured practice-exam packages",
+      "Addressing procrastination, distraction and perfectionism",
+      "Scheduled parent meetings to strengthen supportive communication at home",
     ],
-    body: `## What is exam anxiety?
+    body: `## Why combine exam anxiety support with motivational coaching?
 
 Exam anxiety is the intense tension that appears before and during exams or other evaluative situations. It shows up both in thoughts ("I won't manage", "I'll forget everything") and in the body (a racing heart, stomach discomfort, disrupted sleep).
 
-Anxiety itself is not the problem; at a certain level it supports focus and preparation. It becomes difficult when it prevents you from studying and pushes you into avoidance or a constant cycle of postponement.
+Anxiety itself is not the problem; at a certain level it supports focus and preparation. It becomes difficult when it prevents you from studying and pushes you into avoidance or procrastination. Bringing psychological counselling together with online motivational student coaching supports both calmer emotions and steady academic progress.
 
 ## What can be addressed in the process?
 
-We start by understanding the current picture together: when the anxiety rises, which thoughts accompany it, and which behaviours keep the cycle going. A plan is then built around you.
+We start by understanding the current picture together: when anxiety rises, how study habits are working, and which thoughts or routines keep the cycle going. A personalised plan is then built around the student.
 
 Topics that often come up:
 
 - Reviewing rigid expectations about performance and the belief that you must know everything
-- How mock exam results are interpreted
-- Understanding the emotion underneath procrastination
-- Rebuilding a balance between studying and resting
-- Breathing and attention skills that can be used during the exam
+- Mock-exam analysis: reviewing scores, topic gaps, time management and error patterns constructively
+- Building exam stamina with practice-exam packages suited to YKS and LGS goals
+- Understanding the emotion underneath procrastination and strengthening intrinsic motivation
+- Balancing study and rest alongside practical calming skills for exam day
 
-## The role of parents
+## Parent meetings and the role of family
 
-During exam periods, a parent's approach can influence how much pressure a student feels. Where helpful, separate sessions with parents can be arranged to work on communication, how expectations are expressed and how to offer support.
+During exam periods, a parent's approach strongly shapes how much pressure a student feels. Planned parent meetings are part of the process to review overall progress, communication at home and constructive ways to express expectations and support.
 
 ## Session format
 
-Sessions on exam anxiety can be held in person in Ankara or online. During intensive preparation periods, online sessions are often preferred because they remove travel time.`,
+Exam anxiety and online YKS / LGS motivational student coaching sessions can be held online from anywhere, with in-person sessions also available in Ankara. During intensive preparation periods, online sessions are often preferred because they eliminate travel time.`,
     order_index: 1,
     featured: true,
-    seo_title: "Exam Anxiety Counselling | Ankara and Online",
+    seo_title: "Exam Anxiety & Online YKS / LGS Student Coaching | Ecesu Karslı",
     seo_description:
-      "Psychological counselling for exam-related anxiety, performance pressure and loss of motivation. In-person sessions in Ankara and online sessions.",
+      "Psychological counselling for exam anxiety combined with online YKS & LGS motivational student coaching, mock-exam analysis, practice-exam packages and parent meetings.",
   },
   {
     translation_key: "ebeveyn-danismanligi",

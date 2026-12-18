@@ -4,55 +4,55 @@ export const trServices: ServiceSeed[] = [
   {
     translation_key: "sinav-kaygisi",
     slug: "sinav-kaygisi",
-    title: "Sınav Dönemi Kaygısı",
+    title: "Sınav Kaygısı ve Online YKS / LGS Koçluğu",
     short_description:
-      "Sınav sürecinde artan kaygı, performans baskısı ve motivasyon dalgalanmalarıyla çalışıyoruz.",
+      "Sınav kaygısı, performans baskısı, akademik planlama, deneme analizleri ve motivasyonel öğrenci koçluğu üzerine birlikte çalışıyoruz.",
     summary:
-      "Sınav dönemleri; hazırlık yükünün, beklentilerin ve belirsizliğin aynı anda arttığı dönemlerdir. Kaygının bir miktarı doğaldır ve kişiyi harekete geçirir. Ancak kaygı, çalışmayı sürdürmeyi zorlaştıracak düzeye ulaştığında süreç yorucu hale gelebilir.",
+      "Sınav dönemleri; hazırlık yükünün, beklentilerin ve belirsizliğin aynı anda arttığı dönemlerdir. Bu süreçte yalnızca sınav kaygısını azaltmaya değil; online YKS ve LGS motivasyonel öğrenci koçluğuyla öğrencinin akademik başarısını, çalışma disiplinini ve içsel motivasyonunu sürdürülebilir biçimde güçlendirmeye odaklanıyoruz.",
     who_for: [
-      "Sınava hazırlanırken yoğun gerginlik ve huzursuzluk hissedenler",
-      "Çalışmaya oturduğunda odaklanmakta zorlanan öğrenciler",
-      "Deneme sonuçlarından sonra motivasyonu belirgin şekilde düşenler",
-      "Sınav öncesi uyku düzeni ve iştahı değişenler",
-      "Çocuğunun sınav sürecinde nasıl destek olacağını merak eden ebeveynler",
+      "YKS veya LGS'ye hazırlanırken yoğun gerginlik, stres ve baskı hisseden öğrenciler",
+      "Çalışma düzeni kurmakta, odaklanmakta ya da planını sürdürmekte zorlananlar",
+      "Deneme sonuçlarından sonra motivasyonu düşen ve deneme analizinde desteğe ihtiyaç duyanlar",
+      "Sınav öncesi uyku düzeni ve iştahı değişen, erteleme döngüsüne girenler",
+      "Çocuğunun sınav sürecine nasıl sağlıklı destek olacağını merak eden ebeveynler",
     ],
     process_items: [
-      "Kaygının hangi anlarda ve nasıl ortaya çıktığının birlikte incelenmesi",
-      "Sınavla ilgili düşünce döngülerinin fark edilmesi ve esnetilmesi",
-      "Çalışma düzeninin kişinin gerçek kapasitesine göre planlanması",
-      "Erteleme ve mükemmeliyetçilik döngüsünün ele alınması",
-      "Sınav günü için uygulanabilir sakinleşme becerileri",
+      "Kaygının ve performans baskısının hangi anlarda yükseldiğinin birlikte incelenmesi",
+      "Kişiye özel haftalık ders çalışma planı ve sürdürülebilir motivasyon takibi",
+      "Deneme analizleri ve hedefe uygun deneme paketleriyle sistematik sınav hazırlığı",
+      "Erteleme, dikkat dağınıklığı ve mükemmeliyetçilik döngüsünün ele alınması",
+      "Düzenli veli görüşmeleri ile aile içi iletişimin ve desteğin güçlendirilmesi",
     ],
-    body: `## Sınav kaygısı nedir?
+    body: `## Sınav kaygısı ve motivasyonel destek neden birlikte yürütülür?
 
 Sınav kaygısı, sınav ya da değerlendirme içeren durumlar öncesinde ve sırasında ortaya çıkan yoğun gerginlik halidir. Kişide hem düşünce düzeyinde ("yapamayacağım", "her şeyi unutacağım") hem de bedensel düzeyde (kalp atışının hızlanması, mide rahatsızlığı, uyku düzeninin bozulması) etkiler görülebilir.
 
-Kaygının kendisi bir sorun değildir; belirli bir düzeyde kaygı odaklanmayı ve hazırlığı destekler. Zorlayıcı hale gelen kısım, kaygının çalışmayı sürdürmeyi engellediği, kişiyi kaçınmaya ya da sürekli erteleme döngüsüne ittiği noktadır.
+Kaygının kendisi bir sorun değildir; belirli bir düzeyde kaygı odaklanmayı ve hazırlığı destekler. Zorlayıcı hale gelen kısım, kaygının çalışmayı sürdürmeyi engellediği, kişiyi kaçınmaya ya da sürekli erteleme döngüsüne ittiği noktadır. Bu nedenle psikolojik danışmanlık yaklaşımını online öğrenci motivasyonel koçluğuyla birleştirdiğimizde hem kaygı yönetilir hem de akademik ilerleme somutlaşır.
 
 ## Süreçte neler ele alınabilir?
 
-Görüşmelerde önce mevcut tablo birlikte anlaşılır: kaygı hangi anlarda yükseliyor, hangi düşünceler eşlik ediyor, hangi davranışlar bu döngüyü sürdürüyor. Ardından kişiye özel bir çalışma planı oluşturulur.
+Görüşmelerde önce mevcut tablo birlikte anlaşılır: kaygı hangi anlarda yükseliyor, çalışma alışkanlıkları nasıl ilerliyor, hangi düşünceler ve rutinler süreci zorlaştırıyor. Ardından öğrenciye özel bir çalışma ve takip planı oluşturulur.
 
 Sıklıkla üzerinde durulan başlıklar şunlardır:
 
-- Performansla ilgili katı beklentilerin ve "her şeyi bilmeliyim" düşüncesinin gözden geçirilmesi
-- Deneme sınavı sonuçlarının nasıl yorumlandığı
-- Erteleme davranışının altındaki duygunun anlaşılması
-- Çalışma-dinlenme dengesinin yeniden kurulması
-- Sınav anında kullanılabilecek nefes ve dikkat toplama teknikleri
+- Performansla ilgili katı beklentilerin ve "her şeyi bilmeliyim" düşüncesinin esnetilmesi
+- Deneme sınavı analizleri: net dağılımı, konu eksikleri, zaman yönetimi ve hata türlerinin birlikte incelenmesi
+- YKS ve LGS hedeflerine uygun deneme paketleriyle gerçek sınav temposuna alışma
+- Erteleme davranışının altındaki duygunun anlaşılması ve içsel motivasyonun güçlendirilmesi
+- Çalışma-dinlenme dengesinin kurulması ve sınav anı için uygulanabilir sakinleşme teknikleri
 
-## Ebeveynlerin rolü
+## Veli görüşmeleri ve ebeveynlerin rolü
 
-Sınav sürecinde ebeveynlerin tutumu, öğrencinin yaşadığı baskının şiddetini etkileyebilir. İhtiyaç duyulduğunda ebeveynlerle ayrı görüşmeler planlanabilir; iletişim dili, beklentilerin ifade ediliş biçimi ve destek olma yolları üzerine çalışılır.
+Sınav sürecinde ebeveynlerin tutumu, öğrencinin yaşadığı baskının şiddetini doğrudan etkileyebilir. Bu nedenle koçluk ve danışmanlık sürecinde planlı veli görüşmelerine yer verilir; öğrencinin genel gidişatı, ev içi iletişim dili, beklentilerin ifade ediliş biçimi ve destekleyici tutumlar birlikte değerlendirilir.
 
 ## Görüşme biçimi
 
-Sınav dönemi kaygısıyla ilgili görüşmeler Ankara'da yüz yüze ya da online olarak yürütülebilir. Yoğun hazırlık dönemlerinde online görüşmeler, yol süresini ortadan kaldırdığı için sıklıkla tercih edilmektedir.`,
+Sınav dönemi kaygısı ve YKS / LGS motivasyonel öğrenci koçluğu görüşmeleri online olarak Türkiye'nin her ilinden yürütülebilir; dileyen danışanlar için Ankara'da yüz yüze görüşme seçeneği de mevcuttur. Yoğun hazırlık dönemlerinde online görüşmeler, yol süresini ortadan kaldırdığı için sıklıkla tercih edilmektedir.`,
     order_index: 1,
     featured: true,
-    seo_title: "Sınav Kaygısı Danışmanlığı | Ankara ve Online",
+    seo_title: "Sınav Kaygısı ve Online YKS / LGS Öğrenci Koçluğu | Ecesu Karslı",
     seo_description:
-      "Sınav dönemi kaygısı, performans baskısı ve motivasyon kaybı üzerine psikolojik danışmanlık. Ankara'da yüz yüze ve online görüşme seçenekleri.",
+      "Sınav dönemi kaygısı, online YKS ve LGS motivasyonel öğrenci koçluğu, deneme analizleri, deneme paketleri ve veli görüşmeleri ile bütüncül destek.",
   },
   {
     translation_key: "ebeveyn-danismanligi",

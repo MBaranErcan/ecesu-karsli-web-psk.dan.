@@ -76,7 +76,18 @@ export default async function ServiceDetailPage({ params }: Params) {
   ).slice(0, 3);
 
   const otherServices = allServices.filter((item) => item.slug !== service.slug).slice(0, 3);
-  const toc = extractToc(service.body);
+  const isExamService = service.translation_key === "sinav-kaygisi";
+  const baseToc = extractToc(service.body);
+  const toc = isExamService
+    ? [
+        {
+          id: "online-yks-lgs-koclugu",
+          text: dict.services.examCoaching.tocLabel,
+          level: 2 as const,
+        },
+        ...baseToc,
+      ]
+    : baseToc;
   const url = absoluteUrl(href(locale, "services", service.slug));
   const servicesUrl = absoluteUrl(href(locale, "services"));
 
@@ -141,6 +152,39 @@ export default async function ServiceDetailPage({ params }: Params) {
                 </ul>
               </section>
             </div>
+
+            {isExamService ? (
+              <section
+                id="online-yks-lgs-koclugu"
+                className="mt-12 scroll-mt-24 rounded-2xl border border-ink-200/70 bg-sand-50/80 p-7 sm:p-9"
+              >
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ice-700">
+                  {dict.services.examCoaching.eyebrow}
+                </p>
+                <h2 className="mt-2 font-serif text-2xl text-ink-900 sm:text-[1.7rem]">
+                  {dict.services.examCoaching.title}
+                </h2>
+                <p className="mt-3 text-[1rem] leading-relaxed text-ink-600">
+                  {dict.services.examCoaching.lead}
+                </p>
+                <div className="mt-7 grid gap-4 sm:grid-cols-2">
+                  {dict.services.examCoaching.items.map((item) => (
+                    <article
+                      key={item.title}
+                      className="rounded-xl border border-ink-200/60 bg-white p-5"
+                    >
+                      <h3 className="font-serif text-[1.05rem] text-ink-900">{item.title}</h3>
+                      <p className="mt-2 text-[0.93rem] leading-relaxed text-ink-600">
+                        {item.body}
+                      </p>
+                    </article>
+                  ))}
+                </div>
+                <p className="mt-6 text-[0.95rem] leading-relaxed text-ink-600">
+                  {dict.services.examCoaching.note}
+                </p>
+              </section>
+            ) : null}
 
             <div className="mt-12">
               <Prose content={service.body} />

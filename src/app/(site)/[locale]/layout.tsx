@@ -78,7 +78,6 @@ export default async function SiteLayout({
       links: [
         { label: dict.nav.about, href: href(locale, "about") },
         { label: dict.nav.online, href: href(locale, "online") },
-        { label: dict.nav.coaching, href: href(locale, "coaching") },
         { label: dict.home.inPersonCardCta, href: href(locale, "ankara") },
         { label: dict.nav.blog, href: href(locale, "blog") },
         { label: dict.nav.faq, href: href(locale, "faq") },

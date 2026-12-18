@@ -72,6 +72,10 @@ export default async function HomePage({ params }: Params) {
 
   const featuredServices = services.filter((service) => service.featured);
   const shownServices = (featuredServices.length ? featuredServices : services).slice(0, 6);
+  const examService = services.find((service) => service.translation_key === "sinav-kaygisi");
+  const examCoachingHref = examService
+    ? `${href(locale, "services", examService.slug)}#online-yks-lgs-koclugu`
+    : href(locale, "services");
 
   const processSteps = [
     { title: home.processStep1Title, body: home.processStep1Body },
@@ -205,7 +209,7 @@ export default async function HomePage({ params }: Params) {
           ))}
         </div>
         <div className="mt-9 flex flex-wrap gap-3">
-          <ButtonLink href={href(locale, "coaching")}>
+          <ButtonLink href={examCoachingHref}>
             {dict.home.coachingPrimaryCta}
           </ButtonLink>
           <ButtonLink href={href(locale, "appointment")} variant="secondary" data-analytics="randevu_cta">

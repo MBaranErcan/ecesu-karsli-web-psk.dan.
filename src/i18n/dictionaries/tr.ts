@@ -4,7 +4,6 @@ export const tr = {
     about: "Hakkımda",
     services: "Çalışma Alanları",
     online: "Online Danışmanlık",
-    coaching: "Öğrenci Koçluğu",
     ankara: "Ankara",
     blog: "Blog",
     faq: "Sık Sorulan Sorular",
@@ -43,17 +42,17 @@ export const tr = {
     coachingEyebrow: "Online Öğrenci Koçluğu · YKS & LGS",
     coachingTitle: "Online YKS ve LGS motivasyonel öğrenci koçluğu",
     coachingLead:
-      "Sınav hazırlık sürecinde öğrencilerin akademik başarısını ve içsel motivasyonunu artırmaya yönelik, birebir ve sürdürülebilir online koçluk çalışmaları yürütüyorum.",
-    coachingCard1Title: "Akademik planlama ve çalışma düzeni",
+      "Sınav kaygısı çalışmasını akademik başarı ve motivasyon desteğiyle birleştiriyorum: haftalık planlama, deneme analizleri, deneme paketleri ve düzenli veli görüşmeleriyle sınava dengeli bir hazırlık süreci.",
+    coachingCard1Title: "Akademik planlama ve deneme analizleri",
     coachingCard1Body:
-      "Öğrencinin temposuna uygun, gerçekçi haftalık çalışma planları, zaman yönetimi ve deneme sonrası gelişim takibi üzerine birlikte çalışıyoruz.",
-    coachingCard2Title: "Motivasyon, odaklanma ve erteleme",
+      "Öğrencinin temposuna uygun çalışma düzeni kuruyor; her deneme sonrası net, zaman ve hata analizlerini birlikte değerlendirip somut gelişim adımları belirliyoruz.",
+    coachingCard2Title: "Deneme paketleri ve motivasyonel takip",
     coachingCard2Body:
-      "Ders başına oturmakta zorlanma, dikkat dağınıklığı ve motivasyon dalgalanmalarının nedenlerini ele alıp sürdürülebilir çalışma alışkanlıkları geliştiriyoruz.",
-    coachingCard3Title: "Sınav sürecinde psikolojik denge",
+      "Hedefe uygun deneme paketleriyle sınav temposunu pekiştiriyor, odaklanma ve erteleme döngüsünü aşarak içsel motivasyonu sürdürülebilir hale getiriyoruz.",
+    coachingCard3Title: "Sınav kaygısı ve düzenli veli görüşmeleri",
     coachingCard3Body:
-      "YKS ve LGS temposunda performans baskısını ve kaygıyı dengeleyerek öğrencinin özgüvenini ve hedef bağlılığını güçlendiriyoruz.",
-    coachingPrimaryCta: "Koçluk sürecini incele",
+      "Performans baskısını ve sınav kaygısını psikolojik danışmanlık desteğiyle dengeliyor, planlı veli görüşmeleriyle ev içi iletişim ve desteği güçlendiriyoruz.",
+    coachingPrimaryCta: "Sınav süreci ve koçluk detayları",
     coachingSecondaryCta: "Ön görüşme talebi oluştur",
     processTitle: "Nasıl çalışıyorum?",
     processLead:
@@ -95,6 +94,33 @@ export const tr = {
       "Ön görüşme talebi oluşturarak başlayabilirsiniz. Form doldurmanız bir yükümlülük oluşturmaz.",
     ctaLabel: "Ön görüşme talebi oluştur",
     emptyState: "Bu bölüm için içerik yakında eklenecek.",
+    examCoaching: {
+      eyebrow: "Online Öğrenci Koçluğu · YKS & LGS",
+      title: "Online YKS ve LGS Motivasyonel Öğrenci Koçluğu",
+      tocLabel: "Online YKS & LGS öğrenci koçluğu",
+      lead:
+        "Sınav sürecinde yalnızca kaygıyı yatıştırmak değil, öğrencinin akademik başarısını ve çalışma motivasyonunu da somut adımlarla güçlendirmek mümkündür. Psikolojik danışmanlık bakış açısını online motivasyonel öğrenci koçluğuyla birleştirerek hem duygusal dengeyi hem de düzenli ilerlemeyi birlikte destekliyorum.",
+      items: [
+        {
+          title: "Akademik planlama ve içsel motivasyon",
+          body: "Öğrencinin okul, kurs ve dinlenme dengesini gözeten uygulanabilir haftalık çalışma programları oluşturuyor; erteleme ve dikkat dağınıklığıyla baş ederek kalıcı çalışma alışkanlıkları geliştiriyoruz.",
+        },
+        {
+          title: "Detaylı deneme analizleri",
+          body: "Her deneme sınavı sonrası net değişimlerini, konu eksiklerini, zaman yönetimini ve hata türlerini birlikte inceliyoruz. Deneme sonuçlarını moral bozan bir baskı değil, bir sonraki haftanın yol haritası olarak kullanıyoruz.",
+        },
+        {
+          title: "Deneme paketleri ve sınav temposu",
+          body: "YKS (TYT / AYT / YDT) ve LGS hedeflerine uygun deneme paketleriyle düzenli pratik yapılmasını planlıyor, öğrencinin gerçek sınav süresine ve temposuna güvenle alışmasını sağlıyoruz.",
+        },
+        {
+          title: "Planlı veli görüşmeleri",
+          body: "Sınav hazırlığı ailece yaşanan bir süreçtir. Belirli aralıklarla yapılan veli görüşmelerinde öğrencinin genel gidişatını, ev içi iletişim dilini ve beklentilerin destekleyici biçimde nasıl ifade edileceğini birlikte ele alıyoruz.",
+        },
+      ],
+      note:
+        "Tüm koçluk ve sınav süreci görüşmeleri online olarak yürütülebilir; böylece Türkiye'nin her ilinden öğrenciler yol süresi kaybetmeden, kendi çalışma ortamlarından düzenli destek alabilir.",
+    },
   },
   blog: {
     allPosts: "Tüm yazılar",
