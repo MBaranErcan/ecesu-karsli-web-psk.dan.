@@ -20,6 +20,7 @@ export const revalidate = 600;
 
 const ROUTE_KEY = "online" as const;
 const PAGE_KEY = "online";
+const ONLINE_COVER_IMAGE = "/images/online-danismanlik.jpg";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: page.seo_title ?? page.title,
     description: page.seo_description ?? settings.general.description,
     siteName: settings.general.siteName,
-    ogImage: page.og_image_url ?? settings.media.defaultOgImageUrl ?? null,
+    ogImage: page.og_image_url ?? settings.media.defaultOgImageUrl ?? ONLINE_COVER_IMAGE,
     noindex: page.noindex,
   });
 }
@@ -79,6 +80,10 @@ export default async function Page({ params }: Params) {
           label: dict.common.breadcrumbLabel,
         }}
         tocTitle={dict.blog.tocTitle}
+        coverImage={{
+          src: ONLINE_COVER_IMAGE,
+          alt: dict.online.coverImageAlt,
+        }}
       />
       <CtaSection
         title={settings.home.ctaTitle}

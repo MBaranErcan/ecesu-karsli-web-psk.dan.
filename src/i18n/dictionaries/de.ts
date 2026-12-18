@@ -85,6 +85,9 @@ export const de: Dictionary = {
     experienceTitle: "Berufliche Erfahrung",
     valuesTitle: "Was mir in den Gesprächen wichtig ist",
   },
+  online: {
+    coverImageAlt: "Hände, die an einem sonnigen Fenster eine warme Tasse Kräutertee halten – ruhige und unterstützende Atmosphäre für Online-Beratung",
+  },
   services: {
     whoForTitle: "Für wen kann das passend sein?",
     processTitle: "Was kann im Prozess bearbeitet werden?",

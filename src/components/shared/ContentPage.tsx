@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Prose } from "@/components/ui/Prose";
 import { PageHeader } from "./PageHeader";
@@ -12,6 +13,7 @@ interface ContentPageProps {
   tocTitle?: string;
   lastUpdatedLabel?: string;
   lastUpdatedValue?: string;
+  coverImage?: { src: string; alt: string };
   children?: React.ReactNode;
 }
 
@@ -22,6 +24,7 @@ export function ContentPage({
   tocTitle,
   lastUpdatedLabel,
   lastUpdatedValue,
+  coverImage,
   children,
 }: ContentPageProps) {
   const toc = tocTitle && page.body ? extractToc(page.body) : [];
@@ -35,6 +38,18 @@ export function ContentPage({
         breadcrumb={breadcrumb}
       />
       <Container className="py-14 sm:py-16">
+        {coverImage ? (
+          <div className="relative mb-12 aspect-[16/9] w-full overflow-hidden rounded-3xl bg-ice-50">
+            <Image
+              src={coverImage.src}
+              alt={coverImage.alt}
+              fill
+              priority
+              sizes="(min-width: 1024px) 1024px, 100vw"
+              className="object-cover"
+            />
+          </div>
+        ) : null}
         <div
           className={
             toc.length >= 3

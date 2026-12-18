@@ -83,6 +83,9 @@ export const tr = {
     experienceTitle: "Mesleki deneyim",
     valuesTitle: "Görüşmelerde önem verdiklerim",
   },
+  online: {
+    coverImageAlt: "Pencere ışığında sıcak bir fincan bitki çayı tutan eller — sakin ve güvenli online danışmanlık ortamı",
+  },
   services: {
     whoForTitle: "Kimler için uygun olabilir?",
     processTitle: "Süreçte neler ele alınabilir?",
