@@ -41,7 +41,13 @@ export const listServices = cache(async (locale: Locale): Promise<Service[]> => 
     .order("order_index", { ascending: true });
 
   if (error || !data?.length) return fallback;
-  return data as Service[];
+
+  const dbServices = data as Service[];
+  const existingKeys = new Set(dbServices.map((service) => service.translation_key));
+  const missingSeeds = fallback.filter((service) => !existingKeys.has(service.translation_key));
+  if (!missingSeeds.length) return dbServices;
+
+  return [...missingSeeds, ...dbServices].sort((a, b) => a.order_index - b.order_index);
 });
 
 export const getService = cache(

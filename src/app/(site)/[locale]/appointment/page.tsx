@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHeader } from "@/components/shared/PageHeader";
+import { TimezoneCalendar } from "@/components/shared/TimezoneCalendar";
 import { AppointmentForm } from "@/features/appointments/AppointmentForm";
 import { getDictionary } from "@/i18n";
 import { isLocale, type Locale } from "@/i18n/config";
@@ -74,7 +76,36 @@ export default async function AppointmentPage({ params }: Params) {
       />
 
       <Container size="narrow" className="py-14 sm:py-16">
-        <div className="mb-9">
+        {/* Ücretsiz tanışma / ön görüşme bilgilendirme kartı */}
+        <section className="mb-10 rounded-3xl border border-sand-200 bg-sand-50 p-6 sm:p-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ice-700">
+            {dict.appointment.freeIntroEyebrow}
+          </p>
+          <h2 className="mt-2 font-serif text-2xl text-ink-900">
+            {dict.appointment.freeIntroTitle}
+          </h2>
+          <p className="mt-3 text-[0.98rem] leading-relaxed text-ink-600">
+            {dict.appointment.freeIntroBody}
+          </p>
+          <div className="mt-5">
+            <ButtonLink href={href(locale, "contact")} variant="secondary" size="sm">
+              {dict.appointment.freeIntroContactCta}
+            </ButtonLink>
+          </div>
+        </section>
+
+        {/* Avrupa ve Amerika saat dilimlerine uyumlu otomatik saat çeviren takvim */}
+        <div className="mb-12">
+          <TimezoneCalendar
+            id="saat-dilimi-takvimi"
+            locale={locale}
+            dict={dict}
+            calendarUrl={settings.contact.calendarUrl || undefined}
+            contactHref={href(locale, "contact")}
+          />
+        </div>
+
+        <div id="on-gorusme-formu" className="mb-9 scroll-mt-24">
           <h2 className="font-serif text-2xl text-ink-900">{dict.appointment.formTitle}</h2>
           <p className="mt-3 text-[1rem] leading-relaxed text-ink-600">
             {settings.general.contactNote}

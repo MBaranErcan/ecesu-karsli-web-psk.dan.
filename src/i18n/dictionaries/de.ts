@@ -64,7 +64,7 @@ export const de: Dictionary = {
       "Beide Formate folgen demselben Rahmen. Im Erstgespräch entscheiden wir gemeinsam, was zu Ihnen passt.",
     onlineCardTitle: "Online-Gespräche",
     onlineCardBody:
-      "Sie nehmen per Videogespräch von Ihrem Ort aus teil. So arbeite ich mit Klientinnen und Klienten in der Türkei und im Ausland.",
+      "Nehmen Sie per Videogespräch von Ihrem Ort aus teil. Ich arbeite online mit Klientinnen und Klienten in der Türkei, im Ausland sowie mit Erasmus-Studierenden – mit flexiblen Zeiten für Europa und Amerika.",
     onlineCardCta: "Über die Online-Beratung",
     inPersonCardTitle: "Präsenzgespräche",
     inPersonCardBody:
@@ -87,6 +87,14 @@ export const de: Dictionary = {
   },
   online: {
     coverImageAlt: "Hände, die an einem sonnigen Fenster eine warme Tasse Kräutertee halten – ruhige und unterstützende Atmosphäre für Online-Beratung",
+    abroadEyebrow: "Leben im Ausland & Erasmus · Flexible Zeitzonen",
+    abroadTitle: "Flexible Zeiten für Europa & Amerika und ein kostenloses Kennenlerngespräch",
+    abroadBody:
+      "Ob Sie im Ausland leben oder ein Erasmus-Semester absolvieren – wir planen flexible Termine passend zu Ihrer Ortszeit. Nehmen Sie für Informationen zum kostenlosen Kennenlerngespräch Kontakt auf oder nutzen Sie den Zeitzonen-Kalender.",
+    abroadCalendarCta: "Zeitzonen-Kalender öffnen",
+    abroadContactCta: "Kontakt für kostenloses Vorgespräch",
+    abroadExpatLink: "Online-Beratung für Menschen im Ausland",
+    abroadErasmusLink: "Unterstützung für Erasmus- & Auslandsstudierende",
   },
   services: {
     whoForTitle: "Für wen kann das passend sein?",
@@ -126,6 +134,22 @@ export const de: Dictionary = {
       note:
         "Alle Coaching- und Prüfungsgespräche können flexibel online stattfinden – ohne Wegzeit und kontinuierlich aus der gewohnten Lernumgebung.",
     },
+    abroadSupport: {
+      eyebrow: "Flexible Zeitzonen & Kostenloses Kennenlerngespräch",
+      title: "Flexible Terminplanung für europäische und amerikanische Zeitzonen",
+      tocLabel: "Zeitzonen-Kalender & kostenloses Kennenlerngespräch",
+      lead:
+        "Zeitzonenunterschiede oder Unsicherheit vor dem ersten Schritt sollten kein Hindernis sein. Über den automatisch umrechnenden Zeitzonen-Kalender sehen Sie passende Zeiten in Ihrer Ortszeit und können sich unverbindlich über ein kostenloses Kennenlerngespräch informieren.",
+      timezoneTitle: "Zeiten passend zu Europa & Amerika",
+      timezoneBody:
+        "Ich biete flexible Online-Zeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen (EST/CST/PST). Über den Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster automatisch in Ihrer Ortszeit.",
+      calendarCta: "Zeitzonen-Kalender öffnen",
+      freeIntroTitle: "Kostenloses Kennenlerngespräch (Vorgespräch)",
+      freeIntroBody:
+        "Vor Beginn einer regelmäßigen Begleitung biete ich ein kostenloses Kennenlerngespräch an, in dem Sie Fragen stellen und prüfen können, ob die Zusammenarbeit für Sie passt. Nehmen Sie für Informationen zum kostenlosen Vorgespräch gern Kontakt auf.",
+      freeIntroPrimaryCta: "Für kostenloses Vorgespräch kontaktieren",
+      freeIntroSecondaryCta: "Erstgespräch-Formular ausfüllen",
+    },
   },
   blog: {
     allPosts: "Alle Beiträge",
@@ -160,17 +184,44 @@ export const de: Dictionary = {
     channelsTitle: "Kontaktwege",
     formatsTitle: "Gesprächsoptionen",
     onlineTitle: "Online-Gespräche",
-    onlineBody: "Die Teilnahme ist aus der ganzen Türkei und aus dem Ausland möglich.",
+    onlineBody:
+      "Die Teilnahme ist aus der ganzen Türkei und aus dem Ausland möglich – mit flexiblen Zeiten für europäische und amerikanische Zeitzonen.",
     inPersonTitle: "Präsenzgespräche in Ankara",
     inPersonBody:
       "Werden über eine flexible Büronutzung organisiert; der Ort wird bei der Terminvereinbarung festgelegt.",
     noChannelsYet:
       "Die Kontaktdaten sind noch nicht veröffentlicht. Sie erreichen mich über das Terminformular.",
-    preferFormTitle: "Der schnellste Weg: das Erstgespräch-Formular",
+    preferFormTitle: "Informationen zum kostenlosen Kennenlerngespräch",
     preferFormBody:
-      "Nach dem Absenden melde ich mich bei Ihnen. Ihre Angaben werden ausschließlich zur Kontaktaufnahme verwendet.",
+      "Nehmen Sie gern Kontakt auf oder füllen Sie das Formular aus, um Informationen zum kostenlosen Vorgespräch zu erhalten und eine passende Zeit in Ihrer Zeitzone zu finden.",
+    calendarLinkLabel: "Automatischen Zeitzonen-Kalender öffnen",
   },
   appointment: {
+    freeIntroEyebrow: "Kostenloses Kennenlerngespräch",
+    freeIntroTitle: "Nehmen Sie für Informationen zum kostenlosen Vorgespräch Kontakt auf",
+    freeIntroBody:
+      "Bevor Sie sich für eine Begleitung entscheiden, biete ich ein kostenloses Kennenlerngespräch an, um Ihre Fragen zu klären und einander kennenzulernen. Wählen Sie unten eine automatisch in Ihre europäische oder amerikanische Ortszeit umgerechnete Zeit oder melden Sie sich direkt.",
+    freeIntroContactCta: "Zur Kontaktseite",
+    timezoneCalendar: {
+      eyebrow: "Passend für Europa & Amerika",
+      title: "Automatisch umrechnender Zeitzonen-Kalender",
+      lead:
+        "Ihre Zeitzone wird automatisch erkannt und flexible Online-Zeitfenster werden von der türkischen Zeit in Ihre Ortszeit umgerechnet. Mit einem Klick wird Ihre Wunschzeit direkt im Formular unten eingetragen.",
+      externalCalendarCta: "Direkt im Online-Kalender buchen",
+      timezoneLabel: "Ihre Zeitzone (automatisch erkannt, anpassbar)",
+      detectedPrefix: "Erkannte Zeitzone",
+      yourCurrentTime: "Ihre Ortszeit",
+      turkiyeCurrentTime: "Zeit in der Türkei",
+      dayStepLabel: "1. Tag auswählen",
+      slotStepLabel: "2. Zeitfenster in Ihrer Ortszeit auswählen",
+      slotPrefillTemplate: "[Kalender] Wunschzeit: {date}, {localTime} ({timeZone}) / Zeit in der Türkei {trtTime}. Ich möchte mich über das kostenlose Kennenlerngespräch informieren.",
+      selectedBannerPrefix: "Ausgewähltes Zeitfenster im Formular eingetragen:",
+      selectedBannerSuffix: "Senden Sie das Formular unten ab, um Ihre Anfrage abzuschließen.",
+      helperNote:
+        "Es werden angenehme Tageszeiten passend zu Europa (MEZ/GMT) und Amerika (EST/CST/PST) angezeigt. Wenn Sie eine andere Zeit wünschen, schreiben Sie sie gern ins Nachrichtenfeld.",
+      freeIntroHint: "Möchten Sie vorab Informationen zum kostenlosen Kennenlerngespräch erhalten?",
+      contactForFreeIntro: "Kontakt aufnehmen →",
+    },
     formTitle: "Anfrage für ein Erstgespräch",
     formLead:
       "Es genügt, die folgenden Felder auszufüllen. Erfragt werden nur die Angaben, die für die Kontaktaufnahme nötig sind.",

@@ -18,9 +18,11 @@ import type { Locale } from "@/i18n/config";
 import { submitAppointment } from "./actions";
 import { initialAppointmentState, type AppointmentFormValues } from "./state";
 import { ANALYTICS_EVENTS, trackEvent } from "@/lib/analytics";
+import { SLOT_SELECT_EVENT, type SelectedSlotDetail } from "@/components/shared/TimezoneCalendar";
 import { APPOINTMENT_REASONS, MEETING_PREFERENCES } from "./schema";
 
 const DRAFT_STORAGE_KEY = "appointment-form-draft-v1";
+const SLOT_LINE_MARKER = /^\[(?:Takvim|Calendar|Kalender)\][^\n]*\n?/i;
 
 function isDraftEmpty(draft: AppointmentFormValues): boolean {
   return (
@@ -212,6 +214,48 @@ export function AppointmentForm({ locale, dict, kvkkHref, homeHref }: Appointmen
     if (draft) {
       applyDraftToForm(form, draft);
     }
+  }, []);
+
+  // Saat dilimi takviminden bir aralık seçildiğinde online seçeneğini işaretler ve saat bilgisini mesaja ekler.
+  useEffect(() => {
+    const handleSlotSelect = (event: Event) => {
+      const form = formRef.current;
+      if (!form) return;
+      const detail = (event as CustomEvent<SelectedSlotDetail>).detail;
+      if (!detail?.note) return;
+
+      const onlineRadio = form.querySelector<HTMLInputElement>(
+        'input[name="meetingPreference"][value="online"]',
+      );
+      if (onlineRadio) {
+        onlineRadio.checked = true;
+      }
+
+      const messageField = form.elements.namedItem("message");
+      if (messageField instanceof HTMLTextAreaElement) {
+        const cleaned = messageField.value.replace(SLOT_LINE_MARKER, "").trimStart();
+        messageField.value = cleaned ? `${detail.note}\n${cleaned}` : detail.note;
+      }
+
+      const data = new FormData(form);
+      const readStr = (key: string) => {
+        const value = data.get(key);
+        return typeof value === "string" ? value : "";
+      };
+      writeDraft({
+        fullName: readStr("fullName"),
+        age: readStr("age"),
+        phone: readStr("phone"),
+        email: readStr("email"),
+        meetingPreference: readStr("meetingPreference"),
+        reason: readStr("reason"),
+        message: readStr("message"),
+        consent: data.get("consent") === "on",
+      });
+    };
+
+    window.addEventListener(SLOT_SELECT_EVENT, handleSlotSelect);
+    return () => window.removeEventListener(SLOT_SELECT_EVENT, handleSlotSelect);
   }, []);
 
   useEffect(() => {

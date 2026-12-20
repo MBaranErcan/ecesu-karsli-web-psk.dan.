@@ -62,7 +62,7 @@ export const tr = {
       "İki çalışma biçimi de aynı çerçeveyle yürütülür. Hangisinin size uygun olduğuna ön görüşmede birlikte karar verebiliriz.",
     onlineCardTitle: "Online görüşme",
     onlineCardBody:
-      "Görüntülü görüşme yoluyla, bulunduğunuz yerden katılabilirsiniz. Türkiye'nin farklı şehirlerinden ve yurt dışından danışanlarla bu şekilde çalışıyorum.",
+      "Görüntülü görüşme yoluyla bulunduğunuz yerden katılabilirsiniz. Türkiye'den, Avrupa ve Amerika saat dilimlerine uyumlu esnek saatlerle yurt dışından ve Erasmus öğrencileriyle online çalışıyorum.",
     onlineCardCta: "Online danışmanlık hakkında",
     inPersonCardTitle: "Yüz yüze görüşme",
     inPersonCardBody:
@@ -85,6 +85,14 @@ export const tr = {
   },
   online: {
     coverImageAlt: "Pencere ışığında sıcak bir fincan bitki çayı tutan eller — sakin ve güvenli online danışmanlık ortamı",
+    abroadEyebrow: "Yurt Dışı & Erasmus · Esnek Saat Dilimleri",
+    abroadTitle: "Avrupa ve Amerika saat dilimlerine uyumlu online görüşmeler ve ücretsiz ön görüşme",
+    abroadBody:
+      "Yurt dışında yaşıyor ya da Erasmus öğrencisiyseniz, bulunduğunuz ülkenin saat dilimine göre esnek randevu saatleri planlayabiliyoruz. Süreç ve ücretsiz tanışma görüşmesi hakkında bilgi almak için benimle iletişime geçebilir veya otomatik saat çeviren takvimden uygun zamanları inceleyebilirsiniz.",
+    abroadCalendarCta: "Otomatik saat çeviren takvimi aç",
+    abroadContactCta: "Ücretsiz ön görüşme için iletişime geç",
+    abroadExpatLink: "Yurt dışında yaşayanlar için danışmanlık",
+    abroadErasmusLink: "Erasmus ve yurt dışı öğrencileri için destek",
   },
   services: {
     whoForTitle: "Kimler için uygun olabilir?",
@@ -124,6 +132,22 @@ export const tr = {
       note:
         "Tüm koçluk ve sınav süreci görüşmeleri online olarak yürütülebilir; böylece Türkiye'nin her ilinden öğrenciler yol süresi kaybetmeden, kendi çalışma ortamlarından düzenli destek alabilir.",
     },
+    abroadSupport: {
+      eyebrow: "Esnek Saat Dilimleri & Ücretsiz Tanışma Görüşmesi",
+      title: "Avrupa ve Amerika saat dilimlerine uyumlu esnek planlama",
+      tocLabel: "Saat dilimi takvimi ve ücretsiz tanışma görüşmesi",
+      lead:
+        "Yurt dışındayken saat farkı veya ilk adımı atma çekincesi destek almanıza engel olmasın. Kendi yerel saatinize otomatik çevrilen takvimden uygun zamanlara bakabilir, ücretsiz ön görüşme (tanışma görüşmesi) hakkında bilgi almak için iletişime geçebilirsiniz.",
+      timezoneTitle: "Avrupa & Amerika saat dilimlerine uyumlu saatler",
+      timezoneBody:
+        "Almanya, Hollanda, İngiltere, Fransa ve diğer Avrupa ülkeleri ile ABD ve Kanada saat dilimlerine uygun esnek randevu saatleri sunuyorum. Otomatik saat çeviren takvim bağlantısı üzerinden kendi yerel saatinize karşılık gelen uygun aralıkları anında görebilirsiniz.",
+      calendarCta: "Otomatik saat çeviren takvimi aç",
+      freeIntroTitle: "Ücretsiz tanışma görüşmesi (ön görüşme)",
+      freeIntroBody:
+        "Düzenli görüşmelere başlamadan önce tanışabileceğimiz, merak ettiklerinizi sorabileceğiniz ve birlikte çalışmanın size uygun olup olmadığını değerlendirebileceğimiz bir ücretsiz ön görüşme sunuyorum. Ücretsiz ön görüşme hakkında bilgi almak için benimle iletişime geçebilirsiniz.",
+      freeIntroPrimaryCta: "Ücretsiz ön görüşme için iletişime geç",
+      freeIntroSecondaryCta: "Ön görüşme formu doldur",
+    },
   },
   blog: {
     allPosts: "Tüm yazılar",
@@ -158,17 +182,44 @@ export const tr = {
     channelsTitle: "İletişim kanalları",
     formatsTitle: "Görüşme seçenekleri",
     onlineTitle: "Online görüşme",
-    onlineBody: "Türkiye'nin her yerinden ve yurt dışından katılım mümkündür.",
+    onlineBody:
+      "Türkiye'nin her yerinden ve yurt dışından katılım mümkündür. Avrupa ve Amerika saat dilimlerine uyumlu esnek saatler sunuyorum.",
     inPersonTitle: "Ankara'da yüz yüze görüşme",
     inPersonBody:
       "Esnek ofis kullanımıyla planlanır; görüşme yeri randevu oluşturulurken netleşir.",
     noChannelsYet:
       "İletişim bilgileri henüz yayınlanmadı. Randevu formu üzerinden ulaşabilirsiniz.",
-    preferFormTitle: "En hızlı yol: ön görüşme formu",
+    preferFormTitle: "Ücretsiz ön görüşme (tanışma görüşmesi) hakkında bilgi alın",
     preferFormBody:
-      "Formu doldurduğunuzda size dönüş yapılır. Paylaştığınız bilgiler yalnızca iletişim için kullanılır.",
+      "Sürece başlamadan önce tanışabileceğimiz ücretsiz ön görüşme hakkında bilgi almak ve saat diliminize uygun bir zaman belirlemek için iletişime geçebilir ya da ön görüşme formunu doldurabilirsiniz.",
+    calendarLinkLabel: "Otomatik saat çeviren takvime git",
   },
   appointment: {
+    freeIntroEyebrow: "Ücretsiz Tanışma Görüşmesi",
+    freeIntroTitle: "Ücretsiz ön görüşme hakkında bilgi almak için iletişime geçin",
+    freeIntroBody:
+      "Sürece başlamadan önce tanışabileceğimiz, aklınızdaki soruları sorabileceğiniz ve çalışma biçimimi öğrenebileceğiniz ücretsiz bir ön görüşme (tanışma görüşmesi) sunuyorum. Avrupa ve Amerika saat dilimlerine uyumlu esnek saatler için aşağıdaki otomatik saat çeviren takvimden zaman seçebilir ya da doğrudan iletişime geçebilirsiniz.",
+    freeIntroContactCta: "İletişim sayfasına git",
+    timezoneCalendar: {
+      eyebrow: "Avrupa & Amerika Saat Dilimlerine Uyumlu",
+      title: "Otomatik saat çeviren esnek randevu takvimi",
+      lead:
+        "Bulunduğunuz ülkenin saat dilimi otomatik olarak algılanır ve Türkiye saatine göre uygun online görüşme aralıkları yerel saatinize çevrilir. Size uyan bir aralık seçtiğinizde aşağıdaki ön görüşme formuna otomatik eklenir.",
+      externalCalendarCta: "Online takvimden doğrudan saat seç",
+      timezoneLabel: "Saat diliminiz (otomatik algılanır, değiştirebilirsiniz)",
+      detectedPrefix: "Algılanan saat diliminiz",
+      yourCurrentTime: "Yerel saatiniz",
+      turkiyeCurrentTime: "Türkiye saati",
+      dayStepLabel: "1. Gün seçin",
+      slotStepLabel: "2. Yerel saatinize çevrilmiş uygun bir aralık seçin",
+      slotPrefillTemplate: "[Takvim] Tercih edilen zaman: {date}, {localTime} ({timeZone}) / Türkiye saati {trtTime}. Ücretsiz ön görüşme hakkında bilgi almak istiyorum.",
+      selectedBannerPrefix: "Seçilen aralık forma eklendi:",
+      selectedBannerSuffix: "Aşağıdaki formu göndererek talebinizi tamamlayabilirsiniz.",
+      helperNote:
+        "Avrupa (CET/GMT) ve Amerika (EST/CST/PST) saat dilimlerine göre gün içindeki esnek saatler gösterilir. Listede olmayan bir saat tercih ederseniz formun mesaj alanına yazabilirsiniz.",
+      freeIntroHint: "Ücretsiz ön görüşme (tanışma görüşmesi) hakkında önce bilgi almak ister misiniz?",
+      contactForFreeIntro: "İletişime geçin →",
+    },
     formTitle: "Ön görüşme talebi",
     formLead:
       "Aşağıdaki alanları doldurmanız yeterli. Yalnızca iletişim kurabilmek için gereken bilgileri istiyoruz.",

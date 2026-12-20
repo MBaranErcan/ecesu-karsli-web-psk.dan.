@@ -86,7 +86,7 @@ export default async function SiteLayout({
     },
     {
       title: dict.footer.servicesTitle,
-      links: services.slice(0, 6).map((service) => ({
+      links: services.slice(0, 8).map((service) => ({
         label: service.title,
         href: href(locale, "services", service.slug),
       })),

@@ -71,7 +71,7 @@ export default async function HomePage({ params }: Params) {
     .filter(Boolean);
 
   const featuredServices = services.filter((service) => service.featured);
-  const shownServices = (featuredServices.length ? featuredServices : services).slice(0, 6);
+  const shownServices = (featuredServices.length ? featuredServices : services).slice(0, 8);
   const examService = services.find((service) => service.translation_key === "sinav-kaygisi");
   const examCoachingHref = examService
     ? `${href(locale, "services", examService.slug)}#online-yks-lgs-koclugu`

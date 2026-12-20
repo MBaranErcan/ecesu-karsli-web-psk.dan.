@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { ButtonLink, buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Prose } from "@/components/ui/Prose";
@@ -77,6 +78,12 @@ export default async function ServiceDetailPage({ params }: Params) {
 
   const otherServices = allServices.filter((item) => item.slug !== service.slug).slice(0, 3);
   const isExamService = service.translation_key === "sinav-kaygisi";
+  const isAbroadService =
+    service.translation_key === "yurt-disinda-yasayanlar" ||
+    service.translation_key === "erasmus-ogrencileri";
+  const calendarHref =
+    settings.contact.calendarUrl || `${href(locale, "appointment")}#saat-dilimi-takvimi`;
+  const isExternalCalendar = Boolean(settings.contact.calendarUrl);
   const baseToc = extractToc(service.body);
   const toc = isExamService
     ? [
@@ -87,7 +94,16 @@ export default async function ServiceDetailPage({ params }: Params) {
         },
         ...baseToc,
       ]
-    : baseToc;
+    : isAbroadService
+      ? [
+          {
+            id: "esnek-saat-ve-tanisma-gorusmesi",
+            text: dict.services.abroadSupport.tocLabel,
+            level: 2 as const,
+          },
+          ...baseToc,
+        ]
+      : baseToc;
   const url = absoluteUrl(href(locale, "services", service.slug));
   const servicesUrl = absoluteUrl(href(locale, "services"));
 
@@ -186,6 +202,64 @@ export default async function ServiceDetailPage({ params }: Params) {
               </section>
             ) : null}
 
+            {isAbroadService ? (
+              <section
+                id="esnek-saat-ve-tanisma-gorusmesi"
+                className="mt-12 scroll-mt-24 rounded-2xl border border-ice-200/80 bg-ice-50/70 p-7 sm:p-9"
+              >
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ice-700">
+                  {dict.services.abroadSupport.eyebrow}
+                </p>
+                <h2 className="mt-2 font-serif text-2xl text-ink-900 sm:text-[1.7rem]">
+                  {dict.services.abroadSupport.title}
+                </h2>
+                <p className="mt-3 text-[1rem] leading-relaxed text-ink-600">
+                  {dict.services.abroadSupport.lead}
+                </p>
+
+                <div className="mt-7 grid gap-4 sm:grid-cols-2">
+                  <article className="flex flex-col rounded-xl border border-ink-200/60 bg-white p-5">
+                    <h3 className="font-serif text-[1.05rem] text-ink-900">
+                      {dict.services.abroadSupport.timezoneTitle}
+                    </h3>
+                    <p className="mt-2 flex-1 text-[0.93rem] leading-relaxed text-ink-600">
+                      {dict.services.abroadSupport.timezoneBody}
+                    </p>
+                    <div className="mt-5">
+                      {isExternalCalendar ? (
+                        <a
+                          href={calendarHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={buttonClasses("primary", "sm")}
+                        >
+                          {dict.services.abroadSupport.calendarCta}
+                        </a>
+                      ) : (
+                        <ButtonLink href={calendarHref} size="sm">
+                          {dict.services.abroadSupport.calendarCta}
+                        </ButtonLink>
+                      )}
+                    </div>
+                  </article>
+
+                  <article className="flex flex-col rounded-xl border border-ink-200/60 bg-white p-5">
+                    <h3 className="font-serif text-[1.05rem] text-ink-900">
+                      {dict.services.abroadSupport.freeIntroTitle}
+                    </h3>
+                    <p className="mt-2 flex-1 text-[0.93rem] leading-relaxed text-ink-600">
+                      {dict.services.abroadSupport.freeIntroBody}
+                    </p>
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      <ButtonLink href={href(locale, "contact")} variant="secondary" size="sm">
+                        {dict.services.abroadSupport.freeIntroPrimaryCta}
+                      </ButtonLink>
+                    </div>
+                  </article>
+                </div>
+              </section>
+            ) : null}
+
             <div className="mt-12">
               <Prose content={service.body} />
             </div>
@@ -241,12 +315,20 @@ export default async function ServiceDetailPage({ params }: Params) {
       ) : null}
 
       <CtaSection
-        title={dict.services.ctaTitle}
-        body={dict.services.ctaBody}
-        ctaLabel={dict.services.ctaLabel}
-        ctaHref={href(locale, "appointment")}
-        secondaryLabel={dict.nav.services}
-        secondaryHref={href(locale, "services")}
+        title={isAbroadService ? dict.services.abroadSupport.freeIntroTitle : dict.services.ctaTitle}
+        body={isAbroadService ? dict.services.abroadSupport.freeIntroBody : dict.services.ctaBody}
+        ctaLabel={
+          isAbroadService
+            ? dict.services.abroadSupport.freeIntroSecondaryCta
+            : dict.services.ctaLabel
+        }
+        ctaHref={
+          isAbroadService
+            ? `${href(locale, "appointment")}#saat-dilimi-takvimi`
+            : href(locale, "appointment")
+        }
+        secondaryLabel={isAbroadService ? dict.nav.contact : dict.nav.services}
+        secondaryHref={isAbroadService ? href(locale, "contact") : href(locale, "services")}
       />
     </>
   );

@@ -25,9 +25,9 @@ export const enSettings: LocalizedSettings = {
     introBody:
       "I believe counselling begins in a space where a person can speak without being judged. Rather than applying a ready-made template, I start from your own account of what is happening. I work within an integrative frame drawing on cognitive behavioural, schema and humanistic approaches, and use art therapy practices where they fit.",
     introCta: "More about me",
-    processStep1Title: "Getting to know each other",
+    processStep1Title: "Free introductory session",
     processStep1Body:
-      "In the first session we talk about what is difficult for you, what you expect and what kind of support you are looking for. It is also your opportunity to see whether working together suits you.",
+      "Before starting regular sessions, I offer a free introductory session where we discuss what brings you here, your expectations and whether working together feels like a good fit. Get in touch to learn more.",
     processStep2Title: "Understanding the need",
     processStep2Body:
       "We look together at when the difficulty appears, how it is maintained and how it affects your daily life. There is no rush; we move at your pace.",
@@ -41,7 +41,7 @@ export const enSettings: LocalizedSettings = {
       "Rather than a fixed clinic address in Ankara, I work through flexible office use. Sessions can be arranged in the districts below; the exact location is agreed when the appointment is made.",
     ctaTitle: "Feeling ready to start is enough",
     ctaBody:
-      "We can begin with an introductory session where you can ask whatever you would like to know about the process. Filling in the form does not commit you to anything; we decide together whether working with me is right for you.",
+      "Get in touch to learn more about a free introductory session, or choose a convenient slot from the automatic timezone calendar suited to European and American time zones.",
     ctaLabel: "Request an introductory session",
   },
 };

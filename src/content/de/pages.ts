@@ -72,7 +72,7 @@ Ich führe seit etwa einem Jahr aktiv Beratungsgespräche. Statt diesen Zeitraum
     body: null,
     seo_title: "Arbeitsbereiche | Ecesu Karslı, Psychologische Beraterin",
     seo_description:
-      "Prüfungsangst, Elternberatung, Gesundheitsangst, Selbstwert, Sinnsuche und Unterstützung für Familien von Kindern mit besonderem Bedarf.",
+      "Online-Beratung für Menschen im Ausland und Erasmus-Studierende, Prüfungsangst, Elternberatung, Gesundheitsangst, Selbstwert und Sinnsuche.",
   },
   {
     translation_key: "online",
@@ -119,11 +119,11 @@ Eine stabile Internetverbindung und ein Gerät mit funktionierender Kamera und M
 
 ## Ist die Teilnahme aus dem Ausland möglich?
 
-Ja. Ich arbeite mit Menschen in verschiedenen Zeitzonen; der Termin wird nach beiderseitiger Verfügbarkeit festgelegt. Die Gespräche können auf Türkisch, Englisch oder Deutsch stattfinden.
+Ja. Ich arbeite regelmäßig mit Menschen, die im Ausland leben, sowie mit Erasmus- und Auslandsstudierenden. Ich biete **flexible Terminzeiten passend zu europäischen und amerikanischen Zeitzonen**; im Zeitzonen-Kalender auf der Terminseite sehen Sie verfügbare Zeiten automatisch in Ihrer Ortszeit. Die Gespräche können auf Türkisch, Englisch oder Deutsch stattfinden.
 
-## Wie entsteht ein Termin?
+## Kostenloses Kennenlerngespräch und Terminvereinbarung
 
-Es genügt, das Formular für ein Erstgespräch auszufüllen. Nach Prüfung Ihrer Anfrage melde ich mich mit möglichen Zeiten. Das Ausfüllen verpflichtet Sie zu nichts.
+Vor Beginn einer regelmäßigen Begleitung biete ich ein **kostenloses Kennenlerngespräch (Vorgespräch)** an, in dem Sie Ihre Fragen stellen können. Nehmen Sie für Informationen zum kostenlosen Vorgespräch gern über die Kontaktseite Verbindung auf oder füllen Sie das Formular aus. Das Ausfüllen verpflichtet Sie zu nichts.
 
 ## Wann Online-Gespräche nicht geeignet sind
 

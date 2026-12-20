@@ -72,7 +72,7 @@ Yaklaşık bir yıldır aktif olarak danışmanlık görüşmeleri yürütüyoru
     body: null,
     seo_title: "Çalışma Alanları | Psikolojik Danışman Ecesu Karslı",
     seo_description:
-      "Sınav dönemi kaygısı, ebeveyn danışmanlığı, sağlık kaygısı, özsaygı, anlam arayışı ve özel ihtiyaçlı çocukların ailelerine destek. Ankara ve online.",
+      "Yurt dışında yaşayanlar ve Erasmus öğrencileri için online destek, sınav dönemi kaygısı, ebeveyn danışmanlığı, sağlık kaygısı, özsaygı ve anlam arayışı.",
   },
   {
     translation_key: "online",
@@ -119,11 +119,11 @@ Kararlı bir internet bağlantısı, kamerası ve mikrofonu çalışan bir cihaz
 
 ## Yurt dışından görüşme yapılabilir mi?
 
-Evet. Farklı saat dilimlerinden katılan danışanlarla çalışıyorum; randevu saati karşılıklı uygunluğa göre belirlenir. Görüşmeler Türkçe, İngilizce ve Almanca olarak yapılabilir.
+Evet. Özellikle yurt dışında yaşayan ve Erasmus ya da yurt dışı eğitim sürecindeki danışanlarla sıkça çalışıyorum. **Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleri** sunuyorum; randevu sayfasındaki otomatik saat çeviren takvim üzerinden bulunduğunuz ülkenin yerel saatine göre uygun aralıkları kolayca inceleyebilirsiniz. Görüşmeler Türkçe, İngilizce ve Almanca olarak yapılabilir.
 
-## Randevu nasıl oluşturuluyor?
+## Ücretsiz tanışma görüşmesi ve randevu
 
-Ön görüşme formunu doldurmanız yeterli. Talebiniz değerlendirildikten sonra uygun görüşme saatleri için size dönüş yapılır. Formu doldurmanız bir yükümlülük oluşturmaz.
+Düzenli görüşmelere başlamadan önce tanışabileceğimiz ve merak ettiklerinizi sorabileceğiniz bir **ücretsiz ön görüşme (tanışma görüşmesi)** imkânı sunuyorum. Ücretsiz ön görüşme hakkında bilgi almak için iletişim kanallarından ulaşabilir ya da ön görüşme formunu doldurabilirsiniz. Formu doldurmanız bir yükümlülük oluşturmaz.
 
 ## Online görüşmenin uygun olmadığı durumlar
 

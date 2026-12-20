@@ -72,7 +72,7 @@ I have been holding counselling sessions actively for about a year. Rather than 
     body: null,
     seo_title: "Areas of Work | Ecesu Karslı, Psychological Counsellor",
     seo_description:
-      "Exam anxiety, parent counselling, health anxiety, self-esteem, the search for meaning and support for families of children with special needs.",
+      "Online counselling for expats and Erasmus students, exam anxiety, parent counselling, health anxiety, self-esteem and the search for meaning.",
   },
   {
     translation_key: "online",
@@ -119,11 +119,11 @@ A stable internet connection and a device with a working camera and microphone a
 
 ## Can I join from abroad?
 
-Yes. I work with clients in different time zones; the appointment time is set according to mutual availability. Sessions can be held in Turkish, English or German.
+Yes. I work regularly with expats living abroad and Erasmus or international students. I offer **flexible scheduling compatible with European and American time zones**; you can check times automatically converted to your local clock via the timezone calendar on the booking page. Sessions can be held in Turkish, English or German.
 
-## How is an appointment made?
+## Free introductory session and booking
 
-Filling in the introductory session form is enough. Once your request has been reviewed, you will hear back with available times. Completing the form does not commit you to anything.
+Before starting regular sessions, I offer a **free introductory session** where we can meet briefly and answer your questions. Get in touch via the contact page or fill in the introductory form to learn more about the free introductory session. Completing the form does not commit you to anything.
 
 ## When online sessions are not suitable
 

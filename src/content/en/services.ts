@@ -2,6 +2,108 @@ import type { ServiceSeed } from "../types";
 
 export const enServices: ServiceSeed[] = [
   {
+    translation_key: "yurt-disinda-yasayanlar",
+    slug: "online-counselling-for-expats",
+    title: "Online Counselling for Expats & Living Abroad",
+    short_description:
+      "Online psychological support for migration and adjustment, loneliness abroad, culture shock and feeling caught between two countries.",
+    summary:
+      "Building a life in another country can look exciting from the outside while feeling deeply lonely on the inside. With flexible session times suited to European and American time zones, I offer a calm online space in Turkish, English or German.",
+    who_for: [
+      "Expats experiencing loneliness or a sense of not being fully understood while living abroad",
+      "Anyone navigating culture shock, relocation stress or adjusting to daily life in a new country",
+      "People coping with homesickness, missing family and friends, or distance during milestones",
+      "Those feeling caught between two identities or unsure whether to stay or return home",
+      "Clients who want a safe space to express complex emotions comfortably in their native language",
+    ],
+    process_items: [
+      "Exploring the emotional load of relocation and living abroad without judgement",
+      "Working through loneliness, loss of belonging and difficulties building meaningful connections",
+      "Strengthening coping tools for cultural differences, uncertainty and work-life pressure",
+      "Reviewing long-distance family relationships, guilt and personal boundaries",
+      "Building a grounded, sustainable daily rhythm aligned with your own values",
+    ],
+    body: `## Why can living abroad feel so lonely?
+
+Moving to another country is far more than changing an address. Your language, daily cues, humour, routines and support network shift all at once. While people back home often notice only the opportunities and photos, you may find yourself ending the day feeling quietly isolated or emotionally exhausted.
+
+This experience is not a sign of failure or having made the wrong choice. Migration and cultural adjustment naturally bring grief, longing, excitement and uncertainty together.
+
+## The importance of expressing emotions in your own language
+
+Even when you work and socialise fluently in a second language, emotions are often felt most clearly in your mother tongue. Speaking without constantly translating your inner world or explaining cultural context makes room for deeper clarity and relief. Sessions are available in Turkish, English and German.
+
+## Topics often explored in sessions
+
+- Loneliness abroad, feeling disconnected and struggling to build deep friendships
+- Culture shock, language fatigue and feeling like a permanent guest
+- Guilt about leaving loved ones behind and heightened longing on holidays or special days
+- Identity questions and the dilemma of whether to stay or return
+- Anxiety, burnout and pressure while building a new career or routine abroad
+
+## Flexible hours for European and American time zones
+
+Time differences should not delay getting support. I offer flexible online scheduling compatible with European (CET/GMT) and North American (EST/CST/PST) time zones. You can check available windows automatically converted into your local time via the timezone calendar.
+
+## Free introductory session
+
+Before deciding to begin ongoing sessions, you can get in touch to learn about a **free introductory session** — a brief meeting where you can ask questions about how I work and see whether we feel like a good fit. Please reach out via the appointment form or contact page for details.`,
+    order_index: 1,
+    featured: true,
+    seo_title: "Online Counselling for Expats & Living Abroad | Ecesu Karslı",
+    seo_description:
+      "Online psychological counselling for expats navigating loneliness, culture shock and relocation stress. Flexible Europe & US time zones and a free introductory session.",
+  },
+  {
+    translation_key: "erasmus-ogrencileri",
+    slug: "erasmus-and-international-students",
+    title: "Psychological Support for Erasmus & International Students",
+    short_description:
+      "Online support for Erasmus, exchange and international students dealing with loneliness, culture shock, academic stress and adjustment.",
+    summary:
+      "Erasmus and studying abroad are often described as the best time of your life, yet they can bring unexpected loneliness, culture shock and pressure. I offer flexible online support suited to student schedules across European and American time zones.",
+    who_for: [
+      "Erasmus, exchange, undergraduate or postgraduate students studying abroad",
+      "Students experiencing unexpected loneliness or emptiness once the initial excitement fades",
+      "Anyone feeling pressure from the belief that 'everyone else is having the time of their life'",
+      "Students struggling with language barriers, building friendships or creating daily structure",
+      "Students overwhelmed by a new academic system, financial pressure or fear of returning home",
+    ],
+    process_items: [
+      "Normalising culture shock and the emotional ups and downs of studying abroad",
+      "Working through loneliness, homesickness and the pressure to 'make the most of every moment'",
+      "Practical steps for building social connections, setting boundaries and forming a steady routine",
+      "Addressing focus, procrastination and academic pressure in an unfamiliar university system",
+      "Preparing emotionally for the end of the term and reverse culture shock upon returning home",
+    ],
+    body: `## Why is struggling during Erasmus far more common than people admit?
+
+On social media, studying abroad mostly looks like weekend trips, new friendships and constant freedom. So when you find yourself feeling lonely in an unfamiliar room or wanting to go home, it is easy to wonder whether something is wrong with you.
+
+In reality, the culture-shock curve is something most international students go through. After the novelty of the first weeks wears off, fatigue, language exhaustion and longing for familiarity often surface. Feeling this way does not mean your experience is failing — it simply means you are moving through a real transition.
+
+## What we focus on with international students
+
+- **Loneliness and social pressure:** Navigating anxiety around meeting new people and longing for deeper connections
+- **Homesickness:** Balancing relationships with family and friends back home while living far away
+- **Academic and daily adjustment:** Studying in another language, shared-housing boundaries and steady routines
+- **Term-friendly support:** Flexible pacing tailored to one- or two-semester exchange programmes as well as full degrees
+- **Returning home (reverse culture shock):** Preparing for re-entry and readjusting to familiar environments
+
+## Flexible hours for European and American time zones
+
+Sessions are scheduled flexibly around your classes, exam periods and local time zone across Europe and the Americas. You can view available times automatically converted to your local time using the timezone calendar.
+
+## Ask about a free introductory session
+
+Taking the first step while studying abroad can feel daunting. I offer a **free introductory session** so you can ask your questions, understand how sessions work and decide comfortably at your own pace. Contact me via the appointment form or contact page to learn more.`,
+    order_index: 2,
+    featured: true,
+    seo_title: "Psychological Support for Erasmus & International Students | Ecesu Karslı",
+    seo_description:
+      "Online psychological support for Erasmus and international students facing loneliness, culture shock and academic adjustment. Flexible time zones and a free introductory session.",
+  },
+  {
     translation_key: "sinav-kaygisi",
     slug: "exam-anxiety",
     title: "Exam Anxiety & Online YKS / LGS Coaching",
@@ -48,7 +150,7 @@ During exam periods, a parent's approach strongly shapes how much pressure a stu
 ## Session format
 
 Exam anxiety and online YKS / LGS motivational student coaching sessions can be held online from anywhere, with in-person sessions also available in Ankara. During intensive preparation periods, online sessions are often preferred because they eliminate travel time.`,
-    order_index: 1,
+    order_index: 3,
     featured: true,
     seo_title: "Exam Anxiety & Online YKS / LGS Student Coaching | Ecesu Karslı",
     seo_description:
@@ -100,7 +202,7 @@ Parenting is not only about the child. Tiredness, guilt, the thought "I'm not do
 ## Session format
 
 Parent counselling sessions can be held in person in Ankara or online. Sessions that both parents wish to attend can be arranged in advance.`,
-    order_index: 2,
+    order_index: 4,
     featured: true,
     seo_title: "Parent Counselling | Ankara and Online",
     seo_description:
@@ -153,7 +255,7 @@ Psychological counselling is not a medical assessment and does not replace medic
 ## Session format
 
 Sessions can be held in person in Ankara or online.`,
-    order_index: 3,
+    order_index: 5,
     featured: true,
     seo_title: "Health Anxiety Counselling | Ankara and Online",
     seo_description:
@@ -203,7 +305,7 @@ Sessions do not offer ready-made solutions. The priority is understanding the ca
 ## Session format
 
 Because caring responsibilities make scheduling difficult, online sessions are often preferred. In-person sessions in Ankara are also possible.`,
-    order_index: 4,
+    order_index: 6,
     featured: true,
     seo_title: "Support for Families of Children with Special Needs",
     seo_description:
@@ -256,7 +358,7 @@ Common difficulties — indecision, postponement and the thought "it's too late"
 ## Session format
 
 Sessions can be held in person in Ankara or online.`,
-    order_index: 5,
+    order_index: 7,
     featured: true,
     seo_title: "Counselling for the Search for Meaning | Ankara and Online",
     seo_description:
@@ -307,7 +409,7 @@ We then work step by step on setting boundaries, expressing needs and developing
 ## Session format
 
 Sessions can be held in person in Ankara or online.`,
-    order_index: 6,
+    order_index: 8,
     featured: true,
     seo_title: "Self-Esteem Counselling | Ankara and Online",
     seo_description:

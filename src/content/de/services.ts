@@ -2,6 +2,108 @@ import type { ServiceSeed } from "../types";
 
 export const deServices: ServiceSeed[] = [
   {
+    translation_key: "yurt-disinda-yasayanlar",
+    slug: "online-beratung-fuer-menschen-im-ausland",
+    title: "Online-Beratung für Menschen im Ausland",
+    short_description:
+      "Psychologische Online-Begleitung bei Migration, Eingewöhnung, Einsamkeit im Ausland, Kulturschock und dem Gefühl zwischen zwei Welten.",
+    summary:
+      "Ein neues Leben im Ausland wirkt von außen oft aufregend, kann sich innerlich jedoch einsam und anstrengend anfühlen. Mit flexiblen Terminzeiten für europäische und amerikanische Zeitzonen biete ich einen ruhigen Online-Raum auf Türkisch, Deutsch oder Englisch.",
+    who_for: [
+      "Menschen im Ausland, die sich trotz eines vollen Alltags einsam oder unverstanden fühlen",
+      "Personen im Kulturschock oder in der Eingewöhnungsphase nach einem Umzug ins Ausland",
+      "Menschen mit starkem Heimweh und Sehnsucht nach Familie, Freundschaften und vertrauter Umgebung",
+      "Personen, die sich zwischen zwei Identitäten oder vor der Frage 'Bleiben oder Zurückkehren?' erleben",
+      "Klientinnen und Klienten, die ihre Gefühle ohne Sprachbarriere in ihrer vertrauten Sprache ausdrücken möchten",
+    ],
+    process_items: [
+      "Die emotionale Belastung von Umzug und Migration ohne Bewertung aussprechen",
+      "Einsamkeit, Zugehörigkeitsverlust und Schwierigkeiten beim Aufbau neuer Kontakte bearbeiten",
+      "Umgang mit kulturellen Unterschieden, Ungewissheit und Alltags- oder Berufsdruck stärken",
+      "Beziehungen zur Familie aus der Ferne, Schuldgefühle und persönliche Grenzen betrachten",
+      "Einen tragfähigen Alltag entwickeln, der zu Ihren eigenen Werten passt",
+    ],
+    body: `## Warum kann sich das Leben im Ausland so einsam anfühlen?
+
+In ein anderes Land zu ziehen bedeutet weit mehr als einen Wohnortwechsel. Sprache, Alltagsgewohnheiten, Humor und vertraute Bezugspersonen verändern sich auf einmal. Während andere meist nur die Chancen und schönen Momente sehen, kann am Ende des Tages ein stilles Gefühl von Einsamkeit und Erschöpfung bleiben.
+
+Das ist kein Zeichen von Schwäche oder einer falschen Entscheidung. Migration und kulturelle Eingewöhnung sind Übergangsphasen, in denen Neugier, Abschied, Sehnsucht und Unsicherheit gleichzeitig auftreten.
+
+## Warum Beratung in der eigenen Sprache entlastet
+
+Selbst wenn man im Beruf und Alltag sicher eine Fremdsprache spricht, lassen sich feine Gefühle meist in der vertrauten Sprache am leichtesten ausdrücken. Ohne ständiges inneres Übersetzen entsteht Raum für echte Entlastung. Gespräche sind auf Türkisch, Deutsch und Englisch möglich.
+
+## Häufige Themen in den Gesprächen
+
+- Einsamkeit im Ausland, Gefühl der Entfremdung und Aufbau tragfähiger sozialer Kontakte
+- Kulturschock, sprachliche Erschöpfung und das Gefühl, dauerhaft "zu Gast" zu sein
+- Schuldgefühle gegenüber der Familie in der Heimat und verstärktes Heimweh an Feiertagen
+- Identitätsfragen und das Abwägen zwischen Bleiben und Zurückkehren
+- Sorgen, Überforderung und Leistungsdruck beim Neustart im Ausland
+
+## Flexible Zeiten für europäische und amerikanische Zeitzonen
+
+Zeitzonenunterschiede sollten kein Hindernis für Unterstützung sein. Ich biete flexible Online-Terminzeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen. Im automatisch umrechnenden Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster direkt in Ihrer Ortszeit.
+
+## Kostenloses Kennenlerngespräch
+
+Bevor Sie sich für eine längere Begleitung entscheiden, können Sie sich über ein **kostenloses Erst- bzw. Kennenlerngespräch** informieren. Dabei klären wir Ihre Fragen zum Ablauf und schauen gemeinsam, ob eine Zusammenarbeit für Sie passt. Nehmen Sie für weitere Informationen gern über das Kontakt- oder Terminformular Verbindung auf.`,
+    order_index: 1,
+    featured: true,
+    seo_title: "Online-Beratung für Menschen im Ausland & Expats | Ecesu Karslı",
+    seo_description:
+      "Online-Beratung bei Einsamkeit im Ausland, Kulturschock und Migration. Flexible Termine für Europa & Amerika sowie Informationen zum kostenlosen Kennenlerngespräch.",
+  },
+  {
+    translation_key: "erasmus-ogrencileri",
+    slug: "erasmus-und-auslandsstudierende",
+    title: "Psychologische Unterstützung für Erasmus- & Auslandsstudierende",
+    short_description:
+      "Online-Unterstützung für Erasmus-, Austausch- und Auslandsstudierende bei Einsamkeit, Kulturschock, Studiendruck und Eingewöhnung.",
+    summary:
+      "Ein Erasmus-Semester oder Auslandsstudium wird oft als die schönste Zeit des Lebens beschrieben – kann aber zugleich Einsamkeit, Kulturschock und großen Druck auslösen. Ich begleite Sie flexibel online in europäischen und amerikanischen Zeitzonen.",
+    who_for: [
+      "Erasmus-, Austausch-, Bachelor- oder Masterstudierende im Ausland",
+      "Studierende, die nach der ersten Euphorie unerwartet Einsamkeit oder Leere erleben",
+      "Personen, die unter dem Druck stehen, dass 'alle anderen angeblich die beste Zeit ihres Lebens haben'",
+      "Studierende mit Sprachbarrieren, Schwierigkeiten beim Kontakteknüpfen oder fehlender Alltagsstruktur",
+      "Studierende, die durch ein neues Hochschulsystem, finanzielle Sorgen oder Rückkehrängste belastet sind",
+    ],
+    process_items: [
+      "Kulturschock und emotionale Schwankungen im Auslandsstudium einordnen und normalisieren",
+      "Einsamkeit, Heimweh und den Druck, 'alles perfekt erleben zu müssen', bearbeiten",
+      "Praktische Schritte für neue soziale Kontakte, gesunde Grenzen und verlässliche Routinen",
+      "Fokus, Aufschieben und akademischen Druck in einem ungewohnten Universitätssystem begleiten",
+      "Emotionale Vorbereitung auf das Semesterende und den umgekehrten Kulturschock bei der Rückkehr",
+    ],
+    body: `## Warum Schwierigkeiten im Erasmus-Semester viel häufiger sind, als man denkt
+
+In sozialen Medien wirkt ein Auslandsstudium fast ausschließlich wie Reisen, Freundschaften und Freiheit. Wer sich dann abends allein im Zimmer überfordert fühlt oder nach Hause möchte, fragt sich schnell: *"Stimmt mit mir etwas nicht?"*
+
+Tatsächlich durchlaufen sehr viele Auslandsstudierende die typische Kulturschock-Kurve: Nach dem Reiz des Neuen folgen häufig Erschöpfung, Sprachmüdigkeit und Heimweh. Das bedeutet nicht, dass Ihr Aufenthalt scheitert – es zeigt lediglich, dass Sie sich in einer anspruchsvollen Übergangsphase befinden.
+
+## Woran wir gemeinsam arbeiten können
+
+- **Einsamkeit und sozialer Druck:** Unsicherheit beim Kennenlernen neuer Menschen und Wunsch nach echten Gesprächen
+- **Heimweh:** Beziehungen zu Familie und Freundeskreis in der Heimat aus der Ferne ausbalancieren
+- **Studium und Alltag:** Studieren in einer Fremdsprache, Grenzen im WG-Leben und eine stabile Tagesstruktur
+- **Semestergerechte Begleitung:** Flexibles Tempo passend zu ein- oder zweisemestrigen Programmen sowie Vollzeitstudiengängen
+- **Rückkehr (Umgekehrter Kulturschock):** Vorbereitung auf das Wiederankommen im gewohnten Umfeld
+
+## Flexible Zeiten für europäische und amerikanische Zeitzonen
+
+Die Termine richten sich flexibel nach Ihrem Stundenplan, Prüfungsphasen und Ihrer Ortszeit in Europa oder Amerika. Über den Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster automatisch in Ihrer lokalen Uhrzeit umgerechnet.
+
+## Informationen zum kostenlosen Kennenlerngespräch
+
+Gerade im Ausland kann der erste Schritt Überwindung kosten. Deshalb biete ich ein **kostenloses Kennenlerngespräch (Vorgespräch)** an, in dem Sie Ihre Fragen stellen und den Ablauf unverbindlich kennenlernen können. Schreiben Sie mir gern über das Kontakt- oder Terminformular, um mehr zu erfahren.`,
+    order_index: 2,
+    featured: true,
+    seo_title: "Psychologische Unterstützung für Erasmus- & Auslandsstudierende | Ecesu Karslı",
+    seo_description:
+      "Online-Beratung für Erasmus- und Auslandsstudierende bei Einsamkeit, Kulturschock und Studiendruck. Flexible Zeitzonen und kostenloses Kennenlerngespräch.",
+  },
+  {
     translation_key: "sinav-kaygisi",
     slug: "pruefungsangst",
     title: "Prüfungsangst & Online-Schülercoaching (YKS / LGS)",
@@ -48,7 +150,7 @@ In Prüfungsphasen beeinflusst die Haltung der Eltern, wie stark der Druck erleb
 ## Gesprächsformat
 
 Gespräche zu Prüfungsangst und Online-Schülercoaching (YKS / LGS) finden flexibel online statt; auf Wunsch sind auch Präsenztermine in Ankara möglich. In intensiven Lernphasen werden Online-Termine häufig bevorzugt, da keine Wegzeit anfällt.`,
-    order_index: 1,
+    order_index: 3,
     featured: true,
     seo_title: "Prüfungsangst & Online-Schülercoaching (YKS / LGS) | Ecesu Karslı",
     seo_description:
@@ -100,7 +202,7 @@ Elternschaft betrifft nicht nur das Kind. Erschöpfung, Schuldgefühle, der Geda
 ## Gesprächsformat
 
 Elternberatung ist persönlich in Ankara oder online möglich. Gespräche, an denen beide Elternteile teilnehmen möchten, lassen sich vorab planen.`,
-    order_index: 2,
+    order_index: 4,
     featured: true,
     seo_title: "Elternberatung | Ankara und online",
     seo_description:
@@ -153,7 +255,7 @@ Psychologische Beratung ist keine medizinische Abklärung und ersetzt weder Diag
 ## Gesprächsformat
 
 Die Gespräche sind persönlich in Ankara oder online möglich.`,
-    order_index: 3,
+    order_index: 5,
     featured: true,
     seo_title: "Beratung bei Gesundheitsangst | Ankara und online",
     seo_description:
@@ -203,7 +305,7 @@ In den Gesprächen gibt es keine fertigen Lösungen. Vorrang hat das Verstehen d
 ## Gesprächsformat
 
 Da die Betreuung die Zeitplanung erschwert, werden Online-Gespräche häufig bevorzugt. Präsenzgespräche in Ankara sind ebenfalls möglich.`,
-    order_index: 4,
+    order_index: 6,
     featured: true,
     seo_title: "Unterstützung für Familien von Kindern mit besonderem Bedarf",
     seo_description:
@@ -256,7 +358,7 @@ Auch häufige Schwierigkeiten – Unentschlossenheit, Aufschieben und der Gedank
 ## Gesprächsformat
 
 Die Gespräche sind persönlich in Ankara oder online möglich.`,
-    order_index: 5,
+    order_index: 7,
     featured: true,
     seo_title: "Beratung bei Sinnsuche | Ankara und online",
     seo_description:
@@ -307,7 +409,7 @@ Danach arbeiten wir Schritt für Schritt an Grenzen, am Ausdruck von Bedürfniss
 ## Gesprächsformat
 
 Die Gespräche sind persönlich in Ankara oder online möglich.`,
-    order_index: 6,
+    order_index: 8,
     featured: true,
     seo_title: "Beratung zu Selbstwert | Ankara und online",
     seo_description:

@@ -2,6 +2,110 @@ import type { ServiceSeed } from "../types";
 
 export const trServices: ServiceSeed[] = [
   {
+    translation_key: "yurt-disinda-yasayanlar",
+    slug: "yurt-disinda-yasayanlar-icin-online-danismanlik",
+    title: "Yurt Dışında Yaşayanlar İçin Online Danışmanlık",
+    short_description:
+      "Göç ve uyum süreci, gurbette yalnızlık, kültür şoku ve iki ülke arasında kalmışlık hissi üzerine ana dilinizde online destek.",
+    summary:
+      "Başka bir ülkede yeni bir hayat kurmak dışarıdan heyecan verici görünse de içeride yoğun bir yalnızlık, özlem ve aidiyet arayışı barındırabilir. Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleriyle, ana dilinizde güvenli bir danışmanlık alanı sunuyorum.",
+    who_for: [
+      "Yurt dışında yaşarken kalabalıklar içinde yalnızlık ve anlaşılamama hissi yaşayanlar",
+      "Kültür şoku, yeni bir ülkeye alışma ve günlük hayata uyum sağlama sürecinde zorlananlar",
+      "Aile, arkadaş ve memleket özlemiyle baş etmekte güçlük çekenler",
+      "İki ülke ve iki kimlik arasında sıkışmışlık ya da 'geri dönsem mi?' ikilemi yaşayanlar",
+      "Duygularını ikinci bir dilde değil, kendi ana dilinde derinlemesine ifade etmek isteyenler",
+    ],
+    process_items: [
+      "Göç ve taşınma sürecinin sizde yarattığı duygusal yükün yargılanmadan konuşulması",
+      "Yalnızlık, aidiyet kaybı ve sosyal bağ kurma zorluklarının birlikte ele alınması",
+      "Kültürel farklılıklar, iş/yaşam stresi ve belirsizlikle baş etme becerilerinin güçlendirilmesi",
+      "Aileyle uzaktan kurulan ilişkiler, suçluluk hissi ve sınırların gözden geçirilmesi",
+      "Bulunduğunuz ülkede kendi değerlerinize uygun, sürdürülebilir bir yaşam dengesi kurulması",
+    ],
+    body: `## Yurt dışında yaşamak neden bazen bu kadar yalnız hissettirir?
+
+Yeni bir ülkeye taşınmak yalnızca adres değiştirmek değildir; dilin, alışkanlıkların, esprilerin, destek ağının ve gündelik reflekslerin bir anda değişmesidir. Çevrenizdeki insanlar çoğu zaman yalnızca dışarıdan görünen fırsatları ve güzel fotoğrafları fark ederken, siz günün sonunda kendi odanızda derin bir yalnızlık ve yorgunluk hissedebilirsiniz.
+
+Bu deneyim bir zayıflık ya da "yanlış karar vermiş olma" göstergesi değildir. Göç ve kültürel uyum süreci; yas, özlem, heyecan ve belirsizliğin aynı anda yaşandığı doğal ama duygusal olarak yoğun bir geçiş dönemidir.
+
+## Ana dilde psikolojik danışmanlık neden önemlidir?
+
+Yabancı bir dili iş ve günlük yaşamda akıcı biçimde konuşsanız bile, duygularınızı en ince ayrıntısıyla ifade ettiğiniz dil çoğu zaman ana dilinizdir. Kendi dilinizde konuşurken kelimeleri seçmek için ekstra zihinsel çaba harcamaz, kültürel bağlamı uzun uzun açıklamak zorunda kalmazsınız.
+
+Görüşmelerde bu sayede doğrudan hissiyatınıza odaklanabilir; Türkçe (dilerseniz İngilizce veya Almanca) olarak kendinizi rahatça ifade edebilirsiniz.
+
+## Süreçte en sık ele alınan başlıklar
+
+- Gurbette yalnızlık, sosyal çevreden kopukluk ve yeni ilişkiler kurmakta zorlanma
+- Kültür şoku, dil yorgunluğu ve kendini "misafir gibi" hissetme
+- Aileyi geride bırakmış olma suçluluğu ve özel günlerde artan özlem
+- "Buraya mı aitim, döndüğümde aynı kişi olacak mıyım?" sorusu ve kimlik sıkışması
+- İş, kariyer veya yeni düzen kurma sürecinde artan kaygı ve tükenmişlik
+
+## Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleri
+
+Yurt dışında yaşarken saat farkı nedeniyle destek almayı ertelemenize gerek yok. Almanya, Hollanda, İngiltere, Fransa ve diğer Avrupa ülkeleri ile ABD ve Kanada saat dilimlerine uyumlu esnek görüşme saatleri sunuyorum. Otomatik saat dilimi çeviren takvim üzerinden kendi yerel saatinize göre uygun zaman aralıklarını kolayca görebilirsiniz.
+
+## Ücretsiz tanışma görüşmesi
+
+Sürece başlamadan önce aklınızdaki soruları sorabileceğiniz, nasıl çalıştığımı tanıyabileceğiniz ve birlikte ilerlemenin size uygun olup olmadığını değerlendirebileceğiniz bir **ücretsiz ön görüşme (tanışma görüşmesi)** imkânı sunuyorum. Ücretsiz ön görüşme hakkında bilgi almak ve uygun zaman belirlemek için benimle doğrudan iletişime geçebilirsiniz.`,
+    order_index: 1,
+    featured: true,
+    seo_title: "Yurt Dışında Yaşayanlar İçin Online Psikolojik Danışmanlık | Ecesu Karslı",
+    seo_description:
+      "Yurt dışında yaşayan Türkler için göç psikolojisi, yalnızlık ve uyum sürecinde ana dilde online danışmanlık. Avrupa ve Amerika saat dilimlerine uygun esnek saatler ve ücretsiz ön görüşme.",
+  },
+  {
+    translation_key: "erasmus-ogrencileri",
+    slug: "erasmus-ve-yurt-disi-ogrencileri-icin-psikolojik-destek",
+    title: "Erasmus ve Yurt Dışı Öğrencileri İçin Psikolojik Destek",
+    short_description:
+      "Erasmus, değişim programı veya yurt dışı eğitim sürecinde yalnızlık, kültür şoku, akademik baskı ve uyum zorlukları için online destek.",
+    summary:
+      "Erasmus veya yurt dışında eğitim süreci herkesin 'hayatının en güzel dönemi' diye anlattığı, ancak içeride yalnızlık, kültür şoku ve yoğun belirsizlik barındırabilen bir deneyimdir. Kendi dilinizde, saat diliminize uyumlu esnek saatlerle bu dönemi daha dengeli geçirmenize eşlik ediyorum.",
+    who_for: [
+      "Erasmus, değişim programı, lisans veya yüksek lisans için yurt dışında bulunan öğrenciler",
+      "İlk haftaların heyecanı geçtikten sonra beklenmedik bir yalnızlık ve boşluk hissedenler",
+      "'Herkes çok eğleniyor gibi görünüyor ama ben alışamadım' baskısını yaşayanlar",
+      "Yeni bir şehirde arkadaşlık kurmakta, dil bariyerini aşmakta veya günlük düzen kurmakta zorlananlar",
+      "Yurt dışındaki akademik beklentiler, maddi stres ya da ülkeye dönüş kaygısıyla bunalan öğrenciler",
+    ],
+    process_items: [
+      "Erasmus ve yurt dışı eğitim sürecindeki kültür şoku ve duygusal dalgalanmaların normalleştirilmesi",
+      "Yalnızlık, ev özlemi ve 'bu dönemi yeterince iyi değerlendiremiyorum' baskısının çalışılması",
+      "Yeni sosyal çevre kurma, sınır koyma ve günlük rutin oluşturma konusunda pratik adımlar",
+      "Farklı bir akademik sistemde odaklanma, erteleme ve performans kaygısının ele alınması",
+      "Dönem sonu yaklaşırken ülkeye dönüş ve ters kültür şokuna duygusal hazırlık",
+    ],
+    body: `## Erasmus'ta zorlanmak neden kimsenin konuşmadığı kadar yaygındır?
+
+Sosyal medyada Erasmus ve yurt dışı öğrenciliği çoğunlukla yalnızca seyahatler, yeni arkadaşlıklar ve özgürlük anlarıyla görünür. Bu yüzden kendinizi yabancı bir odada yalnız, yorgun ya da eve dönmek isterken bulduğunuzda *"Bende mi bir sorun var?"* diye düşünmeniz çok kolaydır.
+
+Oysa kültür şoku eğrisi neredeyse her öğrencinin içinden geçtiği bir süreçtir: ilk haftalardaki keşif ve heyecan yerini yorgunluğa, dil bariyerinin getirdiği tükenmişliğe ve aidiyet arayışına bırakabilir. Bu duygular deneyiminizin kötü gittiği anlamına gelmez; sadece desteğe ihtiyaç duyduğunuz bir geçiş anında olduğunuzu gösterir.
+
+## Öğrenci yaşamına özel olarak neler çalışıyoruz?
+
+- **Yalnızlık ve sosyal çevre baskısı:** Yeni insanlarla tanışma kaygısı, yüzeysel kalan sohbetler ve derin bağ kurma özlemi
+- **Ev ve aile özlemi:** Uzaktan aileyle ve eski arkadaşlarla değişen ilişkileri dengeleme
+- **Akademik ve günlük uyum:** Yabancı dilde ders takibi, ev arkadaşlarıyla sınırlar, yeni şehirde rutin kurma
+- **Kısa dönemli hedef odaklı destek:** Erasmus gibi bir ya da iki dönemlik süreçlere uygun, esnek ve sürdürülebilir görüşme planı
+- **Dönüş süreci (Ters kültür şoku):** Program bittiğinde eve ve eski çevreye yeniden uyum sağlama kaygısı
+
+## Avrupa ve Amerika saat dilimlerine uyumlu esnek saatler
+
+Ders programınız, sınav haftalarınız ve bulunduğunuz ülkenin saat dilimi göz önünde bulundurularak esnek randevu saatleri planlanır. Avrupa ve Amerika saat dilimlerine uyumlu takvim üzerinden kendi yerel saatinize otomatik çevrilmiş uygun zaman aralıklarını inceleyebilirsiniz.
+
+## Ücretsiz tanışma görüşmesi hakkında bilgi alın
+
+Yurt dışındayken ilk kez destek almaya karar vermek gözünüzde büyüyebilir. Süreci tanımanız, aklınızdaki soruları sormanız ve kendinizi rahat hissedip hissetmediğinizi görmeniz için **ücretsiz ön görüşme (tanışma görüşmesi)** sunuyorum. Ücretsiz ön görüşme hakkında bilgi almak için randevu formu ya da iletişim sayfası üzerinden bana kolayca ulaşabilirsiniz.`,
+    order_index: 2,
+    featured: true,
+    seo_title: "Erasmus ve Yurt Dışı Öğrencileri İçin Online Psikolojik Destek | Ecesu Karslı",
+    seo_description:
+      "Erasmus ve yurt dışı üniversite öğrencileri için yalnızlık, kültür şoku ve uyum sürecinde Türkçe online psikolojik destek. Esnek saat dilimleri ve ücretsiz tanışma görüşmesi.",
+  },
+  {
     translation_key: "sinav-kaygisi",
     slug: "sinav-kaygisi",
     title: "Sınav Kaygısı ve Online YKS / LGS Koçluğu",
@@ -48,7 +152,7 @@ Sınav sürecinde ebeveynlerin tutumu, öğrencinin yaşadığı baskının şid
 ## Görüşme biçimi
 
 Sınav dönemi kaygısı ve YKS / LGS motivasyonel öğrenci koçluğu görüşmeleri online olarak Türkiye'nin her ilinden yürütülebilir; dileyen danışanlar için Ankara'da yüz yüze görüşme seçeneği de mevcuttur. Yoğun hazırlık dönemlerinde online görüşmeler, yol süresini ortadan kaldırdığı için sıklıkla tercih edilmektedir.`,
-    order_index: 1,
+    order_index: 3,
     featured: true,
     seo_title: "Sınav Kaygısı ve Online YKS / LGS Öğrenci Koçluğu | Ecesu Karslı",
     seo_description:
@@ -100,7 +204,7 @@ Ebeveynlik yalnızca çocuğa dair bir mesele değildir. Yorgunluk, suçluluk hi
 ## Görüşme biçimi
 
 Ebeveyn danışmanlığı görüşmeleri Ankara'da yüz yüze ya da online olarak yapılabilir. Anne ve babanın birlikte katılmak istediği görüşmeler önceden planlanarak düzenlenebilir.`,
-    order_index: 2,
+    order_index: 4,
     featured: true,
     seo_title: "Ebeveyn Danışmanlığı | Ankara ve Online",
     seo_description:
@@ -153,7 +257,7 @@ Psikolojik danışmanlık tıbbi bir değerlendirme değildir ve tıbbi tanı ya
 ## Görüşme biçimi
 
 Görüşmeler Ankara'da yüz yüze ya da online olarak sürdürülebilir.`,
-    order_index: 3,
+    order_index: 5,
     featured: true,
     seo_title: "Sağlık Kaygısı Danışmanlığı | Ankara ve Online",
     seo_description:
@@ -203,7 +307,7 @@ Görüşmelerde hazır çözümler sunulmaz. Öncelik, bakım verenin deneyimini
 ## Görüşme biçimi
 
 Bakım sorumluluğu nedeniyle zaman planlaması zor olabildiğinden, bu görüşmelerde online seçenek sıklıkla tercih edilir. Ankara'da yüz yüze görüşme de mümkündür.`,
-    order_index: 4,
+    order_index: 6,
     featured: true,
     seo_title: "Özel İhtiyaçlı Çocukların Ailelerine Psikolojik Destek",
     seo_description:
@@ -256,7 +360,7 @@ Süreç boyunca kararsızlık, erteleme ve "geç kaldım" düşüncesi gibi sık
 ## Görüşme biçimi
 
 Görüşmeler Ankara'da yüz yüze ya da online olarak yürütülebilir.`,
-    order_index: 5,
+    order_index: 7,
     featured: true,
     seo_title: "Anlam Arayışı ve Yaşamsal Anlam Kaybı Danışmanlığı",
     seo_description:
@@ -307,7 +411,7 @@ Ardından; sınır koyma, ihtiyaç ifade etme ve kendine yönelik daha gerçekç
 ## Görüşme biçimi
 
 Görüşmeler Ankara'da yüz yüze ya da online olarak sürdürülebilir.`,
-    order_index: 6,
+    order_index: 8,
     featured: true,
     seo_title: "Özsaygı ve Kendilik Algısı Danışmanlığı | Ankara ve Online",
     seo_description:

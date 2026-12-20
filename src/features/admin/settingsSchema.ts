@@ -80,6 +80,12 @@ export const settingGroups: SettingGroupDef[] = [
       { name: "email", label: "E-posta", type: "text" },
       { name: "instagram", label: "Instagram bağlantısı", type: "url" },
       { name: "linkedin", label: "LinkedIn bağlantısı", type: "url" },
+      {
+        name: "calendarUrl",
+        label: "Online takvim bağlantısı (Cal.com / Calendly)",
+        type: "url",
+        hint: "Varsa otomatik saat çeviren dış takvim bağlantınız. Boş bırakılırsa sitedeki dahili saat dilimi takvimi kullanılır.",
+      },
     ],
   },
   {

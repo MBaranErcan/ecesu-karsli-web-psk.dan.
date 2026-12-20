@@ -25,9 +25,9 @@ export const trSettings: LocalizedSettings = {
     introBody:
       "Danışmanlık sürecinin, kişinin kendini yargılanmadan ifade edebildiği bir alanda başladığını düşünüyorum. Görüşmelerde hazır kalıplar yerine sizin anlatınızı merkeze alan bir yol izliyorum. Bilişsel davranışçı yaklaşım, şema yaklaşımı ve hümanistik yaklaşımdan beslenen bütüncül bir çerçeveyle çalışıyor, uygun olduğunda sanat terapisi uygulamalarından yararlanıyorum.",
     introCta: "Hakkımda daha fazlası",
-    processStep1Title: "Tanışma ve ön görüşme",
+    processStep1Title: "Ücretsiz tanışma ve ön görüşme",
     processStep1Body:
-      "İlk görüşmede sizi zorlayan konuyu, beklentilerinizi ve nasıl bir destek aradığınızı konuşuyoruz. Bu görüşme aynı zamanda birlikte çalışmanın size uygun olup olmadığını değerlendirme fırsatı.",
+      "Sürece başlamadan önce sizi zorlayan konuyu, beklentilerinizi ve nasıl bir destek aradığınızı konuşabileceğimiz ücretsiz bir ön görüşme (tanışma görüşmesi) sunuyorum. Bilgi almak için iletişime geçebilirsiniz.",
     processStep2Title: "İhtiyacın anlaşılması",
     processStep2Body:
       "Zorlanmanın hangi durumlarda ortaya çıktığını, nasıl sürdüğünü ve gündelik hayatınızı nasıl etkilediğini birlikte inceliyoruz. Aceleye getirmeden, sizin hızınızda ilerliyoruz.",
@@ -41,7 +41,7 @@ export const trSettings: LocalizedSettings = {
       "Ankara'da sabit bir klinik adresi yerine esnek ofis kullanımıyla çalışıyorum. Aşağıdaki bölgelerde görüşme organize edilebiliyor; görüşme yeri randevu oluşturulurken birlikte netleştiriliyor.",
     ctaTitle: "Başlamak için hazır hissetmeniz yeterli",
     ctaBody:
-      "Süreç hakkında merak ettiklerinizi konuşabileceğimiz bir ön görüşmeyle başlayabiliriz. Form doldurmanız bir yükümlülük oluşturmaz; birlikte çalışmanın size uygun olup olmadığına birlikte karar veririz.",
+      "Süreç hakkında merak ettiklerinizi konuşabileceğimiz ücretsiz ön görüşme (tanışma görüşmesi) hakkında bilgi almak için benimle iletişime geçebilir ya da Avrupa ve Amerika saat dilimlerine uyumlu takvimden uygun bir zaman seçebilirsiniz.",
     ctaLabel: "Ön görüşme talebi oluştur",
   },
 };

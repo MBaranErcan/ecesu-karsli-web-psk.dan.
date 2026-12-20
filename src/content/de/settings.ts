@@ -25,9 +25,9 @@ export const deSettings: LocalizedSettings = {
     introBody:
       "Ich bin überzeugt, dass Beratung dort beginnt, wo ein Mensch ohne Bewertung über sich sprechen kann. Statt ein fertiges Schema anzuwenden, gehe ich von Ihrer eigenen Schilderung aus. Ich arbeite in einem integrativen Rahmen, der sich am kognitiv-verhaltenstherapeutischen, am Schema- und am humanistischen Ansatz orientiert, und nutze kunsttherapeutische Elemente dort, wo sie passen.",
     introCta: "Mehr über mich",
-    processStep1Title: "Kennenlernen und Erstgespräch",
+    processStep1Title: "Kostenloses Kennenlerngespräch",
     processStep1Body:
-      "Im ersten Gespräch sprechen wir darüber, was Sie belastet, was Sie erwarten und welche Art von Unterstützung Sie suchen. Es ist zugleich Ihre Gelegenheit zu prüfen, ob die Zusammenarbeit für Sie passt.",
+      "Vor Beginn einer regelmäßigen Begleitung biete ich ein kostenloses Kennenlerngespräch (Vorgespräch) an, in dem wir Ihre Fragen klären und schauen, ob die Zusammenarbeit passt. Kontaktieren Sie mich gern für weitere Informationen.",
     processStep2Title: "Das Anliegen verstehen",
     processStep2Body:
       "Wir schauen gemeinsam, in welchen Situationen die Belastung auftritt, wodurch sie aufrechterhalten wird und wie sie Ihren Alltag beeinflusst. Ohne Eile, in Ihrem Tempo.",
@@ -41,7 +41,7 @@ export const deSettings: LocalizedSettings = {
       "Statt einer festen Praxisadresse arbeite ich in Ankara mit flexibler Büronutzung. In den folgenden Stadtteilen lassen sich Gespräche organisieren; der genaue Ort wird bei der Terminvereinbarung festgelegt.",
     ctaTitle: "Es genügt, wenn Sie sich bereit fühlen",
     ctaBody:
-      "Wir können mit einem Erstgespräch beginnen, in dem Sie alles fragen können, was Sie über den Ablauf wissen möchten. Das Ausfüllen des Formulars verpflichtet Sie zu nichts; ob die Zusammenarbeit passt, entscheiden wir gemeinsam.",
+      "Nehmen Sie gern Kontakt auf, um Informationen zum kostenlosen Kennenlerngespräch zu erhalten, oder wählen Sie im Zeitzonen-Kalender eine passende Zeit für Europa und Amerika.",
     ctaLabel: "Erstgespräch anfragen",
   },
 };
