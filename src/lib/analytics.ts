@@ -51,10 +51,23 @@ export function isAnalyticsOptedOut(): boolean {
 export function setAnalyticsOptOut(optOut: boolean): void {
   if (typeof window === "undefined") return;
   try {
-    if (optOut) {
+    // "0" değerini açıkça saklıyoruz ki admin paneline yeniden girildiğinde
+    // kullanıcının test amaçlı açtığı takip otomatik tekrar kapatılmasın.
+    window.localStorage.setItem(ANALYTICS_OPT_OUT_KEY, optOut ? "1" : "0");
+  } catch {
+    // Depolama kısıtlı ortamlarda sessizce devam et.
+  }
+}
+
+/**
+ * Yönetim paneline giren bir cihazda daha önce manuel tercih yapılmadıysa
+ * o cihazı otomatik olarak istatistiklerden hariç tutar.
+ */
+export function ensureAdminDeviceOptOut(): void {
+  if (typeof window === "undefined") return;
+  try {
+    if (window.localStorage.getItem(ANALYTICS_OPT_OUT_KEY) === null) {
       window.localStorage.setItem(ANALYTICS_OPT_OUT_KEY, "1");
-    } else {
-      window.localStorage.removeItem(ANALYTICS_OPT_OUT_KEY);
     }
   } catch {
     // Depolama kısıtlı ortamlarda sessizce devam et.

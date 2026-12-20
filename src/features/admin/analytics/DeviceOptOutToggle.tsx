@@ -43,7 +43,7 @@ export function DeviceOptOutToggle() {
           optedOut ? "bg-emerald-500" : "bg-ink-300",
         )}
       />
-      {optedOut ? "Bu cihaz hariç tutuluyor" : "Bu cihazı sayma"}
+      {optedOut ? "Bu cihaz sayılmıyor (Hariç)" : "Bu cihaz şu an sayılıyor"}
     </button>
   );
 }

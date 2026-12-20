@@ -3,6 +3,7 @@ import { requireAdmin } from "@/features/admin/auth";
 import { adminCopy } from "@/features/admin/copy";
 import { signOut } from "@/features/admin/actions/auth";
 import { Sidebar, type SidebarItem } from "@/features/admin/Sidebar";
+import { AdminAnalyticsAutoOptOut } from "@/features/admin/analytics/AdminAnalyticsAutoOptOut";
 
 const items: SidebarItem[] = [
   { label: adminCopy.nav.dashboard, href: "/admin" },
@@ -22,6 +23,7 @@ export default async function AdminPanelLayout({ children }: { children: React.R
 
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-7xl flex-col lg:flex-row">
+      <AdminAnalyticsAutoOptOut />
       <aside className="border-b border-ink-200 bg-white px-5 py-6 lg:w-64 lg:shrink-0 lg:border-b-0 lg:border-r">
         <div className="mb-8">
           <p className="font-serif text-lg text-ink-900">Ecesu Karslı</p>

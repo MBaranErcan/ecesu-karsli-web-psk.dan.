@@ -50,12 +50,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const perLocale = await Promise.all(
-    locales.map(async (locale) => ({
-      locale,
-      services: await listServices(locale),
-      posts: await listPosts(locale),
-      categories: await listCategories(locale),
-    })),
+    locales.map(async (locale) => {
+      const [services, posts, allCategories] = await Promise.all([
+        listServices(locale),
+        listPosts(locale),
+        listCategories(locale),
+      ]);
+      // Boş kategoriler noindex olduğu için yalnızca en az 1 yazısı olan kategorileri sitemap'e ekle.
+      const usedSlugs = new Set(
+        posts.map((post) => post.category?.slug).filter((slug): slug is string => Boolean(slug)),
+      );
+      const categories = allCategories.filter((cat) => usedSlugs.has(cat.slug));
+      return { locale, services, posts, categories };
+    }),
   );
 
   const collect = (

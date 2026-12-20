@@ -413,7 +413,9 @@ export default async function AdminAnalyticsPage({
             <Card>
               <h2 className="font-serif text-lg text-ink-900">Nereden Geldiler?</h2>
               <p className="mt-1 text-xs text-ink-500">
-                Ziyaretçilerin siteye hangi kanaldan ulaştığı ve o kanaldan gelen iletişim sayısı.
+                Ziyaretçilerin siteye hangi kanaldan ulaştığı. &ldquo;Doğrudan Giriş&rdquo;; adresi
+                elle yazanları, yer iminden açanları veya WhatsApp/DM gibi uygulamalardan etiketsiz
+                linke tıklayanları kapsar.
               </p>
               {data.channels.length > 0 ? (
                 <ul className="mt-5 space-y-2.5">

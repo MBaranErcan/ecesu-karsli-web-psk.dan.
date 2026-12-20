@@ -24,6 +24,7 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
             key={item}
             href={`/api/language?to=${item}&path=${encodeURIComponent(currentPath)}`}
             hrefLang={item}
+            rel="nofollow"
             aria-current={active ? "true" : undefined}
             title={localeLabels[item]}
             className={cn(
