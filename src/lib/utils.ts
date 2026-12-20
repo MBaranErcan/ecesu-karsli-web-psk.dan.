@@ -24,9 +24,13 @@ export function slugify(input: string): string {
 }
 
 const localeTags: Record<string, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE" };
+const DEFAULT_TIMEZONE = "Europe/Istanbul";
 
 function formatter(locale: string, options: Intl.DateTimeFormatOptions) {
-  return new Intl.DateTimeFormat(localeTags[locale] ?? "tr-TR", options);
+  return new Intl.DateTimeFormat(localeTags[locale] ?? "tr-TR", {
+    timeZone: DEFAULT_TIMEZONE,
+    ...options,
+  });
 }
 
 export function formatDate(value: string | Date | null | undefined, locale = "tr"): string {
