@@ -2,6 +2,7 @@ import Link from "next/link";
 import { requireAdmin } from "@/features/admin/auth";
 import { adminCopy } from "@/features/admin/copy";
 import { AdminPageHeader, Badge, Card, EmptyState } from "@/features/admin/ui";
+import { getDashboardAnalyticsSummary } from "@/features/admin/analytics/queries";
 import { formatDateTime } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
@@ -18,7 +19,7 @@ interface RequestRow {
 export default async function AdminDashboardPage() {
   const { supabase } = await requireAdmin();
 
-  const [posts, drafts, published, newRequests, totalRequests, recent, services] =
+  const [posts, drafts, published, newRequests, totalRequests, recent, services, analytics7d] =
     await Promise.all([
       supabase.from("blog_posts").select("id", { count: "exact", head: true }),
       supabase.from("blog_posts").select("id", { count: "exact", head: true }).eq("status", "draft"),
@@ -37,14 +38,29 @@ export default async function AdminDashboardPage() {
         .order("created_at", { ascending: false })
         .limit(6),
       supabase.from("services").select("id", { count: "exact", head: true }),
+      getDashboardAnalyticsSummary(supabase),
     ]);
 
   const stats = [
-    { label: "Toplam blog yazısı", value: posts.count ?? 0, href: "/admin/blog" },
-    { label: "Taslak yazılar", value: drafts.count ?? 0, href: "/admin/blog?status=draft" },
-    { label: "Yayınlanan yazılar", value: published.count ?? 0, href: "/admin/blog?status=published" },
+    ...(analytics7d.available
+      ? [
+          {
+            label: "Son 7 gün ziyaretçi",
+            value: analytics7d.visitors7d,
+            href: "/admin/istatistikler",
+          },
+          {
+            label: "Son 7 gün iletişim / dönüşüm",
+            value: analytics7d.conversions7d,
+            href: "/admin/istatistikler",
+          },
+        ]
+      : []),
     { label: "Yeni randevu talebi", value: newRequests.count ?? 0, href: "/admin/talepler?status=yeni" },
     { label: "Toplam talep", value: totalRequests.count ?? 0, href: "/admin/talepler" },
+    { label: "Yayınlanan yazılar", value: published.count ?? 0, href: "/admin/blog?status=published" },
+    { label: "Taslak yazılar", value: drafts.count ?? 0, href: "/admin/blog?status=draft" },
+    { label: "Toplam blog yazısı", value: posts.count ?? 0, href: "/admin/blog" },
     { label: "Çalışma alanı", value: services.count ?? 0, href: "/admin/calisma-alanlari" },
   ];
 

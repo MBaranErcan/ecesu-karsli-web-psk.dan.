@@ -135,3 +135,39 @@ export interface AdminRow {
   full_name: string | null;
   created_at: string;
 }
+
+export type AnalyticsDevice = "mobile" | "tablet" | "desktop";
+
+export type AnalyticsChannel =
+  | "ad_instagram"
+  | "ad_google"
+  | "ad_facebook"
+  | "ad_tiktok"
+  | "ad_other"
+  | "instagram"
+  | "google"
+  | "whatsapp"
+  | "facebook"
+  | "linkedin"
+  | "youtube"
+  | "referral"
+  | "direct";
+
+export interface AnalyticsEventRow {
+  id: number;
+  created_at: string;
+  event_type: string;
+  session_id: string;
+  path: string;
+  locale: string | null;
+  referrer_host: string | null;
+  channel: AnalyticsChannel | string;
+  is_ad: boolean;
+  utm_source: string | null;
+  utm_medium: string | null;
+  utm_campaign: string | null;
+  utm_content: string | null;
+  device: AnalyticsDevice;
+  country: string | null;
+  city: string | null;
+}

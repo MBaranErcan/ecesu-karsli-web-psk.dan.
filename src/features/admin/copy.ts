@@ -19,6 +19,7 @@ export const adminCopy = {
   nav: {
     dashboard: "Genel bakış",
     requests: "Randevu talepleri",
+    analytics: "İstatistikler",
     blog: "Blog yazıları",
     categories: "Blog kategorileri",
     services: "Çalışma alanları",

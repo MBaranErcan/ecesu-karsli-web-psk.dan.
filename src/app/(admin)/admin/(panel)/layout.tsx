@@ -7,6 +7,7 @@ import { Sidebar, type SidebarItem } from "@/features/admin/Sidebar";
 const items: SidebarItem[] = [
   { label: adminCopy.nav.dashboard, href: "/admin" },
   { label: adminCopy.nav.requests, href: "/admin/talepler" },
+  { label: adminCopy.nav.analytics, href: "/admin/istatistikler" },
   { label: adminCopy.nav.blog, href: "/admin/blog" },
   { label: adminCopy.nav.categories, href: "/admin/kategoriler" },
   { label: adminCopy.nav.services, href: "/admin/calisma-alanlari" },
