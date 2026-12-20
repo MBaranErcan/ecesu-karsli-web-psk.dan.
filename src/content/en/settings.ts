@@ -41,7 +41,7 @@ export const enSettings: LocalizedSettings = {
       "Rather than a fixed clinic address in Ankara, I work through flexible office use. Sessions can be arranged in the districts below; the exact location is agreed when the appointment is made.",
     ctaTitle: "Feeling ready to start is enough",
     ctaBody:
-      "Get in touch to learn more about a free introductory session, or choose a convenient slot from the automatic timezone calendar suited to European and American time zones.",
+      "Get in touch to learn more about a free introductory session, or request a flexible time suited to European and American time zones.",
     ctaLabel: "Request an introductory session",
   },
 };

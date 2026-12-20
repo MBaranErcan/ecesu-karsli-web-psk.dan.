@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ButtonLink, buttonClasses } from "@/components/ui/Button";
+import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { ContentPage } from "@/components/shared/ContentPage";
 import { CtaSection } from "@/components/shared/CtaSection";
@@ -60,9 +60,6 @@ export default async function Page({ params }: Params) {
 
   const expatService = services.find((s) => s.translation_key === "yurt-disinda-yasayanlar");
   const erasmusService = services.find((s) => s.translation_key === "erasmus-ogrencileri");
-  const calendarHref =
-    settings.contact.calendarUrl || `${href(locale, "appointment")}#saat-dilimi-takvimi`;
-  const isExternalCalendar = Boolean(settings.contact.calendarUrl);
 
   const url = absoluteUrl(href(locale, ROUTE_KEY));
 
@@ -113,20 +110,9 @@ export default async function Page({ params }: Params) {
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
-            {isExternalCalendar ? (
-              <a
-                href={calendarHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={buttonClasses("primary", "md")}
-              >
-                {dict.online.abroadCalendarCta}
-              </a>
-            ) : (
-              <ButtonLink href={calendarHref} size="md">
-                {dict.online.abroadCalendarCta}
-              </ButtonLink>
-            )}
+            <ButtonLink href={href(locale, "appointment")} size="md" data-analytics="randevu_cta">
+              {settings.home.ctaLabel}
+            </ButtonLink>
             <ButtonLink href={href(locale, "contact")} variant="secondary" size="md">
               {dict.online.abroadContactCta}
             </ButtonLink>

@@ -119,7 +119,7 @@ Eine stabile Internetverbindung und ein Gerät mit funktionierender Kamera und M
 
 ## Ist die Teilnahme aus dem Ausland möglich?
 
-Ja. Ich arbeite regelmäßig mit Menschen, die im Ausland leben, sowie mit Erasmus- und Auslandsstudierenden. Ich biete **flexible Terminzeiten passend zu europäischen und amerikanischen Zeitzonen**; im Zeitzonen-Kalender auf der Terminseite sehen Sie verfügbare Zeiten automatisch in Ihrer Ortszeit. Die Gespräche können auf Türkisch, Englisch oder Deutsch stattfinden.
+Ja. Ich arbeite regelmäßig mit Menschen, die im Ausland leben, sowie mit Erasmus- und Auslandsstudierenden. Ich biete **flexible Terminzeiten passend zu europäischen und amerikanischen Zeitzonen**; die Uhrzeit stimmen wir gemeinsam auf Ihre Ortszeit ab. Die Gespräche können auf Türkisch, Englisch oder Deutsch stattfinden.
 
 ## Kostenloses Kennenlerngespräch und Terminvereinbarung
 

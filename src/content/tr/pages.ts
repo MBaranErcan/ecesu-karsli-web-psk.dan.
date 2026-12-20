@@ -119,7 +119,7 @@ Kararlı bir internet bağlantısı, kamerası ve mikrofonu çalışan bir cihaz
 
 ## Yurt dışından görüşme yapılabilir mi?
 
-Evet. Özellikle yurt dışında yaşayan ve Erasmus ya da yurt dışı eğitim sürecindeki danışanlarla sıkça çalışıyorum. **Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleri** sunuyorum; randevu sayfasındaki otomatik saat çeviren takvim üzerinden bulunduğunuz ülkenin yerel saatine göre uygun aralıkları kolayca inceleyebilirsiniz. Görüşmeler Türkçe, İngilizce ve Almanca olarak yapılabilir.
+Evet. Özellikle yurt dışında yaşayan ve Erasmus ya da yurt dışı eğitim sürecindeki danışanlarla sıkça çalışıyorum. **Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleri** sunuyorum; görüşme saati bulunduğunuz ülkenin yerel saatine göre birlikte belirlenir. Görüşmeler Türkçe, İngilizce ve Almanca olarak yapılabilir.
 
 ## Ücretsiz tanışma görüşmesi ve randevu
 

@@ -41,7 +41,7 @@ export const deSettings: LocalizedSettings = {
       "Statt einer festen Praxisadresse arbeite ich in Ankara mit flexibler Büronutzung. In den folgenden Stadtteilen lassen sich Gespräche organisieren; der genaue Ort wird bei der Terminvereinbarung festgelegt.",
     ctaTitle: "Es genügt, wenn Sie sich bereit fühlen",
     ctaBody:
-      "Nehmen Sie gern Kontakt auf, um Informationen zum kostenlosen Kennenlerngespräch zu erhalten, oder wählen Sie im Zeitzonen-Kalender eine passende Zeit für Europa und Amerika.",
+      "Nehmen Sie gern Kontakt auf, um Informationen zum kostenlosen Kennenlerngespräch zu erhalten, oder fragen Sie eine flexible Zeit für europäische und amerikanische Zeitzonen an.",
     ctaLabel: "Erstgespräch anfragen",
   },
 };

@@ -41,7 +41,7 @@ export const trSettings: LocalizedSettings = {
       "Ankara'da sabit bir klinik adresi yerine esnek ofis kullanımıyla çalışıyorum. Aşağıdaki bölgelerde görüşme organize edilebiliyor; görüşme yeri randevu oluşturulurken birlikte netleştiriliyor.",
     ctaTitle: "Başlamak için hazır hissetmeniz yeterli",
     ctaBody:
-      "Süreç hakkında merak ettiklerinizi konuşabileceğimiz ücretsiz ön görüşme (tanışma görüşmesi) hakkında bilgi almak için benimle iletişime geçebilir ya da Avrupa ve Amerika saat dilimlerine uyumlu takvimden uygun bir zaman seçebilirsiniz.",
+      "Süreç hakkında merak ettiklerinizi konuşabileceğimiz ücretsiz ön görüşme (tanışma görüşmesi) hakkında bilgi almak için benimle iletişime geçebilir ya da Avrupa ve Amerika saat dilimlerine uyumlu esnek saatlerle ön görüşme talebi oluşturabilirsiniz.",
     ctaLabel: "Ön görüşme talebi oluştur",
   },
 };

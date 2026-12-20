@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ButtonLink, buttonClasses } from "@/components/ui/Button";
+import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHeader } from "@/components/shared/PageHeader";
@@ -59,10 +59,6 @@ export default async function ContactPage({ params }: Params) {
       ? { label: dict.contact.linkedinLabel, value: contact.linkedin.replace(/^https?:\/\//, ""), href: contact.linkedin }
       : null,
   ].filter((item) => item !== null);
-
-  const calendarHref =
-    contact.calendarUrl || `${href(locale, "appointment")}#saat-dilimi-takvimi`;
-  const isExternalCalendar = Boolean(contact.calendarUrl);
 
   const url = absoluteUrl(href(locale, "contact"));
 
@@ -152,24 +148,10 @@ export default async function ContactPage({ params }: Params) {
             <p className="mt-4 text-[1rem] leading-relaxed text-ink-600">
               {dict.contact.preferFormBody}
             </p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-7">
               <ButtonLink href={href(locale, "appointment")} size="lg" data-analytics="randevu_cta">
                 {settings.home.ctaLabel}
               </ButtonLink>
-              {isExternalCalendar ? (
-                <a
-                  href={calendarHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={buttonClasses("secondary", "lg")}
-                >
-                  {dict.contact.calendarLinkLabel}
-                </a>
-              ) : (
-                <ButtonLink href={calendarHref} variant="secondary" size="lg">
-                  {dict.contact.calendarLinkLabel}
-                </ButtonLink>
-              )}
             </div>
 
             <div className="mt-10 space-y-6 border-t border-ice-200 pt-7">

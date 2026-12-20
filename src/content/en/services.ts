@@ -43,7 +43,7 @@ Even when you work and socialise fluently in a second language, emotions are oft
 
 ## Flexible hours for European and American time zones
 
-Time differences should not delay getting support. I offer flexible online scheduling compatible with European (CET/GMT) and North American (EST/CST/PST) time zones. You can check available windows automatically converted into your local time via the timezone calendar.
+Time differences should not delay getting support. I offer flexible online scheduling compatible with European (CET/GMT) and North American (EST/CST/PST) time zones, arranged together around your local schedule.
 
 ## Free introductory session
 
@@ -92,7 +92,7 @@ In reality, the culture-shock curve is something most international students go 
 
 ## Flexible hours for European and American time zones
 
-Sessions are scheduled flexibly around your classes, exam periods and local time zone across Europe and the Americas. You can view available times automatically converted to your local time using the timezone calendar.
+Sessions are scheduled flexibly around your classes, exam periods and local time zone across Europe and the Americas. We agree together on a session time that fits your schedule comfortably.
 
 ## Ask about a free introductory session
 

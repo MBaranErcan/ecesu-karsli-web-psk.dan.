@@ -7,7 +7,6 @@ export interface SharedSettings {
     email: string;
     instagram: string;
     linkedin: string;
-    calendarUrl: string;
   };
   locations: {
     regions: string;

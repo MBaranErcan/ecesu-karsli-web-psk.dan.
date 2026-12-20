@@ -119,7 +119,7 @@ A stable internet connection and a device with a working camera and microphone a
 
 ## Can I join from abroad?
 
-Yes. I work regularly with expats living abroad and Erasmus or international students. I offer **flexible scheduling compatible with European and American time zones**; you can check times automatically converted to your local clock via the timezone calendar on the booking page. Sessions can be held in Turkish, English or German.
+Yes. I work regularly with expats living abroad and Erasmus or international students. I offer **flexible scheduling compatible with European and American time zones**; we agree together on a time that suits your local clock. Sessions can be held in Turkish, English or German.
 
 ## Free introductory session and booking
 

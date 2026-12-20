@@ -45,7 +45,7 @@ Görüşmelerde bu sayede doğrudan hissiyatınıza odaklanabilir; Türkçe (dil
 
 ## Avrupa ve Amerika saat dilimlerine uyumlu esnek randevu saatleri
 
-Yurt dışında yaşarken saat farkı nedeniyle destek almayı ertelemenize gerek yok. Almanya, Hollanda, İngiltere, Fransa ve diğer Avrupa ülkeleri ile ABD ve Kanada saat dilimlerine uyumlu esnek görüşme saatleri sunuyorum. Otomatik saat dilimi çeviren takvim üzerinden kendi yerel saatinize göre uygun zaman aralıklarını kolayca görebilirsiniz.
+Yurt dışında yaşarken saat farkı nedeniyle destek almayı ertelemenize gerek yok. Almanya, Hollanda, İngiltere, Fransa ve diğer Avrupa ülkeleri ile ABD ve Kanada saat dilimlerine uyumlu esnek görüşme saatleri sunuyorum. Görüşme saatini bulunduğunuz ülkenin yerel saatine göre birlikte planlıyoruz.
 
 ## Ücretsiz tanışma görüşmesi
 
@@ -94,7 +94,7 @@ Oysa kültür şoku eğrisi neredeyse her öğrencinin içinden geçtiği bir s�
 
 ## Avrupa ve Amerika saat dilimlerine uyumlu esnek saatler
 
-Ders programınız, sınav haftalarınız ve bulunduğunuz ülkenin saat dilimi göz önünde bulundurularak esnek randevu saatleri planlanır. Avrupa ve Amerika saat dilimlerine uyumlu takvim üzerinden kendi yerel saatinize otomatik çevrilmiş uygun zaman aralıklarını inceleyebilirsiniz.
+Ders programınız, sınav haftalarınız ve bulunduğunuz ülkenin saat dilimi göz önünde bulundurularak esnek randevu saatleri planlanır. Avrupa ve Amerika saat dilimlerine uyumlu görüşme saatlerini sizin programınıza göre birlikte belirliyoruz.
 
 ## Ücretsiz tanışma görüşmesi hakkında bilgi alın
 

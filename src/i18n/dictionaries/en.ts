@@ -90,8 +90,7 @@ export const en: Dictionary = {
     abroadEyebrow: "Living Abroad & Erasmus · Flexible Time Zones",
     abroadTitle: "Flexible sessions for European & American time zones and a free introductory call",
     abroadBody:
-      "Whether you live abroad or are studying on Erasmus, we can arrange flexible times suited to your local time zone. Get in touch to learn about a free introductory session or check times automatically converted to your local clock.",
-    abroadCalendarCta: "Open timezone calendar",
+      "Whether you live abroad or are studying on Erasmus, we can arrange flexible times suited to your local time zone. Get in touch to learn about a free introductory session or submit an introductory session request.",
     abroadContactCta: "Contact for a free introductory session",
     abroadExpatLink: "Online counselling for expats",
     abroadErasmusLink: "Support for Erasmus & international students",
@@ -137,18 +136,17 @@ export const en: Dictionary = {
     abroadSupport: {
       eyebrow: "Flexible Time Zones & Free Introductory Session",
       title: "Flexible scheduling for European and American time zones",
-      tocLabel: "Timezone calendar & free introductory session",
+      tocLabel: "Flexible time zones & free introductory session",
       lead:
-        "Time differences or hesitation about taking the first step should not keep you from getting support while abroad. Check available times automatically converted into your local time zone, or get in touch to learn about a free introductory session.",
+        "Time differences or hesitation about taking the first step should not keep you from getting support while abroad. We arrange flexible sessions suited to European and American time zones, and you can get in touch to learn about a free introductory session.",
       timezoneTitle: "Hours suited to European & American time zones",
       timezoneBody:
-        "I offer flexible online session hours compatible with European (CET/GMT) and North American (EST/CST/PST) time zones. Use the automatic timezone calendar link to view available windows in your local time.",
-      calendarCta: "Open timezone calendar",
+        "I offer flexible online session hours compatible with European (CET/GMT) and North American (EST/CST/PST) time zones. We agree together on a session time that fits your local schedule.",
       freeIntroTitle: "Free introductory session",
       freeIntroBody:
         "Before starting ongoing sessions, I offer a free introductory session where we can meet briefly, go over your questions and see whether working together feels right for you. Please get in touch for information about the free introductory session.",
       freeIntroPrimaryCta: "Contact for free introductory session",
-      freeIntroSecondaryCta: "Fill in introductory form",
+      freeIntroSecondaryCta: "Request an introductory session",
     },
   },
   blog: {
@@ -194,34 +192,10 @@ export const en: Dictionary = {
     preferFormTitle: "Ask about a free introductory session",
     preferFormBody:
       "Before starting ongoing sessions, get in touch or fill in the form to learn more about a free introductory session and find a time suited to your time zone.",
-    calendarLinkLabel: "Open automatic timezone calendar",
   },
   appointment: {
-    freeIntroEyebrow: "Free Introductory Session",
-    freeIntroTitle: "Get in touch to learn about a free introductory session",
-    freeIntroBody:
-      "Before committing to regular sessions, I offer a free introductory session so we can meet, answer your questions and see if working together suits you. Pick a convenient slot automatically converted to your European or American time zone below, or reach out directly.",
-    freeIntroContactCta: "Go to contact page",
-    timezoneCalendar: {
-      eyebrow: "Europe & Americas Friendly Hours",
-      title: "Automatic timezone-converting calendar",
-      lead:
-        "Your local time zone is detected automatically and flexible online session windows are converted from Türkiye time into your local clock. Selecting a time pre-fills the introductory form below.",
-      externalCalendarCta: "Book directly on online calendar",
-      timezoneLabel: "Your time zone (auto-detected, editable)",
-      detectedPrefix: "Detected time zone",
-      yourCurrentTime: "Your local time",
-      turkiyeCurrentTime: "Türkiye time",
-      dayStepLabel: "1. Choose a day",
-      slotStepLabel: "2. Choose a slot in your local time",
-      slotPrefillTemplate: "[Calendar] Preferred slot: {date}, {localTime} ({timeZone}) / Türkiye time {trtTime}. I would like information about the free introductory session.",
-      selectedBannerPrefix: "Selected slot added to the form:",
-      selectedBannerSuffix: "Submit the form below to complete your request.",
-      helperNote:
-        "Daytime hours suited to Europe (CET/GMT) and the Americas (EST/CST/PST) are shown automatically. If you prefer another time, simply mention it in the message field below.",
-      freeIntroHint: "Would you like to ask about the free introductory session first?",
-      contactForFreeIntro: "Get in touch →",
-    },
+    freeIntroNote:
+      "Fill in the form below to learn more about a free introductory session and arrange flexible hours suited to European and American time zones. The details you share are used only to contact you.",
     formTitle: "Introductory session request",
     formLead:
       "Filling in the fields below is enough. Only the details needed to contact you are requested.",

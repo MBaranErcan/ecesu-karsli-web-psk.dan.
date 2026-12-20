@@ -14,7 +14,6 @@ export const sharedSettings: SharedSettings = {
     email: "",
     instagram: "",
     linkedin: "",
-    calendarUrl: "",
   },
   locations: {
     regions: "Tunalı, Bahçelievler, Koru, Mamak",

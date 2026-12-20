@@ -43,7 +43,7 @@ Selbst wenn man im Beruf und Alltag sicher eine Fremdsprache spricht, lassen sic
 
 ## Flexible Zeiten für europäische und amerikanische Zeitzonen
 
-Zeitzonenunterschiede sollten kein Hindernis für Unterstützung sein. Ich biete flexible Online-Terminzeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen. Im automatisch umrechnenden Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster direkt in Ihrer Ortszeit.
+Zeitzonenunterschiede sollten kein Hindernis für Unterstützung sein. Ich biete flexible Online-Terminzeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen, die wir gemeinsam auf Ihre Ortszeit abstimmen.
 
 ## Kostenloses Kennenlerngespräch
 
@@ -92,7 +92,7 @@ Tatsächlich durchlaufen sehr viele Auslandsstudierende die typische Kulturschoc
 
 ## Flexible Zeiten für europäische und amerikanische Zeitzonen
 
-Die Termine richten sich flexibel nach Ihrem Stundenplan, Prüfungsphasen und Ihrer Ortszeit in Europa oder Amerika. Über den Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster automatisch in Ihrer lokalen Uhrzeit umgerechnet.
+Die Termine richten sich flexibel nach Ihrem Stundenplan, Prüfungsphasen und Ihrer Ortszeit in Europa oder Amerika. Die passende Uhrzeit stimmen wir gemeinsam ab.
 
 ## Informationen zum kostenlosen Kennenlerngespräch
 

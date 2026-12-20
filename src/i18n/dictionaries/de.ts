@@ -90,8 +90,7 @@ export const de: Dictionary = {
     abroadEyebrow: "Leben im Ausland & Erasmus · Flexible Zeitzonen",
     abroadTitle: "Flexible Zeiten für Europa & Amerika und ein kostenloses Kennenlerngespräch",
     abroadBody:
-      "Ob Sie im Ausland leben oder ein Erasmus-Semester absolvieren – wir planen flexible Termine passend zu Ihrer Ortszeit. Nehmen Sie für Informationen zum kostenlosen Kennenlerngespräch Kontakt auf oder nutzen Sie den Zeitzonen-Kalender.",
-    abroadCalendarCta: "Zeitzonen-Kalender öffnen",
+      "Ob Sie im Ausland leben oder ein Erasmus-Semester absolvieren – wir planen flexible Termine passend zu Ihrer Ortszeit. Nehmen Sie für Informationen zum kostenlosen Kennenlerngespräch Kontakt auf oder senden Sie eine Erstgespräch-Anfrage.",
     abroadContactCta: "Kontakt für kostenloses Vorgespräch",
     abroadExpatLink: "Online-Beratung für Menschen im Ausland",
     abroadErasmusLink: "Unterstützung für Erasmus- & Auslandsstudierende",
@@ -137,18 +136,17 @@ export const de: Dictionary = {
     abroadSupport: {
       eyebrow: "Flexible Zeitzonen & Kostenloses Kennenlerngespräch",
       title: "Flexible Terminplanung für europäische und amerikanische Zeitzonen",
-      tocLabel: "Zeitzonen-Kalender & kostenloses Kennenlerngespräch",
+      tocLabel: "Flexible Zeitzonen & kostenloses Kennenlerngespräch",
       lead:
-        "Zeitzonenunterschiede oder Unsicherheit vor dem ersten Schritt sollten kein Hindernis sein. Über den automatisch umrechnenden Zeitzonen-Kalender sehen Sie passende Zeiten in Ihrer Ortszeit und können sich unverbindlich über ein kostenloses Kennenlerngespräch informieren.",
+        "Zeitzonenunterschiede oder Unsicherheit vor dem ersten Schritt sollten kein Hindernis sein. Wir planen flexible Zeiten passend zu europäischen und amerikanischen Zeitzonen, und Sie können sich unverbindlich über ein kostenloses Kennenlerngespräch informieren.",
       timezoneTitle: "Zeiten passend zu Europa & Amerika",
       timezoneBody:
-        "Ich biete flexible Online-Zeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen (EST/CST/PST). Über den Zeitzonen-Kalender sehen Sie verfügbare Zeitfenster automatisch in Ihrer Ortszeit.",
-      calendarCta: "Zeitzonen-Kalender öffnen",
+        "Ich biete flexible Online-Zeiten passend zu europäischen (MEZ/GMT) sowie nordamerikanischen Zeitzonen (EST/CST/PST). Den passenden Termin stimmen wir gemeinsam auf Ihre Ortszeit ab.",
       freeIntroTitle: "Kostenloses Kennenlerngespräch (Vorgespräch)",
       freeIntroBody:
         "Vor Beginn einer regelmäßigen Begleitung biete ich ein kostenloses Kennenlerngespräch an, in dem Sie Fragen stellen und prüfen können, ob die Zusammenarbeit für Sie passt. Nehmen Sie für Informationen zum kostenlosen Vorgespräch gern Kontakt auf.",
       freeIntroPrimaryCta: "Für kostenloses Vorgespräch kontaktieren",
-      freeIntroSecondaryCta: "Erstgespräch-Formular ausfüllen",
+      freeIntroSecondaryCta: "Erstgespräch anfragen",
     },
   },
   blog: {
@@ -194,34 +192,10 @@ export const de: Dictionary = {
     preferFormTitle: "Informationen zum kostenlosen Kennenlerngespräch",
     preferFormBody:
       "Nehmen Sie gern Kontakt auf oder füllen Sie das Formular aus, um Informationen zum kostenlosen Vorgespräch zu erhalten und eine passende Zeit in Ihrer Zeitzone zu finden.",
-    calendarLinkLabel: "Automatischen Zeitzonen-Kalender öffnen",
   },
   appointment: {
-    freeIntroEyebrow: "Kostenloses Kennenlerngespräch",
-    freeIntroTitle: "Nehmen Sie für Informationen zum kostenlosen Vorgespräch Kontakt auf",
-    freeIntroBody:
-      "Bevor Sie sich für eine Begleitung entscheiden, biete ich ein kostenloses Kennenlerngespräch an, um Ihre Fragen zu klären und einander kennenzulernen. Wählen Sie unten eine automatisch in Ihre europäische oder amerikanische Ortszeit umgerechnete Zeit oder melden Sie sich direkt.",
-    freeIntroContactCta: "Zur Kontaktseite",
-    timezoneCalendar: {
-      eyebrow: "Passend für Europa & Amerika",
-      title: "Automatisch umrechnender Zeitzonen-Kalender",
-      lead:
-        "Ihre Zeitzone wird automatisch erkannt und flexible Online-Zeitfenster werden von der türkischen Zeit in Ihre Ortszeit umgerechnet. Mit einem Klick wird Ihre Wunschzeit direkt im Formular unten eingetragen.",
-      externalCalendarCta: "Direkt im Online-Kalender buchen",
-      timezoneLabel: "Ihre Zeitzone (automatisch erkannt, anpassbar)",
-      detectedPrefix: "Erkannte Zeitzone",
-      yourCurrentTime: "Ihre Ortszeit",
-      turkiyeCurrentTime: "Zeit in der Türkei",
-      dayStepLabel: "1. Tag auswählen",
-      slotStepLabel: "2. Zeitfenster in Ihrer Ortszeit auswählen",
-      slotPrefillTemplate: "[Kalender] Wunschzeit: {date}, {localTime} ({timeZone}) / Zeit in der Türkei {trtTime}. Ich möchte mich über das kostenlose Kennenlerngespräch informieren.",
-      selectedBannerPrefix: "Ausgewähltes Zeitfenster im Formular eingetragen:",
-      selectedBannerSuffix: "Senden Sie das Formular unten ab, um Ihre Anfrage abzuschließen.",
-      helperNote:
-        "Es werden angenehme Tageszeiten passend zu Europa (MEZ/GMT) und Amerika (EST/CST/PST) angezeigt. Wenn Sie eine andere Zeit wünschen, schreiben Sie sie gern ins Nachrichtenfeld.",
-      freeIntroHint: "Möchten Sie vorab Informationen zum kostenlosen Kennenlerngespräch erhalten?",
-      contactForFreeIntro: "Kontakt aufnehmen →",
-    },
+    freeIntroNote:
+      "Über das Formular unten können Sie Informationen zum kostenlosen Kennenlerngespräch erhalten und flexible Zeiten für europäische und amerikanische Zeitzonen vereinbaren. Ihre Angaben werden ausschließlich zur Kontaktaufnahme verwendet.",
     formTitle: "Anfrage für ein Erstgespräch",
     formLead:
       "Es genügt, die folgenden Felder auszufüllen. Erfragt werden nur die Angaben, die für die Kontaktaufnahme nötig sind.",

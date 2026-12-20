@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ButtonLink, buttonClasses } from "@/components/ui/Button";
+import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Prose } from "@/components/ui/Prose";
@@ -81,9 +81,6 @@ export default async function ServiceDetailPage({ params }: Params) {
   const isAbroadService =
     service.translation_key === "yurt-disinda-yasayanlar" ||
     service.translation_key === "erasmus-ogrencileri";
-  const calendarHref =
-    settings.contact.calendarUrl || `${href(locale, "appointment")}#saat-dilimi-takvimi`;
-  const isExternalCalendar = Boolean(settings.contact.calendarUrl);
   const baseToc = extractToc(service.body);
   const toc = isExamService
     ? [
@@ -225,22 +222,6 @@ export default async function ServiceDetailPage({ params }: Params) {
                     <p className="mt-2 flex-1 text-[0.93rem] leading-relaxed text-ink-600">
                       {dict.services.abroadSupport.timezoneBody}
                     </p>
-                    <div className="mt-5">
-                      {isExternalCalendar ? (
-                        <a
-                          href={calendarHref}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={buttonClasses("primary", "sm")}
-                        >
-                          {dict.services.abroadSupport.calendarCta}
-                        </a>
-                      ) : (
-                        <ButtonLink href={calendarHref} size="sm">
-                          {dict.services.abroadSupport.calendarCta}
-                        </ButtonLink>
-                      )}
-                    </div>
                   </article>
 
                   <article className="flex flex-col rounded-xl border border-ink-200/60 bg-white p-5">
@@ -250,12 +231,16 @@ export default async function ServiceDetailPage({ params }: Params) {
                     <p className="mt-2 flex-1 text-[0.93rem] leading-relaxed text-ink-600">
                       {dict.services.abroadSupport.freeIntroBody}
                     </p>
-                    <div className="mt-5 flex flex-wrap gap-2">
-                      <ButtonLink href={href(locale, "contact")} variant="secondary" size="sm">
-                        {dict.services.abroadSupport.freeIntroPrimaryCta}
-                      </ButtonLink>
-                    </div>
                   </article>
+                </div>
+
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <ButtonLink href={href(locale, "appointment")} size="sm" data-analytics="randevu_cta">
+                    {dict.services.abroadSupport.freeIntroSecondaryCta}
+                  </ButtonLink>
+                  <ButtonLink href={href(locale, "contact")} variant="secondary" size="sm">
+                    {dict.services.abroadSupport.freeIntroPrimaryCta}
+                  </ButtonLink>
                 </div>
               </section>
             ) : null}
@@ -322,11 +307,7 @@ export default async function ServiceDetailPage({ params }: Params) {
             ? dict.services.abroadSupport.freeIntroSecondaryCta
             : dict.services.ctaLabel
         }
-        ctaHref={
-          isAbroadService
-            ? `${href(locale, "appointment")}#saat-dilimi-takvimi`
-            : href(locale, "appointment")
-        }
+        ctaHref={href(locale, "appointment")}
         secondaryLabel={isAbroadService ? dict.nav.contact : dict.nav.services}
         secondaryHref={isAbroadService ? href(locale, "contact") : href(locale, "services")}
       />
