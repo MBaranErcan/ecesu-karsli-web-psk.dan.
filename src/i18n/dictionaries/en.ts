@@ -41,21 +41,6 @@ export const en: Dictionary = {
     servicesLead:
       "These are the topics that come up most often in sessions. Each has its own page, so you can see which one feels closest to your situation.",
     servicesCta: "All areas of work",
-    coachingEyebrow: "Online Student Coaching · YKS & LGS",
-    coachingTitle: "Online YKS & LGS motivational student coaching",
-    coachingLead:
-      "Combining exam-anxiety support with academic coaching: realistic study planning, detailed mock-exam analysis, structured practice-exam packages and regular parent meetings.",
-    coachingCard1Title: "Academic planning and mock-exam analysis",
-    coachingCard1Body:
-      "We build sustainable weekly routines and review mock-exam results together — turning net scores, timing and error patterns into clear next steps.",
-    coachingCard2Title: "Practice-exam packages and motivation",
-    coachingCard2Body:
-      "With tailored practice-exam packages we build exam stamina, overcome procrastination and strengthen steady intrinsic motivation.",
-    coachingCard3Title: "Exam anxiety and parent check-ins",
-    coachingCard3Body:
-      "We balance performance pressure through psychological counselling while supporting healthy communication at home through regular parent sessions.",
-    coachingPrimaryCta: "Explore exam support & coaching",
-    coachingSecondaryCta: "Request an introductory session",
     processTitle: "How I work",
     processLead:
       "The process is not identical for everyone, but it usually moves through these four steps.",
@@ -106,33 +91,6 @@ export const en: Dictionary = {
       "You can start by requesting an introductory session. Filling in the form does not commit you to anything.",
     ctaLabel: "Request an introductory session",
     emptyState: "Content for this section is coming soon.",
-    examCoaching: {
-      eyebrow: "Online Student Coaching · YKS & LGS",
-      title: "Online YKS & LGS Motivational Student Coaching",
-      tocLabel: "Online YKS & LGS student coaching",
-      lead:
-        "During exam preparation, easing anxiety goes hand in hand with strengthening academic performance and study motivation. By combining psychological counselling with online motivational student coaching, we support both emotional balance and measurable academic progress.",
-      items: [
-        {
-          title: "Academic planning and intrinsic motivation",
-          body: "We build realistic weekly study schedules balanced with school and rest, working through procrastination and distraction to form steady study habits.",
-        },
-        {
-          title: "Detailed mock-exam analysis",
-          body: "After each practice exam we review scores, topic gaps, time management and error patterns together — turning results into an actionable roadmap rather than discouragement.",
-        },
-        {
-          title: "Practice-exam packages and exam pacing",
-          body: "Using structured practice-exam packages suited to YKS and LGS goals, we plan regular test practice so students grow comfortable with real exam pacing.",
-        },
-        {
-          title: "Scheduled parent meetings",
-          body: "Exam preparation affects the whole household. Regular parent check-ins help review overall progress, communication at home and constructive ways to support the student.",
-        },
-      ],
-      note:
-        "All coaching and exam-support sessions can be held online, allowing students to join consistently from anywhere without losing time commuting.",
-    },
     abroadSupport: {
       eyebrow: "Flexible Time Zones & Free Introductory Session",
       title: "Flexible scheduling for European and American time zones",

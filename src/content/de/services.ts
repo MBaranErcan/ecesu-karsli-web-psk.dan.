@@ -106,55 +106,55 @@ Gerade im Ausland kann der erste Schritt Überwindung kosten. Deshalb biete ich 
   {
     translation_key: "sinav-kaygisi",
     slug: "pruefungsangst",
-    title: "Prüfungsangst & Online-Schülercoaching (YKS / LGS)",
+    title: "Prüfungsangst",
     short_description:
-      "Arbeit an Prüfungsangst, Leistungsdruck, Lernplanung, Probeprüfungsanalysen und Online-Motivationscoaching.",
+      "Arbeit an steigender Anspannung, Leistungsdruck und schwankender Motivation in Prüfungsphasen.",
     summary:
-      "In Prüfungsphasen treffen Lernpensum, Erwartungen und Ungewissheit zusammen. Neben der Arbeit an Prüfungsangst stärkt das Online-Schülercoaching für YKS und LGS gezielt den Lernerfolg, tragfähige Lernroutinen und nachhaltige Motivation.",
+      "In Prüfungsphasen treffen Arbeitsbelastung, Erwartungen und Ungewissheit zusammen. Ein gewisses Maß an Anspannung ist normal und hilft beim Handeln. Anstrengend wird es, wenn die Anspannung so hoch wird, dass das Lernen kaum noch möglich ist.",
     who_for: [
-      "Schülerinnen und Schüler in der YKS- oder LGS-Vorbereitung mit starker Anspannung",
-      "Jugendliche, denen Lernstruktur, Fokus oder Dranbleiben schwerfallen",
-      "Personen, deren Motivation nach Probeprüfungen einbricht und die strukturierte Analysen wünschen",
-      "Menschen mit Schlafveränderungen oder Aufschiebeverhalten vor Prüfungen",
-      "Eltern, die ihr Kind im Prüfungsjahr konstruktiv begleiten möchten",
+      "Schülerinnen und Studierende, die sich in der Vorbereitung stark angespannt fühlen",
+      "Menschen, die sich beim Lernen kaum konzentrieren können",
+      "Personen, deren Motivation nach Probeklausuren deutlich einbricht",
+      "Menschen, deren Schlaf und Appetit sich vor Prüfungen verändern",
+      "Eltern, die ihr Kind in der Prüfungsphase unterstützen möchten",
     ],
     process_items: [
-      "Gemeinsam betrachten, wann Prüfungsangst und Leistungsdruck entstehen",
-      "Realistische Wochenpläne und nachhaltige Motivationsroutinen aufbauen",
-      "Detaillierte Probeprüfungsanalysen und gezielte Probeprüfungspakete",
-      "Aufschieben, Ablenkung und Perfektionismus bearbeiten",
-      "Geplante Elterngespräche für eine unterstützende Kommunikation zu Hause",
+      "Gemeinsam betrachten, wann und wie die Anspannung auftritt",
+      "Wiederkehrende Gedankenschleifen erkennen und lockern",
+      "Eine Lernstruktur aufbauen, die zur tatsächlichen Kapazität passt",
+      "Den Kreislauf aus Aufschieben und Perfektionismus bearbeiten",
+      "Konkrete Beruhigungsfertigkeiten für den Prüfungstag",
     ],
-    body: `## Warum Prüfungsangst-Beratung und Motivationscoaching verbinden?
+    body: `## Was ist Prüfungsangst?
 
-Prüfungsangst ist die starke Anspannung vor und während Prüfungen. Sie zeigt sich sowohl in Gedanken ("Ich schaffe das nicht", "Ich werde alles vergessen") als auch körperlich (Herzrasen, Magenbeschwerden, gestörter Schlaf).
+Prüfungsangst ist die starke Anspannung, die vor und während Prüfungen oder anderen Bewertungssituationen auftritt. Sie zeigt sich auf der Gedankenebene ("Ich schaffe das nicht", "Ich werde alles vergessen") ebenso wie körperlich (Herzrasen, Magenbeschwerden, gestörter Schlaf).
 
-Ein gewisses Maß an Anspannung unterstützt Konzentration und Vorbereitung. Schwierig wird es, wenn sie das Lernen blockiert und in Vermeidung oder Aufschieben führt. Verbinden wir psychologische Beratung mit Online-Motivationscoaching, entsteht sowohl innere Ruhe als auch spürbarer schulischer Fortschritt.
+Die Angst selbst ist nicht das Problem; in einem bestimmten Maß unterstützt sie Konzentration und Vorbereitung. Schwierig wird es, wenn sie das Lernen verhindert und in Vermeidung oder ständiges Aufschieben führt.
 
 ## Was kann im Prozess bearbeitet werden?
 
-Zunächst verstehen wir gemeinsam die aktuelle Lage: Wann steigt die Anspannung, wie laufen die bisherigen Lernroutinen und welche Muster bremsen den Fortschritt? Darauf aufbauend entsteht ein individueller Fahrplan.
+Zunächst verstehen wir gemeinsam die aktuelle Lage: Wann steigt die Anspannung, welche Gedanken begleiten sie, welche Verhaltensweisen halten den Kreislauf aufrecht. Darauf aufbauend entsteht ein individueller Plan.
 
 Häufige Themen sind:
 
-- Starre Leistungserwartungen und Perfektionismus lockern
-- Probeprüfungsanalysen: Ergebnisse, Themenlücken, Zeitmanagement und Fehlermuster gezielt auswerten
-- Mit passenden Probeprüfungspaketen für YKS und LGS Sicherheit im echten Prüfungstempo gewinnen
-- Das Gefühl hinter dem Aufschieben verstehen und innere Motivation stärken
-- Balance zwischen Lernen und Erholung sowie konkrete Beruhigungstechniken für den Prüfungstag
+- Starre Leistungserwartungen und die Überzeugung, alles wissen zu müssen
+- Wie Ergebnisse von Probeklausuren gedeutet werden
+- Das Gefühl, das hinter dem Aufschieben liegt
+- Eine neue Balance zwischen Lernen und Erholung
+- Atem- und Aufmerksamkeitsübungen für die Prüfungssituation
 
-## Elterngespräche und die Rolle der Familie
+## Die Rolle der Eltern
 
-In Prüfungsphasen beeinflusst die Haltung der Eltern, wie stark der Druck erlebt wird. Geplante Elterngespräche sind daher Teil des Prozesses: Gemeinsam betrachten wir den Verlauf, die Sprache im Alltag und hilfreiche Wege der Unterstützung.
+In Prüfungsphasen kann die Haltung der Eltern beeinflussen, wie stark der Druck erlebt wird. Bei Bedarf lassen sich getrennte Elterngespräche vereinbaren, in denen es um Sprache, Erwartungen und konkrete Unterstützungsmöglichkeiten geht.
 
 ## Gesprächsformat
 
-Gespräche zu Prüfungsangst und Online-Schülercoaching (YKS / LGS) finden flexibel online statt; auf Wunsch sind auch Präsenztermine in Ankara möglich. In intensiven Lernphasen werden Online-Termine häufig bevorzugt, da keine Wegzeit anfällt.`,
+Gespräche zur Prüfungsangst sind persönlich in Ankara oder online möglich. In intensiven Lernphasen werden Online-Gespräche häufig bevorzugt, weil Wegzeiten entfallen.`,
     order_index: 3,
     featured: true,
-    seo_title: "Prüfungsangst & Online-Schülercoaching (YKS / LGS) | Ecesu Karslı",
+    seo_title: "Beratung bei Prüfungsangst | Ankara und online",
     seo_description:
-      "Psychologische Beratung bei Prüfungsangst verbunden mit Online-Schülercoaching für YKS & LGS, Probeprüfungsanalysen, Prüfungspaketen und Elterngesprächen.",
+      "Psychologische Beratung bei Prüfungsangst, Leistungsdruck und Motivationsverlust. Präsenzgespräche in Ankara und Online-Gespräche.",
   },
   {
     translation_key: "ebeveyn-danismanligi",

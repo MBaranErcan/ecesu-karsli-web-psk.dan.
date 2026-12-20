@@ -72,10 +72,6 @@ export default async function HomePage({ params }: Params) {
 
   const featuredServices = services.filter((service) => service.featured);
   const shownServices = (featuredServices.length ? featuredServices : services).slice(0, 8);
-  const examService = services.find((service) => service.translation_key === "sinav-kaygisi");
-  const examCoachingHref = examService
-    ? `${href(locale, "services", examService.slug)}#online-yks-lgs-koclugu`
-    : href(locale, "services");
 
   const processSteps = [
     { title: home.processStep1Title, body: home.processStep1Body },
@@ -173,47 +169,6 @@ export default async function HomePage({ params }: Params) {
         <div className="mt-10">
           <ButtonLink href={href(locale, "services")} variant="secondary">
             {dict.home.servicesCta}
-          </ButtonLink>
-        </div>
-      </Section>
-
-      {/* Online YKS & LGS motivasyonel öğrenci koçluğu */}
-      <Section tone="sand">
-        <SectionTitle
-          eyebrow={dict.home.coachingEyebrow}
-          title={dict.home.coachingTitle}
-          lead={dict.home.coachingLead}
-        />
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {[
-            {
-              title: dict.home.coachingCard1Title,
-              body: dict.home.coachingCard1Body,
-            },
-            {
-              title: dict.home.coachingCard2Title,
-              body: dict.home.coachingCard2Body,
-            },
-            {
-              title: dict.home.coachingCard3Title,
-              body: dict.home.coachingCard3Body,
-            },
-          ].map((card) => (
-            <article
-              key={card.title}
-              className="flex flex-col rounded-2xl border border-ink-200/70 bg-white p-7"
-            >
-              <h3 className="font-serif text-xl text-ink-900">{card.title}</h3>
-              <p className="mt-3 flex-1 text-[0.97rem] leading-relaxed text-ink-600">{card.body}</p>
-            </article>
-          ))}
-        </div>
-        <div className="mt-9 flex flex-wrap gap-3">
-          <ButtonLink href={examCoachingHref}>
-            {dict.home.coachingPrimaryCta}
-          </ButtonLink>
-          <ButtonLink href={href(locale, "appointment")} variant="secondary" data-analytics="randevu_cta">
-            {dict.home.coachingSecondaryCta}
           </ButtonLink>
         </div>
       </Section>

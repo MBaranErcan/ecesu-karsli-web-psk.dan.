@@ -41,21 +41,6 @@ export const de: Dictionary = {
     servicesLead:
       "Das sind die Themen, die in den Gesprächen am häufigsten vorkommen. Jedes hat eine eigene Seite, damit Sie sehen können, was Ihrer Situation am nächsten kommt.",
     servicesCta: "Alle Arbeitsbereiche",
-    coachingEyebrow: "Online-Schülercoaching · YKS & LGS",
-    coachingTitle: "Online-Motivations- und Lerncoaching für YKS & LGS",
-    coachingLead:
-      "Beratung bei Prüfungsangst verbunden mit gezieltem Lerncoaching: realistische Wochenpläne, detaillierte Probeprüfungsanalysen, Prüfungspakete und regelmäßige Elterngespräche.",
-    coachingCard1Title: "Lernplanung und Probeprüfungsanalysen",
-    coachingCard1Body:
-      "Wir entwickeln machbare Wochenpläne und werten Probeprüfungen nach Themen, Zeitmanagement und Fehlermustern strukturiert aus.",
-    coachingCard2Title: "Prüfungspakete und nachhaltige Motivation",
-    coachingCard2Body:
-      "Mit passenden Probeprüfungspaketen trainieren wir den Prüfungsrhythmus, lösen Aufschiebeverhalten und stärken die innere Motivation.",
-    coachingCard3Title: "Prüfungsangst und Elterngespräche",
-    coachingCard3Body:
-      "Wir regulieren Leistungsdruck psychologisch fundiert und stärken durch regelmäßige Elterngespräche ein unterstützendes Miteinander zu Hause.",
-    coachingPrimaryCta: "Prüfungsbegleitung & Coaching ansehen",
-    coachingSecondaryCta: "Erstgespräch anfragen",
     processTitle: "Wie ich arbeite",
     processLead:
       "Der Prozess verläuft nicht bei allen gleich, folgt aber meist diesen vier Schritten.",
@@ -106,33 +91,6 @@ export const de: Dictionary = {
       "Sie können mit einer Anfrage für ein Erstgespräch beginnen. Das Ausfüllen des Formulars verpflichtet Sie zu nichts.",
     ctaLabel: "Erstgespräch anfragen",
     emptyState: "Inhalte für diesen Abschnitt folgen in Kürze.",
-    examCoaching: {
-      eyebrow: "Online-Schülercoaching · YKS & LGS",
-      title: "Online-Motivations- und Lerncoaching für YKS & LGS",
-      tocLabel: "Online-Schülercoaching (YKS & LGS)",
-      lead:
-        "In der Prüfungsvorbereitung geht es nicht nur darum, Angst zu lindern, sondern auch Lernerfolg und Motivation gezielt zu stärken. Durch die Verbindung von psychologischer Beratung und Online-Schülercoaching fördern wir emotionale Stabilität und kontinuierlichen Fortschritt zugleich.",
-      items: [
-        {
-          title: "Lernplanung und innere Motivation",
-          body: "Wir erstellen realistische Wochenpläne im Gleichgewicht mit Schule und Erholung, bearbeiten Aufschiebeverhalten und stärken tragfähige Lerngewohnheiten.",
-        },
-        {
-          title: "Detaillierte Probeprüfungsanalysen",
-          body: "Nach jeder Probeprüfung analysieren wir gemeinsam Ergebnisse, Wissenslücken, Zeitmanagement und Fehlermuster – als konkreten Kompass statt Leistungsdruck.",
-        },
-        {
-          title: "Probeprüfungspakete und Prüfungsrhythmus",
-          body: "Mit gezielt zusammengestellten Prüfungspaketen für YKS und LGS planen wir regelmäßige Übungsphasen, damit Sicherheit und Routine im echten Prüfungstempo wachsen.",
-        },
-        {
-          title: "Geplante Elterngespräche",
-          body: "Die Prüfungszeit betrifft die ganze Familie. In regelmäßigen Elterngesprächen besprechen wir den Verlauf, die Kommunikation im Alltag und hilfreiche Formen der Unterstützung.",
-        },
-      ],
-      note:
-        "Alle Coaching- und Prüfungsgespräche können flexibel online stattfinden – ohne Wegzeit und kontinuierlich aus der gewohnten Lernumgebung.",
-    },
     abroadSupport: {
       eyebrow: "Flexible Zeitzonen & Kostenloses Kennenlerngespräch",
       title: "Flexible Terminplanung für europäische und amerikanische Zeitzonen",
