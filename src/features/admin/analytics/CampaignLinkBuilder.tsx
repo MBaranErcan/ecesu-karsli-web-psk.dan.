@@ -9,8 +9,9 @@ interface CampaignLinkBuilderProps {
 
 const DESTINATION_OPTIONS = [
   { label: "Ana Sayfa", path: "/tr" },
-  { label: "Online Danışmanlık", path: "/tr/online-psikolojik-danismanlik" },
-  { label: "Ankara Yüz Yüze", path: "/tr/ankara-psikolojik-danisman" },
+  { label: "Online Danışmanlık", path: "/tr/online-danismanlik" },
+  { label: "Sınav Dönemi Kaygısı", path: "/tr/calisma-alanlari/sinav-kaygisi" },
+  { label: "Ankara Yüz Yüze", path: "/tr/ankara-psikolojik-danismanlik" },
   { label: "Randevu / Ön Görüşme", path: "/tr/randevu" },
   { label: "Çalışma Alanları", path: "/tr/calisma-alanlari" },
   { label: "Hakkımda", path: "/tr/hakkimda" },
@@ -51,7 +52,7 @@ function slugifyTurkish(input: string): string {
 }
 
 export function CampaignLinkBuilder({ siteUrl }: CampaignLinkBuilderProps) {
-  const [selectedPath, setSelectedPath] = useState<string>("/tr/online-psikolojik-danismanlik");
+  const [selectedPath, setSelectedPath] = useState<string>("/tr/online-danismanlik");
   const [customPath, setCustomPath] = useState<string>("/tr/calisma-alanlari/sinav-kaygisi");
   const [presetIndex, setPresetIndex] = useState<number>(0);
   const [campaignRaw, setCampaignRaw] = useState<string>("sinav-kaygisi");

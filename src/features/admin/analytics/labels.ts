@@ -138,11 +138,17 @@ const STATIC_PATH_TITLES: Record<string, string> = {
   "ueber-mich": "Hakkımda",
   "calisma-alanlari": "Çalışma Alanları",
   services: "Çalışma Alanları",
+  leistungen: "Çalışma Alanları",
   arbeitsbereiche: "Çalışma Alanları",
+  "online-danismanlik": "Online Danışmanlık",
+  "online-counselling": "Online Danışmanlık",
   "online-psikolojik-danismanlik": "Online Danışmanlık",
   "online-counseling": "Online Danışmanlık",
   "online-beratung": "Online Danışmanlık",
   online: "Online Danışmanlık",
+  "ankara-psikolojik-danismanlik": "Ankara Yüz Yüze",
+  "counselling-in-ankara": "Ankara Yüz Yüze",
+  "beratung-in-ankara": "Ankara Yüz Yüze",
   "ankara-psikolojik-danisman": "Ankara Yüz Yüze",
   "ankara-counseling": "Ankara Yüz Yüze",
   "ankara-beratung": "Ankara Yüz Yüze",
@@ -150,6 +156,7 @@ const STATIC_PATH_TITLES: Record<string, string> = {
   blog: "Blog",
   sss: "Sık Sorulan Sorular",
   faq: "Sık Sorulan Sorular",
+  "haeufige-fragen": "Sık Sorulan Sorular",
   iletisim: "İletişim",
   contact: "İletişim",
   kontakt: "İletişim",
@@ -157,10 +164,16 @@ const STATIC_PATH_TITLES: Record<string, string> = {
   appointment: "Randevu / Ön Görüşme",
   termin: "Randevu / Ön Görüşme",
   kvkk: "KVKK Aydınlatma Metni",
+  "data-protection-notice": "KVKK Aydınlatma Metni",
+  "kvkk-hinweis": "KVKK Aydınlatma Metni",
   gizlilik: "Gizlilik Politikası",
   privacy: "Gizlilik Politikası",
+  "privacy-policy": "Gizlilik Politikası",
   datenschutz: "Gizlilik Politikası",
+  "cerez-politikasi": "Çerez Politikası",
   cerezler: "Çerez Politikası",
+  "cookie-policy": "Çerez Politikası",
+  "cookie-richtlinie": "Çerez Politikası",
   cookies: "Çerez Politikası",
 };
 
@@ -187,7 +200,10 @@ export function formatReadablePath(path: string): { title: string; localeTag: st
   }
 
   if (
-    (first === "calisma-alanlari" || first === "services" || first === "arbeitsbereiche") &&
+    (first === "calisma-alanlari" ||
+      first === "services" ||
+      first === "leistungen" ||
+      first === "arbeitsbereiche") &&
     rest[1]
   ) {
     return { title: `Çalışma Alanı · ${humanizeSlug(rest[1])}`, localeTag };
